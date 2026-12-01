@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-11-30T11:02:57.364179+00:00",
+  "comment_action_checked_at": "2026-12-01T14:36:42.887453+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -34,12 +34,12 @@
   "comment_end_date": "2027-01-20T04:59:59Z",
   "pass_1_score": 6,
   "pass_2_score": 2,
-  "pass_3_score": 4.444444444444445,
+  "pass_3_score": 4.230769230769231,
   "pass_1_scaled": 0.5582529707610229,
   "pass_2_scaled": 0.5501593812969283,
-  "pass_3_scaled": 0.5232393713310302,
+  "pass_3_scaled": 0.5059547689364203,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.6908201540988852,
+  "combined_score": 0.6797461941104397,
   "score_total": 8,
   "pass_2_rule_type": "ECONOMIC",
   "pass_2_rule_class": "ANALYTICAL_RULEMAKING",
@@ -82,7 +82,7 @@
     "statutory_authority_fit"
   ],
   "pass_4_primary_concern": "The operative authority for immigration-information requests is broader than the preamble's stated limits.",
-  "combined_score_pre_pass5": 0.5672631671146405,
+  "combined_score_pre_pass5": 0.5581698458236013,
   "pass_5_alpha": 0.25,
   "pass_5_applicable": true,
   "pass_5_rubric_version": "pass5_structural_integrity_v1",
@@ -461,34 +461,36 @@
   "referenced_comments": [],
   "referenced_comments_count": 0,
   "referenced_comments_mentions": 0,
-  "comments_total": 13,
-  "comments_velocity_total": 13,
-  "comments_public_total_estimate": 13,
-  "comments_fetched": 0,
-  "comments_text_hydrated": 0,
-  "comments_cached_records": 13,
-  "comments_unique_clusters": 13,
+  "comments_total": 18,
+  "comments_velocity_total": 16,
+  "comments_public_total_estimate": 16,
+  "comments_fetched": 5,
+  "comments_text_hydrated": 5,
+  "comments_cached_records": 18,
+  "comments_unique_clusters": 18,
   "comments_clustered_duplicates": 0,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
-  "comments_citizen_count": 12,
+  "comments_citizen_count": 14,
   "comments_commenter_type_counts": {
-    "citizen": 12,
-    "organization_other": 1
+    "citizen": 14,
+    "organization_other": 4
   },
   "comments_submission_role_counts": {
-    "organization": 1,
-    "individual": 12
+    "individual": 15,
+    "organization": 3
   },
   "comments_submission_channel_counts": {
-    "public_portal": 13
+    "public_portal": 16,
+    "other_channel_recorded": 2
   },
-  "comments_public_count": 13,
-  "comments_recorded_count": 0,
+  "comments_public_count": 16,
+  "comments_recorded_count": 2,
   "comments_agency_material_count": 0,
   "comments_unknown_channel_count": 0,
   "comments_new_cluster_count_by_day": {
+    "2026-11-30": 5,
     "2026-11-24": 1,
     "2026-11-23": 3,
     "2026-11-20": 2,
@@ -499,40 +501,40 @@
     "2026-11-19": 3
   },
   "comments_novel_comment_rate": 1.0,
-  "comments_sentiment_positive_pct": 0.3076923076923077,
+  "comments_sentiment_positive_pct": 0.3125,
   "comments_sentiment_negative_pct": 0.0,
-  "comments_sentiment_neutral_pct": 0.6923076923076923,
-  "comments_sentiment_net": 0.3076923076923077,
-  "comments_sentiment_sample_size": 13,
+  "comments_sentiment_neutral_pct": 0.6875,
+  "comments_sentiment_net": 0.3125,
+  "comments_sentiment_sample_size": 16,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 13,
+  "comments_analysis_sample_size": 18,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 13,
-  "comments_representative_prior_selected": 13,
+  "comments_representative_selected": 18,
+  "comments_representative_prior_selected": 18,
   "comments_representative_newly_selected": 0,
-  "comments_representative_must_keep": 4,
+  "comments_representative_must_keep": 6,
   "comments_representative_run_budget": 0,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
-    "must_keep": 4,
+    "must_keep": 6,
     "salience_rank": 2,
-    "weighted_fill": 7
+    "weighted_fill": 10
   },
-  "comments_representative_selected_by_counts_total": 13,
+  "comments_representative_selected_by_counts_total": 18,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
   "comments_bulk_last_posted_date": null,
-  "comments_api_last_seen_at": "2026-11-27T06:23:38.493965+00:00",
-  "comments_checked_at": "2026-11-27T06:23:38.630542+00:00",
-  "comments_error": "500 Server Error: Internal Server Error for url: https://api.regulations.gov/v4/comments?filter%5BcommentOnId%5D=09000064b972c864&sort=-postedDate&page%5Bsize%5D=30&page%5Bnumber%5D=1; used_stale_cache",
+  "comments_api_last_seen_at": "2026-12-01T06:37:03.650698+00:00",
+  "comments_checked_at": "2026-12-01T06:37:03.833536+00:00",
+  "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 7,
+      "cluster_id": 12,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0008",
@@ -568,7 +570,7 @@
       "presentation_score": 0.8500000000000001
     },
     {
-      "cluster_id": 13,
+      "cluster_id": 18,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0002",
@@ -604,7 +606,7 @@
       "presentation_score": 0.77
     },
     {
-      "cluster_id": 8,
+      "cluster_id": 13,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0007",
@@ -640,7 +642,7 @@
       "presentation_score": 0.74
     },
     {
-      "cluster_id": 6,
+      "cluster_id": 11,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0009",
@@ -673,10 +675,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.71
+      "presentation_score": 0.699090909090909
     },
     {
-      "cluster_id": 9,
+      "cluster_id": 14,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0006",
@@ -712,7 +714,7 @@
       "presentation_score": 0.6100000000000001
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 9,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0011",
@@ -745,10 +747,190 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6900000000000002
+      "presentation_score": 0.6463636363636365
+    },
+    {
+      "cluster_id": 4,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0016",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 192,
+      "representative_excerpt": "\u00a7 1010.230, supporting beneficial-ownership verification relief for segregated fiduciary sub-accounts (12 U.S.C. \u00a7 92a(c)) and objective event-driven triggers for third-party data reliability.",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0016": {
+          "organization": "Elite Exclusivity, LP",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Elite Exclusivity, LP",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.7600000000000001
+    },
+    {
+      "cluster_id": 1,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0019",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 3309,
+      "representative_excerpt": "A clear and carefully limited rule can strengthen beneficial ownership checks without turning risk-based due diligence into an open-ended or inconsistent information demand. I urge FinCEN to adopt objective standards, allow alternative identity verification where appropriate, protect sensitive data, and hold institutions and regulators to consistent...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0019": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "Clarkston",
+          "stateProvinceRegion": "WA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Travis Caverhill",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7100000000000001
+    },
+    {
+      "cluster_id": 5,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0015",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 1880,
+      "representative_excerpt": "We have had a recent sale of stock by one producer to Canadian nationals as part of a retirement plan. With this in mind HSB would like the new regulation language to be specific as to acceptable alternatives for non-US Citizenship owners, should an SSN not be readily available. Can we allow a certain period of time to obtain an SSN if one is not available...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0015": {
+          "organization": "Henderson State Bank, Henderson Nebraska",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Henderson State Bank",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.68
     },
     {
       "cluster_id": 3,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0017",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 448,
+      "representative_excerpt": "Please see the attached public comment of Calvert Steele Jr., CAMS, Founder of Risk Ready Intelligence, author of Risk Ready: The Architecture of Judgment in an Age of Institutional Risk, and IAPP member with formal AIGP training. Submitted in an individual capacity in response to Docket FINCEN-2026-0298, RIN 1506-AB78, the attached comment proposes a...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0017": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "Charlotte",
+          "stateProvinceRegion": "NC",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Calvert Steele Jr",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.63
+    },
+    {
+      "cluster_id": 2,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0018",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 462,
+      "representative_excerpt": "The attachment addresses all 12 rulemaking questions, nine economic-impact requests, and five Paperwork Reduction Act requests. It recommends clarifying when changes in beneficial ownership require renewed review, how institutions should document oral and written confirmations, and when specific risks warrant collecting additional sensitive information....",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0018": {
+          "organization": "VeloxVFX LLC",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from VeloxVFX LLC",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.6000000000000001
+    },
+    {
+      "cluster_id": 8,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0012",
@@ -781,10 +963,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6100000000000001
+      "presentation_score": 0.5663636363636364
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 7,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0013",
@@ -817,46 +999,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6100000000000001
+      "presentation_score": 0.5663636363636364
     },
     {
-      "cluster_id": 1,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FINCEN-2026-0298-0014",
-      "representative_posted_date": "2026-11-24T05:00:00Z",
-      "representative_length": 58,
-      "representative_excerpt": "Comment from Endangered Small Credit Union Defense (ESCUD)",
-      "representative_signal_score": -1,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FINCEN-2026-0298-0014": {
-          "organization": "",
-          "postedDate": "2026-11-24T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Endangered Small Credit Union Defense (ESCUD)",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.47
-    },
-    {
-      "cluster_id": 12,
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0003",
@@ -892,7 +1038,7 @@
       "presentation_score": 0.45
     },
     {
-      "cluster_id": 11,
+      "cluster_id": 16,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0004",
@@ -928,7 +1074,7 @@
       "presentation_score": 0.45
     },
     {
-      "cluster_id": 10,
+      "cluster_id": 15,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0005",
@@ -964,7 +1110,43 @@
       "presentation_score": 0.45
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 6,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FINCEN-2026-0298-0014",
+      "representative_posted_date": "2026-11-24T05:00:00Z",
+      "representative_length": 58,
+      "representative_excerpt": "Comment from Endangered Small Credit Union Defense (ESCUD)",
+      "representative_signal_score": -1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FINCEN-2026-0298-0014": {
+          "organization": "",
+          "postedDate": "2026-11-24T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Endangered Small Credit Union Defense (ESCUD)",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.41545454545454547
+    },
+    {
+      "cluster_id": 10,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FINCEN-2026-0298-0010",
@@ -997,25 +1179,25 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.39
+      "presentation_score": 0.3790909090909091
     }
   ],
   "comments_clusters_path": "data/comments/FINCEN-2026-0298.csv",
   "government_submissions_count": 0,
   "government_submissions": [],
   "comments_display_strategy": "balanced_v1",
-  "comments_first_page_count": 13,
+  "comments_first_page_count": 18,
   "comments_first_page_coverage_share": 1.0,
-  "comments_first_page_coverage_count": 13,
-  "comments_clusters_total_available": 13,
-  "comments_clusters_displayed": 13,
+  "comments_first_page_coverage_count": 18,
+  "comments_clusters_total_available": 18,
+  "comments_clusters_displayed": 18,
   "comments_first_page_high_signal_clusters": 4,
-  "comments_first_page_novelty_clusters": 1,
+  "comments_first_page_novelty_clusters": 4,
   "comments_first_page_stance_counts": {
-    "positive": 4,
-    "neutral": 9
+    "positive": 5,
+    "neutral": 13
   },
-  "comments_first_page_unique_days": 4,
+  "comments_first_page_unique_days": 5,
   "summary_available": true,
   "raw_summary_available": true,
   "argument_graph_available": true,

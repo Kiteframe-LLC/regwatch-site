@@ -9,9 +9,9 @@
   "comment_action_url": "https://www.regulations.gov/commenton/FTC-2026-1552-0001",
   "comment_action_label": "Comment",
   "comment_action_supported": true,
-  "comment_action_status_code": 403,
-  "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-11-30T11:02:55.732281+00:00",
+  "comment_action_status_code": null,
+  "comment_action_error": null,
+  "comment_action_checked_at": null,
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -34,12 +34,12 @@
   "comment_end_date": "2026-12-01T04:59:59Z",
   "pass_1_score": 9,
   "pass_2_score": 4,
-  "pass_3_score": 6.293103448275862,
+  "pass_3_score": 7.5,
   "pass_1_scaled": 0.7063970219823053,
   "pass_2_scaled": 0.7976434177648377,
-  "pass_3_scaled": 0.6496597923373075,
+  "pass_3_scaled": 0.7134952031398099,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.6962776863163129,
+  "combined_score": 0.7281953917175641,
   "score_total": 13,
   "pass_2_rule_type": "ECONOMIC",
   "pass_2_rule_class": "ANALYTICAL_RULEMAKING",
@@ -217,35 +217,36 @@
   "referenced_comments": [],
   "referenced_comments_count": 0,
   "referenced_comments_mentions": 0,
-  "comments_total": 200,
-  "comments_velocity_total": 191,
-  "comments_public_total_estimate": 191,
-  "comments_fetched": 3,
-  "comments_text_hydrated": 3,
-  "comments_cached_records": 141,
-  "comments_unique_clusters": 135,
-  "comments_clustered_duplicates": 4,
+  "comments_total": 295,
+  "comments_velocity_total": 279,
+  "comments_public_total_estimate": 279,
+  "comments_fetched": 30,
+  "comments_text_hydrated": 47,
+  "comments_cached_records": 171,
+  "comments_unique_clusters": 158,
+  "comments_clustered_duplicates": 11,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
-  "comments_citizen_count": 119,
+  "comments_citizen_count": 125,
   "comments_commenter_type_counts": {
-    "citizen": 119,
-    "organization_other": 22
+    "organization_other": 46,
+    "citizen": 125
   },
   "comments_submission_role_counts": {
-    "individual": 130,
-    "organization": 11
+    "individual": 139,
+    "organization": 32
   },
   "comments_submission_channel_counts": {
-    "other_channel_recorded": 6,
-    "public_portal": 135
+    "public_portal": 162,
+    "other_channel_recorded": 9
   },
-  "comments_public_count": 135,
-  "comments_recorded_count": 6,
+  "comments_public_count": 162,
+  "comments_recorded_count": 9,
   "comments_agency_material_count": 0,
   "comments_unknown_channel_count": 0,
   "comments_new_cluster_count_by_day": {
+    "2026-11-30": 27,
     "2026-11-26": 3,
     "2026-11-25": 6,
     "2026-11-24": 4,
@@ -254,12 +255,12 @@
     "2026-11-19": 2,
     "2026-11-18": 7,
     "2026-11-17": 2,
-    "2026-11-16": 4,
+    "2026-11-16": 3,
     "2026-11-13": 2,
     "2026-11-12": 2,
     "2026-11-10": 5,
     "2026-11-09": 6,
-    "2026-11-06": 4,
+    "2026-11-06": 3,
     "2026-11-05": 4,
     "2026-11-04": 4,
     "2026-11-03": 19,
@@ -273,9 +274,9 @@
     "2026-10-22": 1,
     "2026-10-19": 3,
     "2026-10-14": 1,
-    "2026-10-13": 6,
+    "2026-10-13": 5,
     "2026-10-09": 3,
-    "2026-10-08": 3,
+    "2026-10-08": 2,
     "2026-10-07": 1,
     "2026-10-06": 1,
     "2026-10-05": 3,
@@ -283,6 +284,7 @@
     "2026-10-01": 2
   },
   "comments_high_signal_cluster_count_by_day": {
+    "2026-11-30": 14,
     "2026-11-26": 2,
     "2026-11-25": 3,
     "2026-11-24": 3,
@@ -291,11 +293,11 @@
     "2026-11-19": 2,
     "2026-11-18": 3,
     "2026-11-17": 1,
-    "2026-11-16": 3,
+    "2026-11-16": 2,
     "2026-11-13": 1,
     "2026-11-12": 1,
     "2026-11-09": 3,
-    "2026-11-06": 3,
+    "2026-11-06": 2,
     "2026-11-04": 2,
     "2026-11-03": 4,
     "2026-10-29": 1,
@@ -310,41 +312,122 @@
     "2026-10-05": 2,
     "2026-10-01": 1
   },
-  "comments_novel_comment_rate": 0.9716312056737588,
-  "comments_sentiment_positive_pct": 0.1294352018799064,
-  "comments_sentiment_negative_pct": 0.21764119953002323,
-  "comments_sentiment_neutral_pct": 0.6529235985900704,
-  "comments_sentiment_net": -0.08820599765011683,
-  "comments_sentiment_sample_size": 133,
+  "comments_novel_comment_rate": 0.935672514619883,
+  "comments_sentiment_positive_pct": 0.13461397971084127,
+  "comments_sentiment_negative_pct": 0.23016997343412562,
+  "comments_sentiment_neutral_pct": 0.6352160468550332,
+  "comments_sentiment_net": -0.09555599372328435,
+  "comments_sentiment_sample_size": 161,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 139,
+  "comments_analysis_sample_size": 169,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 139,
-  "comments_representative_prior_selected": 139,
+  "comments_representative_selected": 169,
+  "comments_representative_prior_selected": 169,
   "comments_representative_newly_selected": 0,
-  "comments_representative_must_keep": 26,
-  "comments_representative_run_budget": 16,
+  "comments_representative_must_keep": 50,
+  "comments_representative_run_budget": 30,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
-    "must_keep": 26,
+    "must_keep": 50,
     "salience_rank": 1,
-    "weighted_fill": 112
+    "weighted_fill": 118
   },
-  "comments_representative_selected_by_counts_total": 139,
+  "comments_representative_selected_by_counts_total": 169,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
   "comments_bulk_last_posted_date": null,
-  "comments_api_last_seen_at": "2026-11-27T06:10:33.959258+00:00",
-  "comments_checked_at": "2026-11-27T06:10:35.498760+00:00",
-  "comments_error": "500 Server Error: Internal Server Error for url: https://api.regulations.gov/v4/comments?filter%5BcommentOnId%5D=09000064b95fa7a2&sort=-postedDate&page%5Bsize%5D=30&page%5Bnumber%5D=1; used_stale_cache",
+  "comments_api_last_seen_at": "2026-12-01T07:19:14.744300+00:00",
+  "comments_checked_at": "2026-12-01T07:19:16.877929+00:00",
+  "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 10,
+      "cluster_id": 20,
+      "count": 4,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0223",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "The presence of scam ads in the overall ecosystem undermines consumer trust in advertised products and makes customer acquisition harder. Any rule the FTC pursues must mitigate the presence of unlawfully deceptive or scam 1 See, e....",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0223": {
+          "organization": "Engine Advocacy",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "PII Comment from Engine Advocacy",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0159": {
+          "organization": "",
+          "postedDate": "2026-11-16T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "KS",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Seymour, Chanda",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0142": {
+          "organization": "",
+          "postedDate": "2026-11-06T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "TX",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from DeLaCruz, Adam",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0004": {
+          "organization": "",
+          "postedDate": "2026-10-01T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "OR",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Maher, Michelle",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.745333733639903
+    },
+    {
+      "cluster_id": 37,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0192",
@@ -392,10 +475,61 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.9239883780852808
+      "presentation_score": 0.8589811628940189
     },
     {
-      "cluster_id": 80,
+      "cluster_id": 7,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0273",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Malvertising facilitates financial theft, exposes personal information, and compromises victims\u2019 devices. Criminals exploit advertising systems and the credibility of legitimate websites to reach consumers at scale. Malicious ad attacks are probably stealing tens of billions from Americans annually. Older adults are especially harmed (see...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0273": {
+          "organization": "Stop Scams Alliance",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Stop Scams Alliance",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0243": {
+          "organization": "International Trademark Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "PII Comment from International Trademark Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.918981162894019
+    },
+    {
+      "cluster_id": 105,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0120",
@@ -443,61 +577,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.7764883780852809
+      "presentation_score": 0.713981162894019
     },
     {
-      "cluster_id": 58,
-      "count": 2,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0142",
-      "representative_posted_date": "2026-11-06T05:00:00Z",
-      "representative_length": 4855,
-      "representative_excerpt": "In my own recent experience researching a product advertised online, I found it difficult to independently verify the advertised capabilities. The retailer's website also appeared to prevent ordinary text selection and copying, frustrating my attempts to research the product's claims. I cannot establish that this particular retailer violated any law....",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0142": {
-          "organization": "",
-          "postedDate": "2026-11-06T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "TX",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from DeLaCruz, Adam",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        },
-        "FTC-2026-1552-0004": {
-          "organization": "",
-          "postedDate": "2026-10-01T04:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "OR",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Maher, Michelle",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7318455209424237
-    },
-    {
-      "cluster_id": 43,
+      "cluster_id": 69,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0157",
@@ -545,17 +628,17 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7443455209424237
+      "presentation_score": 0.6806478295606856
     },
     {
-      "cluster_id": 134,
-      "count": 1,
+      "cluster_id": 6,
+      "count": 2,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0003",
-      "representative_posted_date": "2026-10-01T04:00:00Z",
+      "representative_comment_id": "FTC-2026-1552-0274",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
       "representative_length": 5000,
-      "representative_excerpt": "The rule should connect responsibility to a platform's own conduct, operational control, and legally relevant knowledge, with enforceable prevention and response duties. [1] Requested action: Amend 16 CFR part 461 with specific, evidence-based duties for covered advertising services, a carefully limited safe harbor, and measurable compliance obligations....",
-      "representative_signal_score": 5,
+      "representative_excerpt": "Mandating and enforcing advertiser identity verification raises concerns about asymmetric compliance costs. Large platforms like Google and Meta already have layered verification systems in place. Apart from passive checks and KYC reviews, large platforms can use their budgets to implement novel fraud detection techniques: Meta uses risk-based measure...",
+      "representative_signal_score": 3,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -563,51 +646,81 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0003": {
-          "organization": "",
-          "postedDate": "2026-10-01T04:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "FL",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Greenwood, Reggie",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7914213562373096
-    },
-    {
-      "cluster_id": 130,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0008",
-      "representative_posted_date": "2026-10-05T04:00:00Z",
-      "representative_length": 3324,
-      "representative_excerpt": "Verification stops the careless, not the organized. Google verifies identity and business operations. In our appeal cases, honest small businesses fail most often because two documents do not match exactly. Organized operators pass with real company papers. After a ban they come back with new accounts, using antidetect browsers that hide the link to the...",
-      "representative_signal_score": 5,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0008": {
-          "organization": "Doctor Ads Ltd",
-          "postedDate": "2026-10-05T04:00:00Z",
+        "FTC-2026-1552-0274": {
+          "organization": "Association of Tufts Students Concerned with Tech Privacy & Law",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Doctor Ads Ltd",
+          "title": "Comment from Association of Tufts Students Concerned with Tech Privacy & Law",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0229": {
+          "organization": "Association of National Advertisers, Inc.",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Association of National Advertisers, Inc.",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.758981162894019
+    },
+    {
+      "cluster_id": 5,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0280",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "A Platform that tolerated impersonation ads would risk losing the legitimate advertisers whose spending sustains its advertising business, and that risk gives Platforms strong reasons to remove scam ads. New obligations for Platforms would fall hardest on small businesses. If every missed impersonation ad could lead to court-ordered redress, a Platform...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0280": {
+          "organization": "Association for Competitive Technology",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Association for Competitive Technology",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0262": {
+          "organization": "NetChoice",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from NetChoice",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -617,33 +730,48 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.8485642133801667
+      "presentation_score": 0.678981162894019
     },
     {
-      "cluster_id": 121,
-      "count": 1,
+      "cluster_id": 22,
+      "count": 2,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0018",
-      "representative_posted_date": "2026-10-09T04:00:00Z",
-      "representative_length": 3533,
-      "representative_excerpt": "References: Cavaglieri, C. (2024, February 7). Scammer bypasses Google search as verified advertiser. Which? https://www.which.co.uk/news/article/scammer-bypasses-google-search-as-verified-advertiser-alCjw4y3pz7b Check My Ads Institute. (2025, June 13). Policy. https://checkmyads.org/policy/#tabbed-content-solutions--1 Research Aid: Anthropic. (2026)....",
-      "representative_signal_score": 5,
-      "representative_stance": "positive",
+      "representative_comment_id": "FTC-2026-1552-0220",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 2173,
+      "representative_excerpt": "Silos between platforms, end users, and downstream financial systems\u2014combined with outdated practices and missing post-incident aftercare and comprehension\u2014leave consumers and institutions absorbing fallout that starts upstream. Binding platform benchmarks around ad-space vetting, community-guideline updates when scam ads slip through, and streamlined...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0018": {
+        "FTC-2026-1552-0220": {
           "organization": "",
-          "postedDate": "2026-10-09T04:00:00Z",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "KS",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Anonymous",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0016": {
+          "organization": "",
+          "postedDate": "2026-10-08T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "FL",
           "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from Cumberland, Caleb",
+          "title": "Comment from Smith, Eric",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -653,16 +781,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8057070705230238
+      "presentation_score": 0.5489811628940189
     },
     {
-      "cluster_id": 118,
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0021",
-      "representative_posted_date": "2026-10-13T04:00:00Z",
-      "representative_length": 2512,
-      "representative_excerpt": "The FBI reports that adults age 60+ lost $7.75 billion in 2025. A watchdog analysis found 73% of impressions from top Medicare scam advertisers reached people over 65, meaning ad targeting delivered these scams to the group most likely to be harmed. Younger adults are not immune, with a reported 40% of loss from people ages 18\u201329 involved social media....",
+      "representative_comment_id": "FTC-2026-1552-0228",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 3042,
+      "representative_excerpt": "Support kept routing me between teams. On November 19, 2026, the account hijacking team told me it could not see or answer questions about my termination appeal and sent me to a different thread. The pattern is the same each time. When a bad actor hijacks or impersonates a business, the platform punishes the legitimate owner. Takedowns happen fast....",
       "representative_signal_score": 5,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -671,15 +799,51 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0021": {
-          "organization": "",
-          "postedDate": "2026-10-13T04:00:00Z",
+        "FTC-2026-1552-0228": {
+          "organization": "Longevity Fitness Inc.",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
-          "country": "United States",
+          "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Ahearne, Michael",
+          "title": "Comment from Longevity Fitness Inc.",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
+    },
+    {
+      "cluster_id": 15,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0237",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Its website, www.tina.org, provides information about common deceptive advertising techniques; consumer protection laws, regulatory actions and other lawsuits; and alerts about specific deceptive marketing campaigns. TINA.org has become a trusted authority on false and misleading advertising tactics, testifying before Congress on issues related to consumer...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0237": {
+          "organization": "Truth in Advertising (TINA.org)",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Truth in Advertising (TINA.org)",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -688,11 +852,155 @@
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.812849927665881
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
     },
     {
-      "cluster_id": 16,
+      "cluster_id": 12,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0249",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "In doing so, it supports a key segment of America's creative class that represents America's diverse musical and cultural heritage. Billboard Magazine identified the independent music label sector as over 40 percent of the music industry\u2019s global recorded music revenue in 2020 based on copyright ownership. MAC is an artist advocacy organization founded in...",
+      "representative_signal_score": 5,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0249": {
+          "organization": "American Association of Independent Music, Music Artists Coalition, and the Recording Industry Association of America",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from American Association of Independent Music, Music Artists Coalition, and the Recording Industry Association of America",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
+    },
+    {
+      "cluster_id": 4,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0281",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4785,
+      "representative_excerpt": "Trade Comm\u2019n, New FTC Data Show People Have Lost Billions to Social Media Scams (Apr. Meta Platforms, Inc., No. 26-1660 (9th Cir. filed Mar. 19, 2026), https://dockets.justia.com/docket/circuit-courts/ca9/...",
+      "representative_signal_score": 5,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0281": {
+          "organization": "Center for Countering Digital Harm",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Center for Countering Digital Harm",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
+    },
+    {
+      "cluster_id": 3,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0282",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Advertising platforms therefore continuously invest in the infrastructure needed to maintain the integrity of advertising, 3 Grand View Research, Digital Advertising Market (2026-2033) (Oct. 2026). 4 Connected Commerce Council, Maximum Impact: How Digital Ads Level the Playing Field for Small Businesses (2023). 5 FTC, FTC Data Show People Reported Losing $...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0282": {
+          "organization": "Software & Information Industry Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Software & Information Industry Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
+    },
+    {
+      "cluster_id": 2,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0293",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4710,
+      "representative_excerpt": "Encypher Corporation | Eddan Katz | eddan.katz@encypher.com | encypher.com 1 - Approved content is not an approved placement. A scammer can copy an intact signed creative and use it with a different advertiser account, destination or offer. Authorization evidence must cover the relevant use. - Missing provenance is not evidence suf\ufb01cient to establish...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0293": {
+          "organization": "Encypher Corp.",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "PII Comment from Encypher Corp.",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.9
+    },
+    {
+      "cluster_id": 43,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0186",
@@ -725,10 +1033,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.9360642133801668
+      "presentation_score": 0.8883333333333334
     },
     {
-      "cluster_id": 36,
+      "cluster_id": 63,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0164",
@@ -761,10 +1069,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.9271356419515954
+      "presentation_score": 0.8800000000000001
     },
     {
-      "cluster_id": 40,
+      "cluster_id": 67,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0160",
@@ -797,10 +1105,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.9235642133801668
+      "presentation_score": 0.8766666666666667
     },
     {
-      "cluster_id": 45,
+      "cluster_id": 71,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0155",
@@ -833,17 +1141,17 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.9164213562373096
+      "presentation_score": 0.87
     },
     {
-      "cluster_id": 8,
+      "cluster_id": 19,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0194",
-      "representative_posted_date": "2026-11-25T05:00:00Z",
-      "representative_length": 2552,
-      "representative_excerpt": "Neely, Publisher & Owner, XS10 Magazine I write in support of updating the Impersonation Rule to address the role of online platforms in furthering impersonation scams, and to urge the Commission to ensure that any updated rule reaches the fastest-growing form of impersonation: AI-cloned voices of private individuals, including children. I am Michael T....",
-      "representative_signal_score": 5,
+      "representative_comment_id": "FTC-2026-1552-0224",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4999,
+      "representative_excerpt": "Hotel Booking Scams & Imposter Websites Deceive Consumers and Harm the Lodging Industry A number of online reservation services market hotel rooms through websites that appear to be official hotel websites, despite being operated by unaffiliated third -parties. These scam hotel booking websites look remarkably similar to legitimate hotel sites, using...",
+      "representative_signal_score": 4,
       "representative_stance": "positive",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -851,143 +1159,35 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0194": {
-          "organization": "",
-          "postedDate": "2026-11-25T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Neely, Michael",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8896356419515953
-    },
-    {
-      "cluster_id": 20,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0181",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Codify an express exclusion for parody, satire, commentary, and reporting lacking commercial deceptive intent (461.7). 6. Adopt a performance-based provenance standard for commercial synthetic voice services that builds on open content-credential standards but does not depend on any single, strippable metadata technique (461.8). 7. Require tamper-evident...",
-      "representative_signal_score": 5,
-      "representative_stance": "positive",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0181": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
+        "FTC-2026-1552-0224": {
+          "organization": "American Hotel and Lodging Association (AHLA)",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from The Native Claim Firm",
+          "title": "PII Comment from American Hotel and Lodging Association (AHLA)",
           "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8860642133801667
-    },
-    {
-      "cluster_id": 18,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0183",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 1941,
-      "representative_excerpt": "In October 2026 I bought a tactical flashlight from an online seller called TeachaBags, after seeing ads that showed the product dramatically larger than life. I paid $30.96 (Order YAAR73168). What arrived was a small, hand-length light. The worst false claim was the size: the ads may not need the word \"large\" \u2014 the pictures do the lying. I have kept the...",
-      "representative_signal_score": 5,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0183": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "MN",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Lukens, John",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8860642133801667
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.8200000000000001
     },
     {
-      "cluster_id": 38,
+      "cluster_id": 8,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0162",
-      "representative_posted_date": "2026-11-17T05:00:00Z",
-      "representative_length": 4776,
-      "representative_excerpt": "I support clear, practical requirements for platforms to reduce the spread of business and government impersonation ads, including through their advertising optimization tools. A familiar logo can make an unfamiliar seller look safe. An advertisement can lead to a storefront that copies a real business, uses its product images and presents a convincing...",
-      "representative_signal_score": 5,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0162": {
-          "organization": "",
-          "postedDate": "2026-11-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Minhas, Vinny",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.875349927665881
-    },
-    {
-      "cluster_id": 55,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0145",
-      "representative_posted_date": "2026-11-09T05:00:00Z",
-      "representative_length": 4645,
-      "representative_excerpt": "My evidence demonstrates exactly how bad actors currently exploit regulatory gaps\u2014using \"quasi-official\" titles and manipulated digital media\u2014to weaponize emergency municipal services, deceive state agencies, and execute unlawful property conversion. **II. The \"Quasi-Official\" Impersonation Loophole: Weaponizing 911 Dispatch** The Commission rightly seeks...",
-      "representative_signal_score": 5,
+      "representative_comment_id": "FTC-2026-1552-0270",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Responsive search ads allow advertisers to supply multiple headlines and descriptions. Google tests combinations and serves combinations expected to perform well. Google also offers location insertion, which can place city, state, or country names into responsive search ad text using campaign location targeting. Geographic relevance can thus be conveyed in...",
+      "representative_signal_score": 4,
       "representative_stance": "negative",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -995,28 +1195,28 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0145": {
-          "organization": "",
-          "postedDate": "2026-11-09T05:00:00Z",
+        "FTC-2026-1552-0270": {
+          "organization": "Hazelden Betty Ford Foundation",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "NC",
-          "country": "United States",
+          "stateProvinceRegion": "",
+          "country": "",
           "attachmentCount": 0,
-          "title": "Comment from ONeill, Kelly",
+          "title": "Comment from Hazelden Betty Ford Foundation",
           "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8610642133801667
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.8200000000000001
     },
     {
-      "cluster_id": 7,
+      "cluster_id": 34,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0195",
@@ -1049,10 +1249,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.8596356419515953
+      "presentation_score": 0.8116666666666668
     },
     {
-      "cluster_id": 11,
+      "cluster_id": 38,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0191",
@@ -1085,10 +1285,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.857849927665881
+      "presentation_score": 0.81
     },
     {
-      "cluster_id": 103,
+      "cluster_id": 153,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0008",
+      "representative_posted_date": "2026-10-05T04:00:00Z",
+      "representative_length": 3324,
+      "representative_excerpt": "Verification stops the careless, not the organized. Google verifies identity and business operations. In our appeal cases, honest small businesses fail most often because two documents do not match exactly. Organized operators pass with real company papers. After a ban they come back with new accounts, using antidetect browsers that hide the link to the...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0008": {
+          "organization": "Doctor Ads Ltd",
+          "postedDate": "2026-10-05T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Doctor Ads Ltd",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.8066666666666668
+    },
+    {
+      "cluster_id": 128,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0038",
@@ -1121,16 +1357,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.8096356419515953
+      "presentation_score": 0.7650000000000001
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 26,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0200",
-      "representative_posted_date": "2026-11-26T05:00:00Z",
-      "representative_length": 227,
-      "representative_excerpt": "The Future of Free Speech submits the attached comments in response to the FTC's Advance Notice of Proposed Rulemaking, Rule on Impersonation of Government and Businesses, 16 CFR Part 461, Impersonation Rule, Matter No. R207000",
+      "representative_comment_id": "FTC-2026-1552-0212",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 3286,
+      "representative_excerpt": "Let people report directly from an ad, with its ID included automatically when possible. If the ad is no longer visible to the reporter, accept a dated screenshot, the destination URL, or other details that help the platform locate it. Do not require personal identification documents, customer payment records, or proof of a completed scam to open a case....",
       "representative_signal_score": 3,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -1139,15 +1375,51 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0200": {
-          "organization": "The Future of Free Speech",
-          "postedDate": "2026-11-26T05:00:00Z",
+        "FTC-2026-1552-0212": {
+          "organization": "Axell Cibersecurity LLC",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from The Future of Free Speech",
+          "title": "Comment from Axell Cibersecurity LLC",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.74
+    },
+    {
+      "cluster_id": 24,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0217",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4861,
+      "representative_excerpt": "The checks and their records of the register entry and domain check each advertiser passed could also form the safe harbor the ANPRM contemplates (91 FR 62355). My individual Internet-Draft draft-morrison-mcp-dns-discovery (revision 10) supports the first check with a record an organisation publishes in its own DNS zone stating the registered legal name...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0217": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Morrison, Blake",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1156,54 +1428,90 @@
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.7814213562373095
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.85
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 35,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0198",
+      "representative_comment_id": "FTC-2026-1552-0194",
       "representative_posted_date": "2026-11-25T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "PASS Coalition Comments on FTC Impersonation ANPRM November 24, 2026 Coalition to Protect America's Small Sellers (PASS Coalition) 100 M Street, SE Suite 750...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
+      "representative_length": 2552,
+      "representative_excerpt": "Neely, Publisher & Owner, XS10 Magazine I write in support of updating the Impersonation Rule to address the role of online platforms in furthering impersonation scams, and to urge the Commission to ensure that any updated rule reaches the fastest-growing form of impersonation: AI-cloned voices of private individuals, including children. I am Michael T....",
+      "representative_signal_score": 5,
+      "representative_stance": "positive",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0198": {
-          "organization": "Protect America's Small Sellers Coalition (PASS Coalition)",
+        "FTC-2026-1552-0194": {
+          "organization": "",
           "postedDate": "2026-11-25T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
-          "country": "",
+          "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from Protect America's Small Sellers Coalition (PASS Coalition)",
+          "title": "Comment from Neely, Michael",
           "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.7796356419515952
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8416666666666667
     },
     {
-      "cluster_id": 12,
+      "cluster_id": 47,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0190",
-      "representative_posted_date": "2026-11-24T05:00:00Z",
+      "representative_comment_id": "FTC-2026-1552-0181",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
       "representative_length": 5000,
-      "representative_excerpt": "Meta\u2019s Advantage+ creative tools can generate new images, write variations of headlines and text, expand images and video with AI-generated content, and add music and animation; Meta acknowledges uploaded material \u201cmay be changed,\u201d 2 Meta Platforms, Inc., Form 10-K for the Fiscal Year Ended December 31, 2025 (filed January 29, 2026), https://www.sec.gov/...",
-      "representative_signal_score": 3,
+      "representative_excerpt": "Codify an express exclusion for parody, satire, commentary, and reporting lacking commercial deceptive intent (461.7). 6. Adopt a performance-based provenance standard for commercial synthetic voice services that builds on open content-credential standards but does not depend on any single, strippable metadata technique (461.8). 7. Require tamper-evident...",
+      "representative_signal_score": 5,
+      "representative_stance": "positive",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0181": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from The Native Claim Firm",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8383333333333334
+    },
+    {
+      "cluster_id": 45,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0183",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 1941,
+      "representative_excerpt": "In October 2026 I bought a tactical flashlight from an online seller called TeachaBags, after seeing ads that showed the product dramatically larger than life. I paid $30.96 (Order YAAR73168). What arrived was a small, hand-length light. The worst false claim was the size: the ads may not need the word \"large\" \u2014 the pictures do the lying. I have kept the...",
+      "representative_signal_score": 5,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -1211,15 +1519,15 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0190": {
-          "organization": "AARP",
-          "postedDate": "2026-11-24T05:00:00Z",
+        "FTC-2026-1552-0183": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
+          "stateProvinceRegion": "MN",
+          "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from AARP",
+          "title": "Comment from Lukens, John",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1228,70 +1536,34 @@
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.7778499276658809
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8383333333333334
     },
     {
-      "cluster_id": 28,
+      "cluster_id": 65,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0173",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 3953,
-      "representative_excerpt": "SUPPORT AUTHENTICATED, TAMPER-EVIDENT EVIDENCE Evidence mechanisms may use documented serialization, cryptographic hashes, digital signatures or message authentication codes, and appropriate key management. A SHA-256 digest alone does not authenticate a record's author, prove that its contents are true, or establish that all relevant events were recorded....",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
+      "representative_comment_id": "FTC-2026-1552-0162",
+      "representative_posted_date": "2026-11-17T05:00:00Z",
+      "representative_length": 4776,
+      "representative_excerpt": "I support clear, practical requirements for platforms to reduce the spread of business and government impersonation ads, including through their advertising optimization tools. A familiar logo can make an unfamiliar seller look safe. An advertisement can lead to a storefront that copies a real business, uses its product images and presents a convincing...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0173": {
-          "organization": "Signallink Protocol LLC",
-          "postedDate": "2026-11-20T05:00:00Z",
+        "FTC-2026-1552-0162": {
+          "organization": "",
+          "postedDate": "2026-11-17T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
-          "country": "",
+          "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from Signallink Protocol LLC",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.7707070705230238
-    },
-    {
-      "cluster_id": 78,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0122",
-      "representative_posted_date": "2026-11-03T05:00:00Z",
-      "representative_length": 4739,
-      "representative_excerpt": "Economic Opportunity: The model warrants examination for its potential to retain commercial value, reduce fraud losses, encourage modernization, and generate domestic economic activity. RECOMMENDATION The Commission should consider the Two-Tier Verification Ecosystem as a structural market alternative in addressing government and business impersonation....",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0122": {
-          "organization": "TruckersRule.Org",
-          "postedDate": "2026-11-03T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from TruckersRule.Org",
+          "title": "Comment from Minhas, Vinny",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1300,11 +1572,119 @@
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.7403499276658809
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8283333333333334
     },
     {
-      "cluster_id": 14,
+      "cluster_id": 81,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0145",
+      "representative_posted_date": "2026-11-09T05:00:00Z",
+      "representative_length": 4645,
+      "representative_excerpt": "My evidence demonstrates exactly how bad actors currently exploit regulatory gaps\u2014using \"quasi-official\" titles and manipulated digital media\u2014to weaponize emergency municipal services, deceive state agencies, and execute unlawful property conversion. **II. The \"Quasi-Official\" Impersonation Loophole: Weaponizing 911 Dispatch** The Commission rightly seeks...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0145": {
+          "organization": "",
+          "postedDate": "2026-11-09T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "NC",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from ONeill, Kelly",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.815
+    },
+    {
+      "cluster_id": 142,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0021",
+      "representative_posted_date": "2026-10-13T04:00:00Z",
+      "representative_length": 2512,
+      "representative_excerpt": "The FBI reports that adults age 60+ lost $7.75 billion in 2025. A watchdog analysis found 73% of impressions from top Medicare scam advertisers reached people over 65, meaning ad targeting delivered these scams to the group most likely to be harmed. Younger adults are not immune, with a reported 40% of loss from people ages 18\u201329 involved social media....",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0021": {
+          "organization": "",
+          "postedDate": "2026-10-13T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Ahearne, Michael",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.77
+    },
+    {
+      "cluster_id": 145,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0018",
+      "representative_posted_date": "2026-10-09T04:00:00Z",
+      "representative_length": 3533,
+      "representative_excerpt": "References: Cavaglieri, C. (2024, February 7). Scammer bypasses Google search as verified advertiser. Which? https://www.which.co.uk/news/article/scammer-bypasses-google-search-as-verified-advertiser-alCjw4y3pz7b Check My Ads Institute. (2025, June 13). Policy. https://checkmyads.org/policy/#tabbed-content-solutions--1 Research Aid: Anthropic. (2026)....",
+      "representative_signal_score": 5,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0018": {
+          "organization": "",
+          "postedDate": "2026-10-09T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "KS",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Cumberland, Caleb",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7633333333333333
+    },
+    {
+      "cluster_id": 41,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0188",
@@ -1337,10 +1717,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8060642133801666
+      "presentation_score": 0.7583333333333334
     },
     {
-      "cluster_id": 31,
+      "cluster_id": 157,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0003",
+      "representative_posted_date": "2026-10-01T04:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "The rule should connect responsibility to a platform's own conduct, operational control, and legally relevant knowledge, with enforceable prevention and response duties. [1] Requested action: Amend 16 CFR part 461 with specific, evidence-based duties for covered advertising services, a carefully limited safe harbor, and measurable compliance obligations....",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0003": {
+          "organization": "",
+          "postedDate": "2026-10-01T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "FL",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Greenwood, Reggie",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.75
+    },
+    {
+      "cluster_id": 58,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0170",
@@ -1373,10 +1789,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7971356419515953
+      "presentation_score": 0.75
     },
     {
-      "cluster_id": 53,
+      "cluster_id": 79,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0147",
@@ -1409,10 +1825,118 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7810642133801666
+      "presentation_score": 0.7350000000000001
     },
     {
-      "cluster_id": 69,
+      "cluster_id": 29,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0200",
+      "representative_posted_date": "2026-11-26T05:00:00Z",
+      "representative_length": 227,
+      "representative_excerpt": "The Future of Free Speech submits the attached comments in response to the FTC's Advance Notice of Proposed Rulemaking, Rule on Impersonation of Government and Businesses, 16 CFR Part 461, Impersonation Rule, Matter No. R207000",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0200": {
+          "organization": "The Future of Free Speech",
+          "postedDate": "2026-11-26T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from The Future of Free Speech",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.7333333333333334
+    },
+    {
+      "cluster_id": 31,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0198",
+      "representative_posted_date": "2026-11-25T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "PASS Coalition Comments on FTC Impersonation ANPRM November 24, 2026 Coalition to Protect America's Small Sellers (PASS Coalition) 100 M Street, SE Suite 750...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0198": {
+          "organization": "Protect America's Small Sellers Coalition (PASS Coalition)",
+          "postedDate": "2026-11-25T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Protect America's Small Sellers Coalition (PASS Coalition)",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.7316666666666667
+    },
+    {
+      "cluster_id": 39,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0190",
+      "representative_posted_date": "2026-11-24T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Meta\u2019s Advantage+ creative tools can generate new images, write variations of headlines and text, expand images and video with AI-generated content, and add music and animation; Meta acknowledges uploaded material \u201cmay be changed,\u201d 2 Meta Platforms, Inc., Form 10-K for the Fiscal Year Ended December 31, 2025 (filed January 29, 2026), https://www.sec.gov/...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0190": {
+          "organization": "AARP",
+          "postedDate": "2026-11-24T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from AARP",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.73
+    },
+    {
+      "cluster_id": 94,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0131",
@@ -1445,10 +1969,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7721356419515952
+      "presentation_score": 0.7266666666666667
     },
     {
-      "cluster_id": 73,
+      "cluster_id": 98,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0127",
@@ -1481,10 +2005,118 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.770349927665881
+      "presentation_score": 0.7250000000000001
     },
     {
-      "cluster_id": 102,
+      "cluster_id": 55,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0173",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 3953,
+      "representative_excerpt": "SUPPORT AUTHENTICATED, TAMPER-EVIDENT EVIDENCE Evidence mechanisms may use documented serialization, cryptographic hashes, digital signatures or message authentication codes, and appropriate key management. A SHA-256 digest alone does not authenticate a record's author, prove that its contents are true, or establish that all relevant events were recorded....",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0173": {
+          "organization": "Signallink Protocol LLC",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Signallink Protocol LLC",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.7233333333333334
+    },
+    {
+      "cluster_id": 103,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0122",
+      "representative_posted_date": "2026-11-03T05:00:00Z",
+      "representative_length": 4739,
+      "representative_excerpt": "Economic Opportunity: The model warrants examination for its potential to retain commercial value, reduce fraud losses, encourage modernization, and generate domestic economic activity. RECOMMENDATION The Commission should consider the Two-Tier Verification Ecosystem as a structural market alternative in addressing government and business impersonation....",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0122": {
+          "organization": "TruckersRule.Org",
+          "postedDate": "2026-11-03T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from TruckersRule.Org",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.6950000000000001
+    },
+    {
+      "cluster_id": 18,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0225",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 325,
+      "representative_excerpt": "16 CFR Part 461, Impersonation Rule, Matter No. I recommend verifying advertiser authority and ad destinations, making it easier to report impersonation without disclosing the reporter\u2019s identity, and prioritizing action based on the severity and potential harm. I submit these comments in my personal capacity. Herv\u00e9 Lacorne",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0225": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "PII Comment from Lacorne, Herve",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.69
+    },
+    {
+      "cluster_id": 127,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0039",
@@ -1517,10 +2149,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.7314213562373095
+      "presentation_score": 0.6866666666666666
     },
     {
-      "cluster_id": 1,
+      "cluster_id": 28,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0201",
@@ -1553,10 +2185,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7314213562373094
+      "presentation_score": 0.6833333333333333
     },
     {
-      "cluster_id": 26,
+      "cluster_id": 53,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0175",
@@ -1589,10 +2221,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7260642133801666
+      "presentation_score": 0.6783333333333333
     },
     {
-      "cluster_id": 22,
+      "cluster_id": 49,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0179",
@@ -1625,10 +2257,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7260642133801666
+      "presentation_score": 0.6783333333333333
     },
     {
-      "cluster_id": 21,
+      "cluster_id": 48,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0180",
@@ -1661,118 +2293,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7260642133801666
+      "presentation_score": 0.6783333333333333
     },
     {
-      "cluster_id": 27,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0174",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 4680,
-      "representative_excerpt": "Promptly investigate reported ads and linked sites. When impersonation fraud is confirmed, remove the ads, stop their paid promotion and optimization, restrict repeat offenders proportionately, and address closely related reposting. Give those wrongly flagged a timely way to appeal. Set response deadlines using evidence of practical feasibility. 5....",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0174": {
-          "organization": "",
-          "postedDate": "2026-11-20T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "AL",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Gross, Joan",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7207070705230237
-    },
-    {
-      "cluster_id": 30,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0171",
-      "representative_posted_date": "2026-11-19T05:00:00Z",
-      "representative_length": 711,
-      "representative_excerpt": "Bad actors increasingly impersonate verified local businesses through spoofed caller IDs, fake search ads, and fraudulent Google Business Profile edits, draining consumer trust and forcing small firms to spend scarce capital defending their brand identity. Extending liability and clear verification duties to digital platforms and marketplaces that profit...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0171": {
-          "organization": "",
-          "postedDate": "2026-11-19T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "MI",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Ranker, Nate",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7189213562373095
-    },
-    {
-      "cluster_id": 29,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0172",
-      "representative_posted_date": "2026-11-19T05:00:00Z",
-      "representative_length": 3385,
-      "representative_excerpt": "Section V states no dollar benefit at all. \"Anticipated Benefits of Rulemaking\" describes the rule's benefits qualitatively: realigning platform incentives, building on existing measures, imposing social costs on the parties best placed to reduce them. It contains no dollar figure and no baseline. That baseline is what Question D.1.c asks for. If the...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0172": {
-          "organization": "",
-          "postedDate": "2026-11-19T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Agent, Frey",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7189213562373095
-    },
-    {
-      "cluster_id": 128,
+      "cluster_id": 151,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0010",
@@ -1805,10 +2329,118 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7185642133801666
+      "presentation_score": 0.6766666666666667
     },
     {
-      "cluster_id": 35,
+      "cluster_id": 54,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0174",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 4680,
+      "representative_excerpt": "Promptly investigate reported ads and linked sites. When impersonation fraud is confirmed, remove the ads, stop their paid promotion and optimization, restrict repeat offenders proportionately, and address closely related reposting. Give those wrongly flagged a timely way to appeal. Set response deadlines using evidence of practical feasibility. 5....",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0174": {
+          "organization": "",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "AL",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Gross, Joan",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6733333333333333
+    },
+    {
+      "cluster_id": 57,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0171",
+      "representative_posted_date": "2026-11-19T05:00:00Z",
+      "representative_length": 711,
+      "representative_excerpt": "Bad actors increasingly impersonate verified local businesses through spoofed caller IDs, fake search ads, and fraudulent Google Business Profile edits, draining consumer trust and forcing small firms to spend scarce capital defending their brand identity. Extending liability and clear verification duties to digital platforms and marketplaces that profit...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0171": {
+          "organization": "",
+          "postedDate": "2026-11-19T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "MI",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Ranker, Nate",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6716666666666666
+    },
+    {
+      "cluster_id": 56,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0172",
+      "representative_posted_date": "2026-11-19T05:00:00Z",
+      "representative_length": 3385,
+      "representative_excerpt": "Section V states no dollar benefit at all. \"Anticipated Benefits of Rulemaking\" describes the rule's benefits qualitatively: realigning platform incentives, building on existing measures, imposing social costs on the parties best placed to reduce them. It contains no dollar figure and no baseline. That baseline is what Question D.1.c asks for. If the...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0172": {
+          "organization": "",
+          "postedDate": "2026-11-19T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Agent, Frey",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6716666666666666
+    },
+    {
+      "cluster_id": 62,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0165",
@@ -1841,46 +2473,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7171356419515952
+      "presentation_score": 0.6699999999999999
     },
     {
-      "cluster_id": 41,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0159",
-      "representative_posted_date": "2026-11-16T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Older adults experience higher rates of victimization due to a variety of factors. Studies indicate that aging can significantly increase susceptibility (Alberts, 2026). Older adults report a median loss of around $1000 compared to younger adults whose average median loss is around $550 (Alberts, 2026). Older adults are more susceptible to government...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0159": {
-          "organization": "",
-          "postedDate": "2026-11-16T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "KS",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Seymour, Chanda",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7135642133801666
-    },
-    {
-      "cluster_id": 39,
+      "cluster_id": 66,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0161",
@@ -1913,10 +2509,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7135642133801666
+      "presentation_score": 0.6666666666666666
     },
     {
-      "cluster_id": 119,
+      "cluster_id": 143,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0020",
@@ -1949,10 +2545,118 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.702849927665881
+      "presentation_score": 0.66
     },
     {
-      "cluster_id": 54,
+      "cluster_id": 11,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0253",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4999,
+      "representative_excerpt": "TBA has worked closely with the FCIC to support and expand its efforts to combat financial fraud and other organized financial crimes. R207000 Page 2 of 3 Texas banks dedicate significant resources to combating financial fraud and scams through transaction monitoring, customer education, employee training, and...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0253": {
+          "organization": "Texas Bankers Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Texas Bankers Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.66
+    },
+    {
+      "cluster_id": 9,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0257",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Sincerely, Jennifer Hanks Senior Director, Brand Protection American Apparel & Footwear Association 6 Ferguson, Andrew & Muffarige, Christoper, \u201cIf Big Tech Doesn\u2019t Curb Scams, They\u2019ll Answer for It: FTC Chair\u201d, Bloomberg Law, Sept. 28, 2025, https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/if-big-tech-doesnt-curb-scams-theyll-answer...",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0257": {
+          "organization": "American Apparel & Footwear Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from American Apparel & Footwear Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.66
+    },
+    {
+      "cluster_id": 1,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0294",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 1073,
+      "representative_excerpt": "Issue a Final Rule on Impersonation to include a baseline prohibition to protect individuals. 2. Publish the findings from the Commission\u2019s 2023 6(b) study on how social media platforms screen advertisements for fraudulent products and scams. 3. Amend the definition in the ANPRM to include...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0294": {
+          "organization": "Center for AI and Digital Policy",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Center for AI and Digital Policy",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.66
+    },
+    {
+      "cluster_id": 80,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0146",
@@ -1985,10 +2689,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7010642133801666
+      "presentation_score": 0.655
     },
     {
-      "cluster_id": 60,
+      "cluster_id": 85,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0140",
@@ -2021,10 +2725,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6957070705230237
+      "presentation_score": 0.6499999999999999
     },
     {
-      "cluster_id": 59,
+      "cluster_id": 84,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0141",
@@ -2057,10 +2761,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6957070705230237
+      "presentation_score": 0.6499999999999999
     },
     {
-      "cluster_id": 67,
+      "cluster_id": 92,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0133",
@@ -2093,10 +2797,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6921356419515952
+      "presentation_score": 0.6466666666666666
     },
     {
-      "cluster_id": 74,
+      "cluster_id": 99,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0126",
@@ -2129,10 +2833,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6903499276658809
+      "presentation_score": 0.645
     },
     {
-      "cluster_id": 32,
+      "cluster_id": 59,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0169",
@@ -2165,10 +2869,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.6871356419515954
+      "presentation_score": 0.6400000000000001
     },
     {
-      "cluster_id": 107,
+      "cluster_id": 132,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0033",
@@ -2201,10 +2905,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6742784990944523
+      "presentation_score": 0.63
     },
     {
-      "cluster_id": 108,
+      "cluster_id": 133,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0032",
@@ -2237,10 +2941,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6707070705230237
+      "presentation_score": 0.6266666666666666
     },
     {
-      "cluster_id": 112,
+      "cluster_id": 137,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0028",
@@ -2273,10 +2977,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6635642133801666
+      "presentation_score": 0.62
     },
     {
-      "cluster_id": 110,
+      "cluster_id": 135,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0030",
@@ -2309,10 +3013,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6635642133801666
+      "presentation_score": 0.62
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 16,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0230",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4999,
+      "representative_excerpt": "N o v e m b e r 3 0 , 2 0 2 6 F e d e r a l T r a d e C o m m i s s i o n O f f i c e o f t h e S e c r e t a r y 6 0 0 P e n n s y l v a n i a A v e n u e N W W a s h i n g t o n , D C 2 0 5 8 0 U n i t e d S t a t e s o f A m e r i c a R e : 1 6 C F R P a r t 4 6 1 \u2013 I m p e r s o n a t i o n R u l e , M a t t e r N o . R 2 0 7 0 0 0 | P u b l i c C o m...",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0230": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Rafa\u0142 Brzoska Foundation",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.61
+    },
+    {
+      "cluster_id": 30,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0199",
@@ -2345,154 +3085,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6514213562373096
+      "presentation_score": 0.6033333333333334
     },
     {
-      "cluster_id": 25,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0176",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 4932,
-      "representative_excerpt": "Avoid a general duty to monitor third-party content. In Calise v. Meta, the Ninth Circuit barred claims whose duty required vetting third-party ads, let contract claims based on Meta's anti-scam promises proceed, and held Meta's ad solicitation and assistance facially neutral (Goldman 2024, https://blog.ericgoldman.org/archives/2024/06/ninth-circuit-does...",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0176": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Anonymous",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6460642133801667
-    },
-    {
-      "cluster_id": 23,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0178",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 4201,
-      "representative_excerpt": "Reporting cited in the ANPRM says one major platform banned an advertiser only at 95 percent certainty of fraud, and charged suspected scammers higher ad prices instead of removing them [1, n.31]. A platform that charges a suspected scammer more is selling the scam. End it. 1. Amend the Impersonation Rule (D.1, D.1.a). Add a platform provision to Part 461....",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0178": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Snelling, Alec",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6460642133801667
-    },
-    {
-      "cluster_id": 19,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0182",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 1840,
-      "representative_excerpt": "\u200b3. Expand Enforcement Funding: Ensure the FTC and Department of Justice have the resources needed to dismantle overseas and domestic impersonation...",
-      "representative_signal_score": 2,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0182": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "CA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Muller, Jack",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6460642133801667
-    },
-    {
-      "cluster_id": 15,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0187",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 2899,
-      "representative_excerpt": "In particular, I support requirements that platforms: 1. Verify advertiser identity and evaluate advertisements before they are posted, especially ads that use government or well-known business names, seals, or marks; 2. Provide a clear, conspicuous way for users to report suspected impersonation ads; 3. Investigate suspected impersonation ads promptly and...",
-      "representative_signal_score": 2,
-      "representative_stance": "positive",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0187": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "CA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Redfearn, Bo",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6460642133801667
-    },
-    {
-      "cluster_id": 125,
+      "cluster_id": 148,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0014",
@@ -2525,10 +3121,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6439213562373094
+      "presentation_score": 0.6016666666666667
     },
     {
-      "cluster_id": 124,
+      "cluster_id": 147,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0015",
@@ -2561,10 +3157,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6439213562373094
+      "presentation_score": 0.6016666666666667
     },
     {
-      "cluster_id": 126,
+      "cluster_id": 149,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0013",
@@ -2597,10 +3193,154 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6421356419515951
+      "presentation_score": 0.6
     },
     {
-      "cluster_id": 33,
+      "cluster_id": 52,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0176",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 4932,
+      "representative_excerpt": "Avoid a general duty to monitor third-party content. In Calise v. Meta, the Ninth Circuit barred claims whose duty required vetting third-party ads, let contract claims based on Meta's anti-scam promises proceed, and held Meta's ad solicitation and assistance facially neutral (Goldman 2024, https://blog.ericgoldman.org/archives/2024/06/ninth-circuit-does...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0176": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Anonymous",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5983333333333334
+    },
+    {
+      "cluster_id": 50,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0178",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 4201,
+      "representative_excerpt": "Reporting cited in the ANPRM says one major platform banned an advertiser only at 95 percent certainty of fraud, and charged suspected scammers higher ad prices instead of removing them [1, n.31]. A platform that charges a suspected scammer more is selling the scam. End it. 1. Amend the Impersonation Rule (D.1, D.1.a). Add a platform provision to Part 461....",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0178": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Snelling, Alec",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5983333333333334
+    },
+    {
+      "cluster_id": 46,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0182",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 1840,
+      "representative_excerpt": "\u200b3. Expand Enforcement Funding: Ensure the FTC and Department of Justice have the resources needed to dismantle overseas and domestic impersonation...",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0182": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "CA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Muller, Jack",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5983333333333334
+    },
+    {
+      "cluster_id": 42,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0187",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 2899,
+      "representative_excerpt": "In particular, I support requirements that platforms: 1. Verify advertiser identity and evaluate advertisements before they are posted, especially ads that use government or well-known business names, seals, or marks; 2. Provide a clear, conspicuous way for users to report suspected impersonation ads; 3. Investigate suspected impersonation ads promptly and...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0187": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "CA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Redfearn, Bo",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5983333333333334
+    },
+    {
+      "cluster_id": 60,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0168",
@@ -2633,10 +3373,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6371356419515953
+      "presentation_score": 0.5900000000000001
     },
     {
-      "cluster_id": 51,
+      "cluster_id": 77,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0149",
@@ -2669,10 +3409,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.622849927665881
+      "presentation_score": 0.5766666666666667
     },
     {
-      "cluster_id": 65,
+      "cluster_id": 90,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0135",
@@ -2705,10 +3445,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6139213562373096
+      "presentation_score": 0.5683333333333334
     },
     {
-      "cluster_id": 72,
+      "cluster_id": 97,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0128",
@@ -2741,10 +3481,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.610349927665881
+      "presentation_score": 0.5650000000000001
     },
     {
-      "cluster_id": 101,
+      "cluster_id": 126,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0040",
@@ -2777,10 +3517,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6067784990944525
+      "presentation_score": 0.5616666666666666
     },
     {
-      "cluster_id": 100,
+      "cluster_id": 125,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0041",
@@ -2813,10 +3553,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6067784990944525
+      "presentation_score": 0.5616666666666666
     },
     {
-      "cluster_id": 109,
+      "cluster_id": 134,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0031",
@@ -2849,10 +3589,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5889213562373096
+      "presentation_score": 0.545
     },
     {
-      "cluster_id": 113,
+      "cluster_id": 138,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0026",
@@ -2885,10 +3625,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5746356419515953
+      "presentation_score": 0.5316666666666667
     },
     {
-      "cluster_id": 116,
+      "cluster_id": 141,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0023",
@@ -2921,16 +3661,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.572849927665881
+      "presentation_score": 0.53
     },
     {
-      "cluster_id": 9,
+      "cluster_id": 27,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0193",
-      "representative_posted_date": "2026-11-25T05:00:00Z",
-      "representative_length": 180,
-      "representative_excerpt": "I was contacted by a man who also posted on FB. The post stated he was a Federal agent working with the grant division. $200,000 later I found out it was a big scam. Public beware!",
+      "representative_comment_id": "FTC-2026-1552-0210",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 148,
+      "representative_excerpt": "Please see the two attached files: first, a one-page summary of my comment; second, the full comment with details, evidence, and a table of results.",
       "representative_signal_score": 1,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -2939,15 +3679,15 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0193": {
+        "FTC-2026-1552-0210": {
           "organization": "",
-          "postedDate": "2026-11-25T05:00:00Z",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "GA",
-          "country": "United States",
+          "stateProvinceRegion": "",
+          "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Harrison, Melody",
+          "title": "Comment from Anonymous",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -2957,82 +3697,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5696356419515952
+      "presentation_score": 0.53
     },
     {
-      "cluster_id": 24,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0177",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 596,
-      "representative_excerpt": "One thing that is a true nightmare are the 30 calls a day that Medicare beneficiaries get. We then get sent to an \"agent\" to ask us additional questions, and then get slammed with high-pressure tactics to get us enrolled in a \"new plan\". These calls are from spoofed numbers, all persons are foreign, and they do not stop calling in spite of being told to....",
-      "representative_signal_score": 1,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0177": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "WA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Berryman, Ashley",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5660642133801667
-    },
-    {
-      "cluster_id": 17,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0184",
-      "representative_posted_date": "2026-11-23T05:00:00Z",
-      "representative_length": 1179,
-      "representative_excerpt": "In Nov 2022, I contacted a scammer who claims to be a Facebook support staff who would help me on getting my password. The scammer used the name Justin Jones and his phone numbers were ***** and *****. He made me spend $8600 in gift cards for Target and Apple bought at various stores including the now defunct Rite Aid. I made all my purchases on a debit...",
-      "representative_signal_score": 1,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0184": {
-          "organization": "",
-          "postedDate": "2026-11-23T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "NY",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Samuelson , Eric",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5660642133801667
-    },
-    {
-      "cluster_id": 122,
+      "cluster_id": 146,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0017",
@@ -3065,17 +3733,17 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5657070705230238
+      "presentation_score": 0.5233333333333333
     },
     {
-      "cluster_id": 123,
+      "cluster_id": 36,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0016",
-      "representative_posted_date": "2026-10-08T04:00:00Z",
-      "representative_length": 2023,
-      "representative_excerpt": "I did not pay particular attention to that distinction at the time, nor did I regard prominent placement in Google's search results as a warning sign. I entered my personal information and paid approximately $100, believing that I was purchasing a passport renewal service. Shortly afterward, I realized that I was not actually getting a new passport....",
-      "representative_signal_score": 2,
+      "representative_comment_id": "FTC-2026-1552-0193",
+      "representative_posted_date": "2026-11-25T05:00:00Z",
+      "representative_length": 180,
+      "representative_excerpt": "I was contacted by a man who also posted on FB. The post stated he was a Federal agent working with the grant division. $200,000 later I found out it was a big scam. Public beware!",
+      "representative_signal_score": 1,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -3083,15 +3751,15 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0016": {
+        "FTC-2026-1552-0193": {
           "organization": "",
-          "postedDate": "2026-10-08T04:00:00Z",
+          "postedDate": "2026-11-25T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "FL",
+          "stateProvinceRegion": "GA",
           "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from Smith, Eric",
+          "title": "Comment from Harrison, Melody",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -3101,10 +3769,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5639213562373095
+      "presentation_score": 0.5216666666666667
     },
     {
-      "cluster_id": 132,
+      "cluster_id": 51,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0177",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 596,
+      "representative_excerpt": "One thing that is a true nightmare are the 30 calls a day that Medicare beneficiaries get. We then get sent to an \"agent\" to ask us additional questions, and then get slammed with high-pressure tactics to get us enrolled in a \"new plan\". These calls are from spoofed numbers, all persons are foreign, and they do not stop calling in spite of being told to....",
+      "representative_signal_score": 1,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0177": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "WA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Berryman, Ashley",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5183333333333334
+    },
+    {
+      "cluster_id": 44,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0184",
+      "representative_posted_date": "2026-11-23T05:00:00Z",
+      "representative_length": 1179,
+      "representative_excerpt": "In Nov 2022, I contacted a scammer who claims to be a Facebook support staff who would help me on getting my password. The scammer used the name Justin Jones and his phone numbers were ***** and *****. He made me spend $8600 in gift cards for Target and Apple bought at various stores including the now defunct Rite Aid. I made all my purchases on a debit...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0184": {
+          "organization": "",
+          "postedDate": "2026-11-23T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "NY",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Samuelson , Eric",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5183333333333334
+    },
+    {
+      "cluster_id": 155,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0006",
@@ -3137,10 +3877,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5532070705230239
+      "presentation_score": 0.5116666666666667
     },
     {
-      "cluster_id": 135,
+      "cluster_id": 158,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0002",
@@ -3173,16 +3913,52 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5514213562373096
+      "presentation_score": 0.51
+    },
+    {
+      "cluster_id": 21,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0222",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 134,
+      "representative_excerpt": "R207000). We strongly support the Commission\u2019s continued examination of digital marketplace platforms and their advertising practices.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0222": {
+          "organization": "Bank Policy Institute and American Bankers Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "PII Comment from Bank Policy Institute and American Bankers Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.49999999999999994
     },
     {
       "cluster_id": 13,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0189",
-      "representative_posted_date": "2026-11-24T05:00:00Z",
-      "representative_length": 402,
-      "representative_excerpt": "The Independent Community Bankers of America (ICBA) appreciates the opportunity to submit the attached comment on the Federal Trade Commission\u2019s advance notice of proposed rulemaking considering whether to update the Rule on Impersonation of Government and Businesses to address the role that search engines, social media, and other digital marketplace...",
+      "representative_comment_id": "FTC-2026-1552-0246",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 1056,
+      "representative_excerpt": "To what extent do members report fraudulent transactions originating from online commerce originating from intentionally misleading or deceptive profiles? Daily. The largest segment (52%) of unrecoverable debit and credit card fraud losses are a result of digital wallet account takeovers, many of which occur through a fictitious website's checkout process...",
       "representative_signal_score": 0,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -3191,28 +3967,64 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "FTC-2026-1552-0189": {
-          "organization": "Independent Community Bankers of America (ICBA)",
-          "postedDate": "2026-11-24T05:00:00Z",
+        "FTC-2026-1552-0246": {
+          "organization": "Citizens Equity First Credit Union",
+          "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Independent Community Bankers of America (ICBA)",
+          "title": "Comment from Citizens Equity First Credit Union",
           "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.5378499276658809
+      "presentation_score": 0.49999999999999994
     },
     {
-      "cluster_id": 61,
+      "cluster_id": 10,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0256",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 169,
+      "representative_excerpt": "The North American Insulation Manufacturers Association (\"NAIMA\") submits the attached comments on the Federal Trade Commission's Impersonation Rule, Matter No. R207000.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0256": {
+          "organization": "North American Insulation Manufacturers Association (NAIMA)",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from North American Insulation Manufacturers Association (NAIMA)",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.49999999999999994
+    },
+    {
+      "cluster_id": 86,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0139",
@@ -3245,10 +4057,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5357070705230238
+      "presentation_score": 0.49000000000000005
     },
     {
-      "cluster_id": 62,
+      "cluster_id": 40,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0189",
+      "representative_posted_date": "2026-11-24T05:00:00Z",
+      "representative_length": 402,
+      "representative_excerpt": "The Independent Community Bankers of America (ICBA) appreciates the opportunity to submit the attached comment on the Federal Trade Commission\u2019s advance notice of proposed rulemaking considering whether to update the Rule on Impersonation of Government and Businesses to address the role that search engines, social media, and other digital marketplace...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0189": {
+          "organization": "Independent Community Bankers of America (ICBA)",
+          "postedDate": "2026-11-24T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Independent Community Bankers of America (ICBA)",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.49
+    },
+    {
+      "cluster_id": 87,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0138",
@@ -3281,10 +4129,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5339213562373095
+      "presentation_score": 0.4883333333333334
     },
     {
-      "cluster_id": 68,
+      "cluster_id": 93,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0132",
@@ -3317,10 +4165,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5321356419515952
+      "presentation_score": 0.4866666666666667
     },
     {
-      "cluster_id": 87,
+      "cluster_id": 112,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0113",
@@ -3353,10 +4201,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.530349927665881
+      "presentation_score": 0.48500000000000004
     },
     {
-      "cluster_id": 86,
+      "cluster_id": 111,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0114",
@@ -3389,10 +4237,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.530349927665881
+      "presentation_score": 0.48500000000000004
     },
     {
-      "cluster_id": 92,
+      "cluster_id": 117,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0060",
@@ -3425,10 +4273,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5285642133801667
+      "presentation_score": 0.4833333333333334
     },
     {
-      "cluster_id": 91,
+      "cluster_id": 116,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0062",
@@ -3461,46 +4309,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5285642133801667
+      "presentation_score": 0.4833333333333334
     },
     {
-      "cluster_id": 44,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0156",
-      "representative_posted_date": "2026-11-13T05:00:00Z",
-      "representative_length": 346,
-      "representative_excerpt": "Several sites are falsely showing as official American Welding Society branded bookstores selling AWS content in PDF for pennies on the dollar. We have had 2 taken down but there are more sites that don't brand themselves as AWS but still sell PDF's. Getting hosts to remove these sites or block them is getting harder and harder and we need help",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0156": {
-          "organization": "American Welding Society",
-          "postedDate": "2026-11-13T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from American Welding Society",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.5182070705230238
-    },
-    {
-      "cluster_id": 106,
+      "cluster_id": 131,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0034",
@@ -3533,10 +4345,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.517849927665881
+      "presentation_score": 0.4733333333333334
     },
     {
-      "cluster_id": 105,
+      "cluster_id": 130,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0035",
@@ -3569,10 +4381,97 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.517849927665881
+      "presentation_score": 0.4733333333333334
     },
     {
-      "cluster_id": 111,
+      "cluster_id": 70,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0156",
+      "representative_posted_date": "2026-11-13T05:00:00Z",
+      "representative_length": 346,
+      "representative_excerpt": "Several sites are falsely showing as official American Welding Society branded bookstores selling AWS content in PDF for pennies on the dollar. We have had 2 taken down but there are more sites that don't brand themselves as AWS but still sell PDF's. Getting hosts to remove these sites or block them is getting harder and harder and we need help",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0156": {
+          "organization": "American Welding Society",
+          "postedDate": "2026-11-13T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from American Welding Society",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.4716666666666666
+    },
+    {
+      "cluster_id": 23,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0219",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 567,
+      "representative_excerpt": "These ads appear in-between rounds of game play in Mahjongg from Unirise Studio. The ads use what appears to be footage from Amazon sources to promote authenticity. The ads claim to offer potentially valuable merchandise for a low bulk price. As I have not received such a package, I cannot testify as to the actual contents. Please enact legislation to...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0219": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "PA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from McGinley, David",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "FTC-2026-1552-0022": {
+          "organization": "",
+          "postedDate": "2026-10-13T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "NY",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Ellis, Nathaniel",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4689811628940189
+    },
+    {
+      "cluster_id": 136,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0029",
@@ -3605,10 +4504,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5035642133801667
+      "presentation_score": 0.4600000000000001
     },
     {
-      "cluster_id": 6,
+      "cluster_id": 33,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0196",
@@ -3641,10 +4540,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4896356419515952
+      "presentation_score": 0.44166666666666665
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 32,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0197",
@@ -3677,10 +4576,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4896356419515952
+      "presentation_score": 0.44166666666666665
     },
     {
-      "cluster_id": 127,
+      "cluster_id": 150,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0012",
@@ -3713,82 +4612,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.48034992766588097
+      "presentation_score": 0.4383333333333334
     },
     {
-      "cluster_id": 34,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0166",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 371,
-      "representative_excerpt": "In attempting to renew my US Coast Guard boat documentation, I searched the internet for a portal and found one that appeared at the top of the search and used coast guard in the text (photo attached). This organization is using a misleading technique to confuse consumers in order to get between the consumer and the government portal in order to extract...",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0166": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Jacoby, E",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.47713564195159525
-    },
-    {
-      "cluster_id": 42,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0158",
-      "representative_posted_date": "2026-11-16T05:00:00Z",
-      "representative_length": 439,
-      "representative_excerpt": "I am seeing AI generated advertisements that look like legitimate news shows, targeting seniors on Medicare and Medicaid. It is obvious to most that these are not real people and likely not a real service., but to elderly people facing cognitive decline and financial stress, these advertisements steal away what little money and hope they have. I would love...",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0158": {
-          "organization": "",
-          "postedDate": "2026-11-16T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "VA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Ossman, Candice",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.47356421338016663
-    },
-    {
-      "cluster_id": 133,
+      "cluster_id": 156,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0005",
@@ -3821,10 +4648,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4732070705230238
+      "presentation_score": 0.4316666666666667
     },
     {
-      "cluster_id": 131,
+      "cluster_id": 154,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0007",
@@ -3857,10 +4684,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4732070705230238
+      "presentation_score": 0.4316666666666667
     },
     {
-      "cluster_id": 46,
+      "cluster_id": 61,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0166",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 371,
+      "representative_excerpt": "In attempting to renew my US Coast Guard boat documentation, I searched the internet for a portal and found one that appeared at the top of the search and used coast guard in the text (photo attached). This organization is using a misleading technique to confuse consumers in order to get between the consumer and the government portal in order to extract...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0166": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Jacoby, E",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.43
+    },
+    {
+      "cluster_id": 68,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0158",
+      "representative_posted_date": "2026-11-16T05:00:00Z",
+      "representative_length": 439,
+      "representative_excerpt": "I am seeing AI generated advertisements that look like legitimate news shows, targeting seniors on Medicare and Medicaid. It is obvious to most that these are not real people and likely not a real service., but to elderly people facing cognitive decline and financial stress, these advertisements steal away what little money and hope they have. I would love...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0158": {
+          "organization": "",
+          "postedDate": "2026-11-16T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "VA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Ossman, Candice",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.42666666666666664
+    },
+    {
+      "cluster_id": 72,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0154",
@@ -3893,10 +4792,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4664213562373095
+      "presentation_score": 0.42
     },
     {
-      "cluster_id": 50,
+      "cluster_id": 25,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0215",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 78,
+      "representative_excerpt": "Comment submitted on behalf of the Household & Commercial Products Association",
+      "representative_signal_score": -1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0215": {
+          "organization": "Household & Commercial Products Association",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Household & Commercial Products Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.42
+    },
+    {
+      "cluster_id": 14,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "FTC-2026-1552-0238",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 13,
+      "representative_excerpt": "SIFMA Comment",
+      "representative_signal_score": -1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "FTC-2026-1552-0238": {
+          "organization": "SIFMA",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "PII Comment from SIFMA",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.42
+    },
+    {
+      "cluster_id": 76,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0150",
@@ -3929,10 +4900,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.46284992766588096
+      "presentation_score": 0.41666666666666663
     },
     {
-      "cluster_id": 49,
+      "cluster_id": 75,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0151",
@@ -3965,10 +4936,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.46284992766588096
+      "presentation_score": 0.41666666666666663
     },
     {
-      "cluster_id": 48,
+      "cluster_id": 74,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0152",
@@ -4001,10 +4972,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.46284992766588096
+      "presentation_score": 0.41666666666666663
     },
     {
-      "cluster_id": 47,
+      "cluster_id": 73,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0153",
@@ -4037,10 +5008,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.46284992766588096
+      "presentation_score": 0.41666666666666663
     },
     {
-      "cluster_id": 56,
+      "cluster_id": 82,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0144",
@@ -4073,10 +5044,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4610642133801667
+      "presentation_score": 0.415
     },
     {
-      "cluster_id": 52,
+      "cluster_id": 78,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0148",
@@ -4109,10 +5080,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4610642133801667
+      "presentation_score": 0.415
     },
     {
-      "cluster_id": 64,
+      "cluster_id": 89,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0136",
@@ -4145,10 +5116,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4539213562373095
+      "presentation_score": 0.4083333333333333
     },
     {
-      "cluster_id": 63,
+      "cluster_id": 88,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0137",
@@ -4181,10 +5152,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4539213562373095
+      "presentation_score": 0.4083333333333333
     },
     {
-      "cluster_id": 66,
+      "cluster_id": 91,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0134",
@@ -4217,10 +5188,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4521356419515952
+      "presentation_score": 0.4066666666666666
     },
     {
-      "cluster_id": 88,
+      "cluster_id": 113,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0112",
@@ -4253,10 +5224,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 85,
+      "cluster_id": 110,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0115",
@@ -4289,10 +5260,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 84,
+      "cluster_id": 109,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0116",
@@ -4325,10 +5296,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 83,
+      "cluster_id": 108,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0117",
@@ -4361,10 +5332,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 82,
+      "cluster_id": 107,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0118",
@@ -4397,10 +5368,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 81,
+      "cluster_id": 106,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0119",
@@ -4433,10 +5404,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 79,
+      "cluster_id": 104,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0121",
@@ -4469,10 +5440,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 77,
+      "cluster_id": 102,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0123",
@@ -4505,10 +5476,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 76,
+      "cluster_id": 101,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0124",
@@ -4541,10 +5512,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 75,
+      "cluster_id": 100,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0125",
@@ -4577,10 +5548,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 71,
+      "cluster_id": 96,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0129",
@@ -4613,10 +5584,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 70,
+      "cluster_id": 95,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0130",
@@ -4649,10 +5620,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45034992766588094
+      "presentation_score": 0.40499999999999997
     },
     {
-      "cluster_id": 99,
+      "cluster_id": 124,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0044",
@@ -4685,10 +5656,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 98,
+      "cluster_id": 123,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0046",
@@ -4721,10 +5692,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 97,
+      "cluster_id": 122,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0049",
@@ -4757,10 +5728,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 96,
+      "cluster_id": 121,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0051",
@@ -4793,10 +5764,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 95,
+      "cluster_id": 120,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0053",
@@ -4829,10 +5800,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 94,
+      "cluster_id": 119,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0055",
@@ -4865,10 +5836,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 93,
+      "cluster_id": 118,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0057",
@@ -4901,10 +5872,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 90,
+      "cluster_id": 115,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0092",
@@ -4937,10 +5908,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 89,
+      "cluster_id": 114,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0094",
@@ -4973,10 +5944,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.44856421338016667
+      "presentation_score": 0.4033333333333333
     },
     {
-      "cluster_id": 104,
+      "cluster_id": 129,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0036",
@@ -5009,10 +5980,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4396356419515952
+      "presentation_score": 0.39499999999999996
     },
     {
-      "cluster_id": 57,
+      "cluster_id": 83,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0143",
@@ -5045,46 +6016,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.4310642133801666
+      "presentation_score": 0.385
     },
     {
-      "cluster_id": 117,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "FTC-2026-1552-0022",
-      "representative_posted_date": "2026-10-13T04:00:00Z",
-      "representative_length": 607,
-      "representative_excerpt": "I support requiring online platforms to take reasonable steps to prevent fraudulent advertisements that impersonate legitimate businesses or government agencies. However, I think the final rule should clearly define what reasonable verification looks like instead of leaving companies to determine that on their own. At a minimum, stronger verification...",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "FTC-2026-1552-0022": {
-          "organization": "",
-          "postedDate": "2026-10-13T04:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "NY",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Ellis, Nathaniel",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.4128499276658809
-    },
-    {
-      "cluster_id": 115,
+      "cluster_id": 140,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0024",
@@ -5117,10 +6052,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4128499276658809
+      "presentation_score": 0.37
     },
     {
-      "cluster_id": 114,
+      "cluster_id": 139,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0025",
@@ -5153,10 +6088,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4128499276658809
+      "presentation_score": 0.37
     },
     {
-      "cluster_id": 120,
+      "cluster_id": 144,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0019",
@@ -5189,10 +6124,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4057070705230238
+      "presentation_score": 0.3633333333333333
     },
     {
-      "cluster_id": 129,
+      "cluster_id": 152,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0009",
@@ -5225,10 +6160,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3985642133801666
+      "presentation_score": 0.35666666666666663
     },
     {
-      "cluster_id": 37,
+      "cluster_id": 64,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "FTC-2026-1552-0163",
@@ -5261,7 +6196,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.39534992766588095
+      "presentation_score": 0.3483333333333334
     }
   ],
   "comments_clusters_path": "data/comments/FTC-2026-1552.csv",
@@ -5269,18 +6204,18 @@
   "government_submissions": [],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.20863309352517986,
-  "comments_first_page_coverage_count": 29,
-  "comments_clusters_total_available": 135,
-  "comments_clusters_displayed": 135,
-  "comments_first_page_high_signal_clusters": 25,
-  "comments_first_page_novelty_clusters": 14,
+  "comments_first_page_coverage_share": 0.20710059171597633,
+  "comments_first_page_coverage_count": 35,
+  "comments_clusters_total_available": 158,
+  "comments_clusters_displayed": 158,
+  "comments_first_page_high_signal_clusters": 23,
+  "comments_first_page_novelty_clusters": 22,
   "comments_first_page_stance_counts": {
-    "neutral": 14,
     "negative": 8,
+    "neutral": 14,
     "positive": 3
   },
-  "comments_first_page_unique_days": 18,
+  "comments_first_page_unique_days": 11,
   "summary_available": true,
   "raw_summary_available": true,
   "argument_graph_available": true,

@@ -9,9 +9,9 @@
   "comment_action_url": "https://www.regulations.gov/commenton/IRS-2026-1321-0001",
   "comment_action_label": "Comment",
   "comment_action_supported": true,
-  "comment_action_status_code": 403,
-  "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-11-30T11:02:55.681912+00:00",
+  "comment_action_status_code": null,
+  "comment_action_error": null,
+  "comment_action_checked_at": null,
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -34,12 +34,12 @@
   "comment_end_date": "2026-12-01T04:59:59Z",
   "pass_1_score": 9,
   "pass_2_score": 3,
-  "pass_3_score": 5.310344827586206,
+  "pass_3_score": 5.17741935483871,
   "pass_1_scaled": 0.7063970219823053,
   "pass_2_scaled": 0.6982911831727412,
-  "pass_3_scaled": 0.5873095452447379,
+  "pass_3_scaled": 0.5780646711271549,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.854746362470534,
+  "combined_score": 0.8486229672385154,
   "score_total": 12,
   "pass_2_rule_type": "LEGAL_PROCEDURAL",
   "pass_2_rule_class": "ANALYTICAL_RULEMAKING",
@@ -86,7 +86,7 @@
     "small_entity_impact_rfa_risk"
   ],
   "pass_4_primary_concern": "The proposal supplies a detailed account architecture, but its immediate nationwide implementation, privacy and correction safeguards, stock-risk rationale, and small-trustee burden analysis remain materially under-supported.",
-  "combined_score_pre_pass5": 0.6964474150473302,
+  "combined_score_pre_pass5": 0.6914580720469972,
   "pass_5_alpha": 0.25,
   "pass_5_applicable": true,
   "pass_5_rubric_version": "pass5_structural_integrity_v1",
@@ -478,38 +478,39 @@
   "referenced_comments": [],
   "referenced_comments_count": 0,
   "referenced_comments_mentions": 0,
-  "comments_total": 148,
-  "comments_velocity_total": 134,
-  "comments_public_total_estimate": 134,
-  "comments_fetched": 0,
-  "comments_text_hydrated": 0,
-  "comments_cached_records": 137,
+  "comments_total": 149,
+  "comments_velocity_total": 135,
+  "comments_public_total_estimate": 135,
+  "comments_fetched": 1,
+  "comments_text_hydrated": 1,
+  "comments_cached_records": 138,
   "comments_unique_clusters": 123,
-  "comments_clustered_duplicates": 13,
+  "comments_clustered_duplicates": 14,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
-  "comments_citizen_count": 133,
+  "comments_citizen_count": 134,
   "comments_commenter_type_counts": {
-    "citizen": 133,
+    "citizen": 134,
     "organization_other": 3,
     "government": 1
   },
   "comments_submission_role_counts": {
-    "individual": 134,
+    "individual": 135,
     "government_tribal": 1,
     "organization": 2
   },
   "comments_submission_channel_counts": {
-    "public_portal": 124,
+    "public_portal": 125,
     "other_channel_recorded": 12,
     "agency_material": 1
   },
-  "comments_public_count": 124,
+  "comments_public_count": 125,
   "comments_recorded_count": 12,
   "comments_agency_material_count": 1,
   "comments_unknown_channel_count": 0,
   "comments_new_cluster_count_by_day": {
+    "2026-11-27": 1,
     "2026-11-25": 7,
     "2026-11-23": 3,
     "2026-11-20": 1,
@@ -530,7 +531,7 @@
     "2026-10-13": 23,
     "2026-10-11": 1,
     "2026-10-09": 6,
-    "2026-10-08": 15,
+    "2026-10-08": 14,
     "2026-10-07": 12,
     "2026-10-02": 9
   },
@@ -545,45 +546,44 @@
     "2026-10-14": 1,
     "2026-10-13": 5,
     "2026-10-09": 1,
-    "2026-10-08": 1,
     "2026-10-07": 2,
     "2026-10-02": 3
   },
-  "comments_novel_comment_rate": 0.9051094890510949,
-  "comments_sentiment_positive_pct": 0.12393779470891018,
-  "comments_sentiment_negative_pct": 0.42632607832092295,
-  "comments_sentiment_neutral_pct": 0.44973612697016685,
-  "comments_sentiment_net": -0.30238828361201275,
-  "comments_sentiment_sample_size": 123,
+  "comments_novel_comment_rate": 0.8985507246376812,
+  "comments_sentiment_positive_pct": 0.12332477167404708,
+  "comments_sentiment_negative_pct": 0.4157617665272062,
+  "comments_sentiment_neutral_pct": 0.46091346179874676,
+  "comments_sentiment_net": -0.2924369948531591,
+  "comments_sentiment_sample_size": 124,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 136,
+  "comments_analysis_sample_size": 137,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 136,
-  "comments_representative_prior_selected": 136,
+  "comments_representative_selected": 137,
+  "comments_representative_prior_selected": 137,
   "comments_representative_newly_selected": 0,
   "comments_representative_must_keep": 6,
-  "comments_representative_run_budget": 3,
+  "comments_representative_run_budget": 12,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
     "must_keep": 6,
     "salience_rank": 1,
-    "weighted_fill": 129
+    "weighted_fill": 130
   },
-  "comments_representative_selected_by_counts_total": 136,
+  "comments_representative_selected_by_counts_total": 137,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
   "comments_bulk_last_posted_date": null,
-  "comments_api_last_seen_at": "2026-11-27T06:01:37.339767+00:00",
-  "comments_checked_at": "2026-11-27T06:01:38.476732+00:00",
-  "comments_error": "500 Server Error: Internal Server Error for url: https://api.regulations.gov/v4/comments?filter%5BcommentOnId%5D=09000064b95fcbb6&sort=-postedDate&page%5Bsize%5D=30&page%5Bnumber%5D=1; used_stale_cache",
+  "comments_api_last_seen_at": "2026-12-01T06:55:22.702787+00:00",
+  "comments_checked_at": "2026-12-01T06:55:23.836436+00:00",
+  "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 7,
+      "cluster_id": 8,
       "count": 3,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0144",
@@ -646,10 +646,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7203368801111204
+      "presentation_score": 0.7167654515396918
     },
     {
-      "cluster_id": 88,
+      "cluster_id": 89,
       "count": 3,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0056",
@@ -712,10 +712,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5514479912222315
+      "presentation_score": 0.5510511658254061
     },
     {
-      "cluster_id": 47,
+      "cluster_id": 48,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0101",
@@ -763,10 +763,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6567850487681806
+      "presentation_score": 0.6558591228422547
     },
     {
-      "cluster_id": 12,
+      "cluster_id": 13,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0139",
@@ -814,10 +814,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7197480117311436
+      "presentation_score": 0.7165734085565404
     },
     {
-      "cluster_id": 79,
+      "cluster_id": 80,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0067",
@@ -865,10 +865,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5712294932126251
+      "presentation_score": 0.5705019799851119
     },
     {
-      "cluster_id": 51,
+      "cluster_id": 52,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0096",
@@ -916,10 +916,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5767850487681806
+      "presentation_score": 0.5758591228422547
     },
     {
-      "cluster_id": 27,
+      "cluster_id": 28,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0123",
@@ -967,17 +967,17 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6008591228422547
+      "presentation_score": 0.5990734085565403
     },
     {
-      "cluster_id": 107,
+      "cluster_id": 1,
       "count": 2,
       "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0031",
-      "representative_posted_date": "2026-10-07T04:00:00Z",
-      "representative_length": 269,
-      "representative_excerpt": "re the so-called trump accounts: There needs to be a parental opt-out option (and a child's when they are old enough) , a right for parents to get the child\u2019s records deleted, and the right for them to get the name of every agency and contractor that touches this data.",
-      "representative_signal_score": 1,
+      "representative_comment_id": "IRS-2026-1321-0151",
+      "representative_posted_date": "2026-11-27T05:00:00Z",
+      "representative_length": 1986,
+      "representative_excerpt": "Establish a straightforward parental opt-out procedure before a child reaches adulthood. 2. Allow parents and legal guardians to decline unsolicited contributions. 3. Provide an option to automatically transfer funds into an eligible child\u2019s ABLE account. 4. Establish safeguards for families who inadvertently miss the limited age-17 ABLE rollover window....",
+      "representative_signal_score": 2,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -985,30 +985,30 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "IRS-2026-1321-0031": {
+        "IRS-2026-1321-0151": {
           "organization": "",
-          "postedDate": "2026-10-07T04:00:00Z",
+          "postedDate": "2026-11-27T05:00:00Z",
           "zip": "",
           "city": "",
-          "stateProvinceRegion": "WA",
-          "country": "United States",
+          "stateProvinceRegion": "",
+          "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Brock, Anne",
+          "title": "Comment from Anonymous",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         },
-        "IRS-2026-1321-0025": {
+        "IRS-2026-1321-0052": {
           "organization": "",
-          "postedDate": "2026-10-07T04:00:00Z",
+          "postedDate": "2026-10-08T04:00:00Z",
           "zip": "",
-          "city": "Boise",
-          "stateProvinceRegion": "ID",
+          "city": "North Myrtle Beach",
+          "stateProvinceRegion": "SC",
           "country": "United States",
           "attachmentCount": 0,
-          "title": "Comment from Spenner, Tom",
+          "title": "Comment from Totten , Jennifer",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1018,10 +1018,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.48011838210151386
+      "presentation_score": 0.6508591228422547
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 5,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0147",
@@ -1054,10 +1054,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8654700538379252
+      "presentation_score": 0.8618986252664966
     },
     {
-      "cluster_id": 10,
+      "cluster_id": 11,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0141",
@@ -1090,10 +1090,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8617663501342215
+      "presentation_score": 0.8583271966950681
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 6,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0146",
@@ -1126,10 +1126,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.8354700538379253
+      "presentation_score": 0.8318986252664967
     },
     {
-      "cluster_id": 13,
+      "cluster_id": 14,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0138",
@@ -1162,10 +1162,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7743589427268142
+      "presentation_score": 0.771184339552211
     },
     {
-      "cluster_id": 17,
+      "cluster_id": 18,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0134",
@@ -1198,10 +1198,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6832478316157029
+      "presentation_score": 0.6804700538379251
     },
     {
-      "cluster_id": 24,
+      "cluster_id": 25,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0127",
@@ -1234,10 +1234,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6647293130971844
+      "presentation_score": 0.6626129109807823
     },
     {
-      "cluster_id": 23,
+      "cluster_id": 24,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0128",
@@ -1270,10 +1270,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6647293130971844
+      "presentation_score": 0.6626129109807823
     },
     {
-      "cluster_id": 30,
+      "cluster_id": 31,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0119",
@@ -1306,10 +1306,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6499144982823696
+      "presentation_score": 0.648327196695068
     },
     {
-      "cluster_id": 49,
+      "cluster_id": 50,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0098",
@@ -1342,10 +1342,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6313959797638511
+      "presentation_score": 0.6304700538379252
     },
     {
-      "cluster_id": 55,
+      "cluster_id": 56,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0092",
@@ -1378,10 +1378,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6276922760601474
+      "presentation_score": 0.6268986252664966
     },
     {
-      "cluster_id": 44,
+      "cluster_id": 45,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0105",
@@ -1414,10 +1414,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.6125070908749624
+      "presentation_score": 0.611184339552211
     },
     {
-      "cluster_id": 80,
+      "cluster_id": 81,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0065",
@@ -1450,10 +1450,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6258404242082956
+      "presentation_score": 0.6251129109807824
     },
     {
-      "cluster_id": 76,
+      "cluster_id": 77,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0070",
@@ -1486,10 +1486,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6258404242082956
+      "presentation_score": 0.6251129109807824
     },
     {
-      "cluster_id": 74,
+      "cluster_id": 75,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0072",
@@ -1522,10 +1522,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6258404242082956
+      "presentation_score": 0.6251129109807824
     },
     {
-      "cluster_id": 66,
+      "cluster_id": 67,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0080",
@@ -1558,10 +1558,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6258404242082956
+      "presentation_score": 0.6251129109807824
     },
     {
-      "cluster_id": 59,
+      "cluster_id": 60,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0087",
@@ -1594,10 +1594,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6258404242082956
+      "presentation_score": 0.6251129109807824
     },
     {
-      "cluster_id": 6,
+      "cluster_id": 7,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0145",
@@ -1630,10 +1630,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.6218986252664966
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 3,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0149",
@@ -1666,10 +1666,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.6218986252664966
     },
     {
-      "cluster_id": 1,
+      "cluster_id": 2,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0150",
@@ -1702,10 +1702,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.6218986252664966
     },
     {
-      "cluster_id": 9,
+      "cluster_id": 10,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0142",
@@ -1738,10 +1738,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6217663501342215
+      "presentation_score": 0.6183271966950681
     },
     {
-      "cluster_id": 87,
+      "cluster_id": 88,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0057",
@@ -1774,79 +1774,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6184330168008881
-    },
-    {
-      "cluster_id": 92,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0052",
-      "representative_posted_date": "2026-10-08T04:00:00Z",
-      "representative_length": 1988,
-      "representative_excerpt": "No benefit for older minors. My daughter is not eligible for the 1000 dollar pilot (2025-2028 births only) and is not in any approved broad-based charitable class. Her account would stay at zero, have maybe 6 months to accept a limited 5000 dollars, then convert to a traditional IRA. There was no reason to use her information. 4. Notice after action....",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1321-0052": {
-          "organization": "",
-          "postedDate": "2026-10-08T04:00:00Z",
-          "zip": "",
-          "city": "North Myrtle Beach",
-          "stateProvinceRegion": "SC",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Totten , Jennifer",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6165811649490363
-    },
-    {
-      "cluster_id": 11,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0140",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 1402,
-      "representative_excerpt": "Add a geographic option to the contribution application. The current form covers nationwide, state, and birth-year classes but leaves the contact for smaller areas blank. 3. Allow gradual funding. Let an eligible donor accumulate gifts over time and submit once it reaches the required per-child amount, rather than requiring a single lump sum at the outset....",
-      "representative_signal_score": 2,
-      "representative_stance": "positive",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1321-0140": {
-          "organization": "",
-          "postedDate": "2026-11-20T05:00:00Z",
-          "zip": "",
-          "city": "Portage",
-          "stateProvinceRegion": "MI",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Handlogten, Lance",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.616210794578666
+      "presentation_score": 0.6179700538379251
     },
     {
       "cluster_id": 114,
@@ -1882,7 +1810,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6147293130971845
+      "presentation_score": 0.6143986252664966
     },
     {
       "cluster_id": 110,
@@ -1918,10 +1846,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6147293130971845
+      "presentation_score": 0.6143986252664966
     },
     {
-      "cluster_id": 16,
+      "cluster_id": 12,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1321-0140",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 1402,
+      "representative_excerpt": "Add a geographic option to the contribution application. The current form covers nationwide, state, and birth-year classes but leaves the contact for smaller areas blank. 3. Allow gradual funding. Let an eligible donor accumulate gifts over time and submit once it reaches the required per-child amount, rather than requiring a single lump sum at the outset....",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1321-0140": {
+          "organization": "",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "Portage",
+          "stateProvinceRegion": "MI",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Handlogten, Lance",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6129700538379252
+    },
+    {
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0135",
@@ -1954,7 +1918,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6143589427268141
+      "presentation_score": 0.611184339552211
     },
     {
       "cluster_id": 123,
@@ -2065,7 +2029,7 @@
       "presentation_score": 0.6054700538379252
     },
     {
-      "cluster_id": 28,
+      "cluster_id": 29,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0121",
@@ -2098,10 +2062,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5754700538379253
+      "presentation_score": 0.5736843395522109
     },
     {
-      "cluster_id": 29,
+      "cluster_id": 30,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0120",
@@ -2134,10 +2098,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5717663501342215
+      "presentation_score": 0.5701129109807823
     },
     {
-      "cluster_id": 38,
+      "cluster_id": 39,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0111",
@@ -2170,10 +2134,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5643589427268141
+      "presentation_score": 0.5629700538379252
     },
     {
-      "cluster_id": 35,
+      "cluster_id": 36,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0114",
@@ -2206,10 +2170,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5643589427268141
+      "presentation_score": 0.5629700538379252
     },
     {
-      "cluster_id": 34,
+      "cluster_id": 35,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0115",
@@ -2242,10 +2206,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5643589427268141
+      "presentation_score": 0.5629700538379252
     },
     {
-      "cluster_id": 40,
+      "cluster_id": 41,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0109",
@@ -2278,10 +2242,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5625070908749623
+      "presentation_score": 0.5611843395522109
     },
     {
-      "cluster_id": 50,
+      "cluster_id": 51,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0097",
@@ -2314,10 +2278,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5513959797638511
+      "presentation_score": 0.5504700538379252
     },
     {
-      "cluster_id": 63,
+      "cluster_id": 64,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0083",
@@ -2350,10 +2314,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5458404242082956
+      "presentation_score": 0.5451129109807824
     },
     {
-      "cluster_id": 61,
+      "cluster_id": 62,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0085",
@@ -2386,10 +2350,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5458404242082956
+      "presentation_score": 0.5451129109807824
     },
     {
-      "cluster_id": 84,
+      "cluster_id": 85,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0060",
@@ -2422,7 +2386,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5384330168008882
+      "presentation_score": 0.5379700538379252
     },
     {
       "cluster_id": 96,
@@ -2458,7 +2422,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5365811649490363
+      "presentation_score": 0.5361843395522109
     },
     {
       "cluster_id": 113,
@@ -2494,7 +2458,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5347293130971845
+      "presentation_score": 0.5343986252664966
     },
     {
       "cluster_id": 122,
@@ -2533,7 +2497,7 @@
       "presentation_score": 0.5254700538379252
     },
     {
-      "cluster_id": 18,
+      "cluster_id": 19,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0133",
@@ -2566,10 +2530,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5158404242082956
+      "presentation_score": 0.5133271966950681
     },
     {
-      "cluster_id": 46,
+      "cluster_id": 47,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0103",
@@ -2617,10 +2581,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5078961598792917
+      "presentation_score": 0.5065734085565403
     },
     {
-      "cluster_id": 26,
+      "cluster_id": 27,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0125",
@@ -2653,10 +2617,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4973219056897771
+      "presentation_score": 0.4954700538379252
     },
     {
-      "cluster_id": 42,
+      "cluster_id": 43,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0107",
@@ -2689,10 +2653,61 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.48250709087496224
+      "presentation_score": 0.4811843395522109
     },
     {
-      "cluster_id": 14,
+      "cluster_id": 107,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1321-0031",
+      "representative_posted_date": "2026-10-07T04:00:00Z",
+      "representative_length": 269,
+      "representative_excerpt": "re the so-called trump accounts: There needs to be a parental opt-out option (and a child's when they are old enough) , a right for parents to get the child\u2019s records deleted, and the right for them to get the name of every agency and contractor that touches this data.",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1321-0031": {
+          "organization": "",
+          "postedDate": "2026-10-07T04:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "WA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Brock, Anne",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "IRS-2026-1321-0025": {
+          "organization": "",
+          "postedDate": "2026-10-07T04:00:00Z",
+          "zip": "",
+          "city": "Boise",
+          "stateProvinceRegion": "ID",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Spenner, Tom",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.47978769427082607
+    },
+    {
+      "cluster_id": 15,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0137",
@@ -2740,10 +2755,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.47974801173114356
+      "presentation_score": 0.4765734085565404
     },
     {
-      "cluster_id": 58,
+      "cluster_id": 59,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0089",
@@ -2776,10 +2791,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4676922760601474
+      "presentation_score": 0.4668986252664966
     },
     {
-      "cluster_id": 57,
+      "cluster_id": 58,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0090",
@@ -2812,10 +2827,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4676922760601474
+      "presentation_score": 0.4668986252664966
     },
     {
-      "cluster_id": 56,
+      "cluster_id": 57,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0091",
@@ -2848,10 +2863,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4676922760601474
+      "presentation_score": 0.4668986252664966
     },
     {
-      "cluster_id": 54,
+      "cluster_id": 55,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0093",
@@ -2884,10 +2899,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4676922760601474
+      "presentation_score": 0.4668986252664966
     },
     {
-      "cluster_id": 81,
+      "cluster_id": 82,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0064",
@@ -2920,10 +2935,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 75,
+      "cluster_id": 76,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0071",
@@ -2956,10 +2971,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 70,
+      "cluster_id": 71,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0076",
@@ -2992,10 +3007,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 69,
+      "cluster_id": 70,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0077",
@@ -3028,10 +3043,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 62,
+      "cluster_id": 63,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0084",
@@ -3064,10 +3079,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 60,
+      "cluster_id": 61,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0086",
@@ -3100,10 +3115,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4658404242082956
+      "presentation_score": 0.46511291098078233
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 4,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0148",
@@ -3136,10 +3151,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.46547005383792517
+      "presentation_score": 0.4618986252664966
     },
     {
-      "cluster_id": 8,
+      "cluster_id": 9,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0143",
@@ -3172,10 +3187,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4617663501342215
+      "presentation_score": 0.45832719669506805
     },
     {
-      "cluster_id": 86,
+      "cluster_id": 87,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0058",
@@ -3208,10 +3223,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45843301680088816
+      "presentation_score": 0.4579700538379252
     },
     {
-      "cluster_id": 83,
+      "cluster_id": 84,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0061",
@@ -3244,7 +3259,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45843301680088816
+      "presentation_score": 0.4579700538379252
     },
     {
       "cluster_id": 101,
@@ -3280,7 +3295,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45658116494903633
+      "presentation_score": 0.45618433955221094
     },
     {
       "cluster_id": 99,
@@ -3316,10 +3331,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45658116494903633
+      "presentation_score": 0.45618433955221094
     },
     {
-      "cluster_id": 90,
+      "cluster_id": 91,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0054",
@@ -3352,10 +3367,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45658116494903633
+      "presentation_score": 0.45618433955221094
     },
     {
-      "cluster_id": 89,
+      "cluster_id": 90,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0055",
@@ -3388,7 +3403,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45658116494903633
+      "presentation_score": 0.45618433955221094
     },
     {
       "cluster_id": 112,
@@ -3424,7 +3439,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
       "cluster_id": 111,
@@ -3460,7 +3475,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
       "cluster_id": 109,
@@ -3496,7 +3511,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
       "cluster_id": 108,
@@ -3532,7 +3547,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
       "cluster_id": 105,
@@ -3568,7 +3583,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
       "cluster_id": 104,
@@ -3604,46 +3619,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45472931309718445
+      "presentation_score": 0.45439862526649666
     },
     {
-      "cluster_id": 15,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0136",
-      "representative_posted_date": "2026-11-19T05:00:00Z",
-      "representative_length": 399,
-      "representative_excerpt": "Furthermore, if regulations allow automatic enrollment parents should be able to easily disenroll their children and their information should be immediately removed from all Trump related apps. Parents have rights, and this administration is violating them by taking our children\u2019s information and setting up unauthorized financial accounts in their name....",
-      "representative_signal_score": 0,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1321-0136": {
-          "organization": "",
-          "postedDate": "2026-11-19T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from S, K",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.4543589427268141
-    },
-    {
-      "cluster_id": 37,
+      "cluster_id": 38,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0112",
@@ -3676,7 +3655,43 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.45435894272681404
+      "presentation_score": 0.45297005383792516
+    },
+    {
+      "cluster_id": 16,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1321-0136",
+      "representative_posted_date": "2026-11-19T05:00:00Z",
+      "representative_length": 399,
+      "representative_excerpt": "Furthermore, if regulations allow automatic enrollment parents should be able to easily disenroll their children and their information should be immediately removed from all Trump related apps. Parents have rights, and this administration is violating them by taking our children\u2019s information and setting up unauthorized financial accounts in their name....",
+      "representative_signal_score": 0,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1321-0136": {
+          "organization": "",
+          "postedDate": "2026-11-19T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from S, K",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.45118433955221093
     },
     {
       "cluster_id": 121,
@@ -3715,7 +3730,7 @@
       "presentation_score": 0.4454700538379252
     },
     {
-      "cluster_id": 21,
+      "cluster_id": 22,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0130",
@@ -3748,10 +3763,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.43584042420829555
+      "presentation_score": 0.43332719669506803
     },
     {
-      "cluster_id": 20,
+      "cluster_id": 21,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0131",
@@ -3784,10 +3799,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.43584042420829555
+      "presentation_score": 0.43332719669506803
     },
     {
-      "cluster_id": 19,
+      "cluster_id": 20,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0132",
@@ -3820,10 +3835,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.43584042420829555
+      "presentation_score": 0.43332719669506803
     },
     {
-      "cluster_id": 22,
+      "cluster_id": 23,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0129",
@@ -3856,10 +3871,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.43028486865274
+      "presentation_score": 0.4279700538379252
     },
     {
-      "cluster_id": 25,
+      "cluster_id": 26,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0126",
@@ -3892,10 +3907,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4247293130971844
+      "presentation_score": 0.42261291098078235
     },
     {
-      "cluster_id": 31,
+      "cluster_id": 32,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0118",
@@ -3928,10 +3943,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.40991449828236964
+      "presentation_score": 0.40832719669506806
     },
     {
-      "cluster_id": 33,
+      "cluster_id": 34,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0116",
@@ -3964,10 +3979,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4080626464305178
+      "presentation_score": 0.4065414824093538
     },
     {
-      "cluster_id": 32,
+      "cluster_id": 33,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0117",
@@ -4000,10 +4015,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4080626464305178
+      "presentation_score": 0.4065414824093538
     },
     {
-      "cluster_id": 36,
+      "cluster_id": 37,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0113",
@@ -4036,10 +4051,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.40435894272681405
+      "presentation_score": 0.40297005383792517
     },
     {
-      "cluster_id": 43,
+      "cluster_id": 44,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0106",
@@ -4072,10 +4087,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4025070908749622
+      "presentation_score": 0.4011843395522109
     },
     {
-      "cluster_id": 41,
+      "cluster_id": 42,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0108",
@@ -4108,79 +4123,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4025070908749622
-    },
-    {
-      "cluster_id": 52,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0095",
-      "representative_posted_date": "2026-10-16T04:00:00Z",
-      "representative_length": 417,
-      "representative_excerpt": "It is alarming to me that these accounts can be made in our children's names, and we have no ability to reject this. I do not trust the government involved in my children's financial future, and I want to protect my son's financial privacy. If their intention is to look harmless and philanthropic, forcing these accounts raises red flags....",
-      "representative_signal_score": 0,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1321-0095": {
-          "organization": "",
-          "postedDate": "2026-10-16T04:00:00Z",
-          "zip": "",
-          "city": "Grand Forks",
-          "stateProvinceRegion": "ND",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Feeley, Elizabeth",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.3913959797638511
-    },
-    {
-      "cluster_id": 48,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1321-0100",
-      "representative_posted_date": "2026-10-16T04:00:00Z",
-      "representative_length": 710,
-      "representative_excerpt": "It is unconscionable that the federal government is forcing something like this on us, and I guarantee Donald tRump is making money off of this, making it even more disgusting. For an administration that likes to tell people that they're giving choices back to parents, it's amazing how often they force things on us. You're taking away support for my...",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1321-0100": {
-          "organization": "",
-          "postedDate": "2026-10-16T04:00:00Z",
-          "zip": "",
-          "city": "AUBURN",
-          "stateProvinceRegion": "MA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from CAMPBELL, APRIL",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.3913959797638511
+      "presentation_score": 0.4011843395522109
     },
     {
       "cluster_id": 115,
@@ -4237,6 +4180,78 @@
       "cluster_id": 53,
       "count": 1,
       "page_count": 0,
+      "representative_comment_id": "IRS-2026-1321-0095",
+      "representative_posted_date": "2026-10-16T04:00:00Z",
+      "representative_length": 417,
+      "representative_excerpt": "It is alarming to me that these accounts can be made in our children's names, and we have no ability to reject this. I do not trust the government involved in my children's financial future, and I want to protect my son's financial privacy. If their intention is to look harmless and philanthropic, forcing these accounts raises red flags....",
+      "representative_signal_score": 0,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1321-0095": {
+          "organization": "",
+          "postedDate": "2026-10-16T04:00:00Z",
+          "zip": "",
+          "city": "Grand Forks",
+          "stateProvinceRegion": "ND",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Feeley, Elizabeth",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3904700538379252
+    },
+    {
+      "cluster_id": 49,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1321-0100",
+      "representative_posted_date": "2026-10-16T04:00:00Z",
+      "representative_length": 710,
+      "representative_excerpt": "It is unconscionable that the federal government is forcing something like this on us, and I guarantee Donald tRump is making money off of this, making it even more disgusting. For an administration that likes to tell people that they're giving choices back to parents, it's amazing how often they force things on us. You're taking away support for my...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1321-0100": {
+          "organization": "",
+          "postedDate": "2026-10-16T04:00:00Z",
+          "zip": "",
+          "city": "AUBURN",
+          "stateProvinceRegion": "MA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from CAMPBELL, APRIL",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3904700538379252
+    },
+    {
+      "cluster_id": 54,
+      "count": 1,
+      "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0094",
       "representative_posted_date": "2026-10-14T04:00:00Z",
       "representative_length": 1009,
@@ -4267,10 +4282,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3876922760601474
+      "presentation_score": 0.3868986252664966
     },
     {
-      "cluster_id": 78,
+      "cluster_id": 79,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0068",
@@ -4303,10 +4318,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 77,
+      "cluster_id": 78,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0069",
@@ -4339,10 +4354,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 73,
+      "cluster_id": 74,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0073",
@@ -4375,10 +4390,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 72,
+      "cluster_id": 73,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0074",
@@ -4411,10 +4426,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 71,
+      "cluster_id": 72,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0075",
@@ -4447,10 +4462,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 68,
+      "cluster_id": 69,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0078",
@@ -4483,10 +4498,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 67,
+      "cluster_id": 68,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0079",
@@ -4519,10 +4534,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 65,
+      "cluster_id": 66,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0081",
@@ -4555,10 +4570,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.38584042420829556
+      "presentation_score": 0.3851129109807823
     },
     {
-      "cluster_id": 85,
+      "cluster_id": 86,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0059",
@@ -4591,10 +4606,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.37843301680088814
+      "presentation_score": 0.3779700538379252
     },
     {
-      "cluster_id": 82,
+      "cluster_id": 83,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0062",
@@ -4627,7 +4642,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.37843301680088814
+      "presentation_score": 0.3779700538379252
     },
     {
       "cluster_id": 102,
@@ -4663,7 +4678,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 100,
@@ -4699,7 +4714,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 98,
@@ -4735,7 +4750,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 97,
@@ -4771,7 +4786,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 95,
@@ -4807,7 +4822,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 94,
@@ -4843,7 +4858,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 93,
@@ -4879,10 +4894,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
-      "cluster_id": 91,
+      "cluster_id": 92,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0053",
@@ -4915,7 +4930,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3765811649490363
+      "presentation_score": 0.3761843395522109
     },
     {
       "cluster_id": 106,
@@ -4951,7 +4966,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.37472931309718444
+      "presentation_score": 0.37439862526649664
     },
     {
       "cluster_id": 103,
@@ -4987,7 +5002,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.37472931309718444
+      "presentation_score": 0.37439862526649664
     },
     {
       "cluster_id": 119,
@@ -5098,7 +5113,7 @@
       "presentation_score": 0.3654700538379252
     },
     {
-      "cluster_id": 45,
+      "cluster_id": 46,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0104",
@@ -5131,10 +5146,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3225070908749622
+      "presentation_score": 0.3211843395522109
     },
     {
-      "cluster_id": 39,
+      "cluster_id": 40,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0110",
@@ -5167,10 +5182,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3225070908749622
+      "presentation_score": 0.3211843395522109
     },
     {
-      "cluster_id": 64,
+      "cluster_id": 65,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1321-0082",
@@ -5203,7 +5218,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.30584042420829555
+      "presentation_score": 0.3051129109807823
     }
   ],
   "comments_clusters_path": "data/comments/IRS-2026-1321.csv",
@@ -5222,13 +5237,13 @@
       "withdrawn": false,
       "representative_excerpt": "Direct Responses to Requests for Comment XII. Transition and Reliance Interests XIII. Expected Impacts, Alternatives, Severability, and Compliance XIV. Recommended Regulatory Language and Requested Disposition Appendix A. Complete Coverage Index Appendix B. Sources and Citation Conventions Subsections of Section XIII XIII.A Statement of need and comparison...",
       "source_cluster_ids": [
-        10
+        11
       ]
     }
   ],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.25735294117647056,
+  "comments_first_page_coverage_share": 0.25547445255474455,
   "comments_first_page_coverage_count": 35,
   "comments_clusters_total_available": 123,
   "comments_clusters_displayed": 123,
