@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-03T12:42:31.470248+00:00",
+  "comment_action_checked_at": "2026-12-04T09:42:34.666019+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -39,50 +39,435 @@
   "pass_2_scaled": 0.8642791191702541,
   "pass_3_scaled": 0.6321205588285577,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.6732630333484897,
+  "combined_score": 0.8416105348327494,
   "score_total": 12,
   "pass_2_rule_type": "LEGAL_PROCEDURAL",
   "pass_2_rule_class": "ANALYTICAL_RULEMAKING",
   "pass_2_routine_admin_score": 3,
   "pass_2_material_change_score": 0,
   "pass_2_risk_band": "moderate_analytical_concern",
-  "pass_4_raw": 0,
-  "pass_4_scaled": 0.0,
-  "pass_4_axes": {},
-  "pass_4_domain_means": {},
-  "pass_4_signals": [],
-  "pass_4_primary_concern": null,
-  "combined_score_pre_pass5": null,
-  "pass_5_alpha": null,
-  "pass_5_applicable": null,
-  "pass_5_rubric_version": null,
-  "pass_5_label": null,
-  "pass_5_assessment": null,
-  "pass_5_assessment_tier": null,
-  "pass_5_scaled": null,
-  "pass_5_worst_flaw_severity": null,
-  "pass_5_worst_flaw_key": null,
-  "pass_5_worst_flaw_name": null,
-  "pass_5_material_flaw_count": null,
-  "pass_5_worst_family_key": null,
-  "pass_5_worst_family_name": null,
-  "pass_5_worst_family_severity": null,
-  "pass_5_material_family_count": null,
-  "pass_5_base_defect_score": null,
-  "pass_5_scrutiny_pressure": null,
-  "pass_5_risk_pressure": null,
-  "pass_5_context_pressure": null,
-  "pass_5_scrutiny_multiplier": null,
-  "pass_5_risk_multiplier": null,
-  "pass_5_high_stakes_domain": null,
-  "pass_5_high_stakes_domain_reason": null,
-  "pass_5_red_flag": null,
+  "pass_4_raw": 4,
+  "pass_4_scaled": 0.4354166666666667,
+  "pass_4_axes": {
+    "statutory_authority_fit": 2,
+    "procedural_compliance_risk": 0,
+    "retroactivity_fair_notice_risk": 0,
+    "federalism_preemption_risk": 1,
+    "reasoned_explanation_completeness": 2,
+    "alternatives_analysis_adequacy": 1,
+    "cost_benefit_transparency": 2,
+    "data_quality_uncertainty_handling": 1,
+    "arbitrary_line_drawing_risk": 1,
+    "distributional_omission_risk": 1,
+    "environmental_justice_analysis_risk": 0,
+    "small_entity_impact_rfa_risk": 0,
+    "implementation_feasibility_risk": 1,
+    "enforcement_clarity_risk": 1,
+    "monitoring_and_feedback_design_quality": 1
+  },
+  "pass_4_domain_means": {
+    "L": 0.75,
+    "A": 1.4,
+    "H": 0.3333333333333333,
+    "E": 1.0
+  },
+  "pass_4_signals": [
+    "alternatives_analysis_adequacy",
+    "arbitrary_line_drawing_risk",
+    "cost_benefit_transparency",
+    "data_quality_uncertainty_handling",
+    "distributional_omission_risk",
+    "enforcement_clarity_risk",
+    "federalism_preemption_risk",
+    "implementation_feasibility_risk",
+    "monitoring_and_feedback_design_quality",
+    "reasoned_explanation_completeness",
+    "statutory_authority_fit"
+  ],
+  "pass_4_primary_concern": "The funding amendment's statutory fit and lack of a documented exhaustion process are the main concerns.",
+  "combined_score_pre_pass5": 0.717235525214063,
+  "pass_5_alpha": 0.25,
+  "pass_5_applicable": true,
+  "pass_5_rubric_version": "pass5_structural_integrity_v1",
+  "pass_5_label": "Material \u00b7 Evidence and Rationale Integrity",
+  "pass_5_assessment": "Material \u00b7 Evidence and Rationale Integrity",
+  "pass_5_assessment_tier": "Material",
+  "pass_5_scaled": 0.6936355227611799,
+  "pass_5_worst_flaw_severity": 1,
+  "pass_5_worst_flaw_key": "statutory_inversion",
+  "pass_5_worst_flaw_name": "Statutory Inversion",
+  "pass_5_material_flaw_count": 0,
+  "pass_5_worst_family_key": "evidence_and_rationale_integrity",
+  "pass_5_worst_family_name": "Evidence and Rationale Integrity",
+  "pass_5_worst_family_severity": 1,
+  "pass_5_material_family_count": 0,
+  "pass_5_base_defect_score": 0.693636,
+  "pass_5_scrutiny_pressure": 0.0,
+  "pass_5_risk_pressure": 0.0,
+  "pass_5_context_pressure": 0.0,
+  "pass_5_scrutiny_multiplier": 1.0,
+  "pass_5_risk_multiplier": 1.0,
+  "pass_5_high_stakes_domain": false,
+  "pass_5_high_stakes_domain_reason": "The proposal concerns coastal program administration and federal project consistency, not a designated high-stakes domain in this rubric.",
+  "pass_5_red_flag": false,
   "pass_5_red_flag_gates": [],
-  "pass_5_concise_why": null,
-  "pass_5_most_important_consequence": null,
-  "pass_5_defect_families": [],
-  "pass_5_flaws": [],
-  "pass_5_failure_modes": {},
+  "pass_5_concise_why": "The proposal is coherent overall, but its funding rule lacks a defined exhaustion process and fuller explanation of the relationship to the statutory exemption.",
+  "pass_5_most_important_consequence": "A funding determination could limit the practical effect of state coastal policies without a clear record that funds were exhausted or alternatives were considered.",
+  "pass_5_defect_families": [
+    {
+      "family_key": "authority_and_constitutional_fit",
+      "family_name": "Authority and Constitutional Fit",
+      "flaw_keys": [
+        "authority_substitution",
+        "statutory_inversion",
+        "accountability_inversion",
+        "self_policing_substitution"
+      ],
+      "member_count": 4,
+      "worst_severity": 1,
+      "mean_severity": 0.5,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.175
+    },
+    {
+      "family_key": "evidence_and_rationale_integrity",
+      "family_name": "Evidence and Rationale Integrity",
+      "flaw_keys": [
+        "evidence_to_intrusion_mismatch",
+        "remedy_rationale_mismatch",
+        "threat_ambiguity",
+        "impact_denial"
+      ],
+      "member_count": 4,
+      "worst_severity": 1,
+      "mean_severity": 0.75,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.194
+    },
+    {
+      "family_key": "implementation_reality",
+      "family_name": "Implementation Reality",
+      "flaw_keys": [
+        "implementation_fantasy",
+        "magic_interface_dependency",
+        "structural_coherence"
+      ],
+      "member_count": 3,
+      "worst_severity": 1,
+      "mean_severity": 0.667,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.188
+    },
+    {
+      "family_key": "safeguards_and_accountability",
+      "family_name": "Safeguards and Accountability",
+      "flaw_keys": [
+        "safeguard_absence",
+        "externality_dumping",
+        "accountability_substrate_degradation"
+      ],
+      "member_count": 3,
+      "worst_severity": 1,
+      "mean_severity": 0.667,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.188
+    },
+    {
+      "family_key": "burden_and_consequence_handling",
+      "family_name": "Burden and Consequence Handling",
+      "flaw_keys": [
+        "harm_before_review",
+        "consequence_class_ambiguity"
+      ],
+      "member_count": 2,
+      "worst_severity": 1,
+      "mean_severity": 0.5,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.175
+    },
+    {
+      "family_key": "enforcement_and_control_architecture",
+      "family_name": "Enforcement and Control Architecture",
+      "flaw_keys": [
+        "constraint_sequencing_capture",
+        "procedural_gateway_control",
+        "ambiguity_enabled_gatekeeping",
+        "targetability_abuse_surface",
+        "suspicion_machine"
+      ],
+      "member_count": 5,
+      "worst_severity": 1,
+      "mean_severity": 0.2,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.153
+    }
+  ],
+  "pass_5_flaws": [
+    {
+      "flaw_key": "authority_substitution",
+      "flaw_name": "Authority Substitution",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No structural role substitution is apparent; NOAA invokes its stated CZMA rulemaking authority.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "statutory_inversion",
+      "flaw_name": "Statutory Inversion",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "The notice proposes a general agency-level funding rule alongside a specifically conditioned statutory presidential exemption. The text raises an interpretive question, but the available record does not establish that the proposal reverses the statute.",
+      "evidence": [
+        {
+          "section": "I.C and proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The notice describes 16 U.S.C. 1456(c)(1)(B)'s presidential exemption after a court judgment and proposes that federal agencies achieve consistency solely within available appropriations."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to explain how the proposed agency-level standard preserves the statutory conditions and what ordinary agency finding is required."
+    },
+    {
+      "flaw_key": "accountability_inversion",
+      "flaw_name": "Accountability Inversion",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "The proposal does not clearly shift accountability to an actor other than the federal agency making the consistency determination.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "self_policing_substitution",
+      "flaw_name": "Self-Policing Substitution",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "The proposal leaves funding availability to the federal agency's own determination, without specifying an external review or minimum documentation in the proposed text.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "Federal agencies shall achieve consistency ... solely within the confines of available appropriations; the proposed text does not specify a reviewable exhaustion record."
+        }
+      ],
+      "comment_leverage": "Ask what documentation and state-facing explanation will accompany a funding-based consistency determination."
+    },
+    {
+      "flaw_key": "constraint_sequencing_capture",
+      "flaw_name": "Constraint Sequencing Capture",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No sequencing defect of this type is evident in the proposed procedure.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "evidence_to_intrusion_mismatch",
+      "flaw_name": "Evidence-to-Intrusion Mismatch",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The proposal relaxes an existing constraint based on qualitative cost and delay claims, but the notice does not quantify the underlying problem.",
+      "evidence": [
+        {
+          "section": "Executive Order 14192 discussion",
+          "quote_or_absence": "The notice refers to substantial costs and delays but provides no example or estimate in the available text."
+        }
+      ],
+      "comment_leverage": "Request examples or estimates supporting the asserted costs and delays."
+    },
+    {
+      "flaw_key": "remedy_rationale_mismatch",
+      "flaw_name": "Remedy-Rationale Mismatch",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "A broad funding rule may be wider than needed to address the described planning and appropriations concerns; the notice does not compare narrower safeguards.",
+      "evidence": [
+        {
+          "section": "Regulatory Alternatives Considered",
+          "quote_or_absence": "The alternatives compare no action, partial revision, and full revision, but not narrower funding procedures."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to compare a documented, project-specific funding exception with the proposed general language."
+    },
+    {
+      "flaw_key": "implementation_fantasy",
+      "flaw_name": "Implementation Fantasy",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The proposal assumes agencies can apply 'available appropriations' consistently but does not specify what accounting or project records make that determination workable.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The available text does not define how an agency establishes exhaustion of available appropriations."
+        }
+      ],
+      "comment_leverage": "Ask for an operational definition and documentation standard."
+    },
+    {
+      "flaw_key": "magic_interface_dependency",
+      "flaw_name": "Magic Interface Dependency",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No technical handoff or system interface is central to the proposal.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "threat_ambiguity",
+      "flaw_name": "Threat Ambiguity",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The stated problems are administrative burden, outdated references, and constraints on funding considerations; these are identifiable even if their scale is not quantified.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "impact_denial",
+      "flaw_name": "Impact Denial",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The notice acknowledges changed federal-state relations and possible indirect local effects, but its net-burden conclusion gives limited detail about who may bear downstream effects of reduced consistency.",
+      "evidence": [
+        {
+          "section": "Executive Order 13132 and RFA discussions",
+          "quote_or_absence": "The notice acknowledges the changed relationship and possible indirect local impacts but does not identify project examples."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to describe likely state and local effects, including where local policies are incorporated into approved programs."
+    },
+    {
+      "flaw_key": "targetability_abuse_surface",
+      "flaw_name": "Targetability / Abuse Surface",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The proposal does not create a viewpoint, association, or geography targeting mechanism on the available record.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "safeguard_absence",
+      "flaw_name": "Safeguard Absence",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The proposed funding language contains no express documentation or explanation safeguard, although ordinary administrative and statutory requirements remain relevant.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The proposed text does not specify a written exhaustion finding, consideration of alternatives, or notice to affected states."
+        }
+      ],
+      "comment_leverage": "Ask whether NOAA will add a written finding, alternatives review, and notice to the affected state."
+    },
+    {
+      "flaw_key": "externality_dumping",
+      "flaw_name": "Externality Dumping",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The record does not establish that the rule shifts operational cleanup costs to outsiders.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "suspicion_machine",
+      "flaw_name": "Suspicion Machine",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The rule does not turn ordinary conduct into suspicion or adverse screening.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "accountability_substrate_degradation",
+      "flaw_name": "Accountability Substrate Degradation",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "Without a specified record for funding determinations, later reviewers may have difficulty reconstructing why consistency was limited, though the proposal does not remove general agency recordkeeping duties.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The proposed text does not say what funding and alternatives records must be retained or disclosed."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to specify the record needed for later state and public review."
+    },
+    {
+      "flaw_key": "harm_before_review",
+      "flaw_name": "Harm Before Review",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "A federal activity may proceed on a funding-based consistency determination before a state can resolve whether exhaustion was genuine; the notice does not describe an added review path.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The proposal provides that an agency shall not be deemed inconsistent on the basis of exhaustion, without describing a specific pre-decision review mechanism."
+        }
+      ],
+      "comment_leverage": "Ask how affected states can raise and resolve a disputed funding determination before project effects occur."
+    },
+    {
+      "flaw_key": "procedural_gateway_control",
+      "flaw_name": "Procedural Gateway Control",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The proposal does not establish a new gateway for future rules or actions outside ordinary review.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "consequence_class_ambiguity",
+      "flaw_name": "Consequence-Class Ambiguity",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No tiered consequence scheme is created by the proposed text.",
+      "evidence": [],
+      "comment_leverage": ""
+    },
+    {
+      "flaw_key": "ambiguity_enabled_gatekeeping",
+      "flaw_name": "Ambiguity-Enabled Gatekeeping",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "Undefined exhaustion language could enable inconsistent treatment of state consistency policies, although the notice does not indicate intentional gatekeeping.",
+      "evidence": [
+        {
+          "section": "Proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The proposal uses 'exhaustion in available appropriations' without defining a common threshold."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to define the threshold and provide an explanation and review path."
+    },
+    {
+      "flaw_key": "structural_coherence",
+      "flaw_name": "Structural Coherence",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The proposal's parts generally fit its streamlining objective, but the statutory explanation, expected benefits, and funding decision mechanism are not fully connected in the notice.",
+      "evidence": [
+        {
+          "section": "I.C, Regulatory Impact Analysis, and proposed \u00a7 930.32(a)(3)",
+          "quote_or_absence": "The notice links funding flexibility to efficiency but does not quantify effects or specify how exhaustion is established."
+        }
+      ],
+      "comment_leverage": "Ask NOAA to connect its statutory interpretation and efficiency evidence to the precise proposed decision process."
+    }
+  ],
+  "pass_5_failure_modes": {
+    "incompetence_administrative_incoherence": false,
+    "instrumental_disruption": false,
+    "ambiguity_as_mechanism": false,
+    "conversion_surface": {
+      "present": false,
+      "source_surface": "",
+      "converted_surface": "",
+      "authority_used": "",
+      "new_control_point": "",
+      "affected_constraint": "",
+      "harm_before_review_pathway": ""
+    }
+  },
   "pass_2_flags": [
     "assertion_heavy_vs_evidence_language",
     "deregulatory_carveout_with_thin_support",
@@ -486,10 +871,10 @@
     "positive": 1
   },
   "comments_first_page_unique_days": 1,
-  "summary_available": false,
-  "raw_summary_available": false,
-  "argument_graph_available": false,
-  "argument_graph_path": "",
+  "summary_available": true,
+  "raw_summary_available": true,
+  "argument_graph_available": true,
+  "argument_graph_path": "/data/argument_graphs/NOAA-NOS-2026-1718-0001_argument_graph.svg",
   "archived_summary_only": false,
   "archive_source": null,
   "route_id": "NOAA-NOS-2026-1718"
