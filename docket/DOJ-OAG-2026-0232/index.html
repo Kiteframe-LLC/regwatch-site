@@ -26,9 +26,9 @@
     <section class="tabs">
       <div class="tab-list" role="tablist" aria-label="Document sections">
         <button type="button" class="tab-btn is-active" aria-controls="document-DOJ-OAG-2026-0232-0001--overview" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-DOJ-OAG-2026-0232-0001--summary" data-tab="summary" role="tab" aria-selected="false" disabled>Summary</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-DOJ-OAG-2026-0232-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" disabled>Full Analysis</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-DOJ-OAG-2026-0232-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" disabled>Reasoning Graph</button>
+        <button type="button" class="tab-btn " aria-controls="document-DOJ-OAG-2026-0232-0001--summary" data-tab="summary" role="tab" aria-selected="false" >Summary</button>
+        <button type="button" class="tab-btn " aria-controls="document-DOJ-OAG-2026-0232-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" >Full Analysis</button>
+        <button type="button" class="tab-btn " aria-controls="document-DOJ-OAG-2026-0232-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" >Reasoning Graph</button>
         <button type="button" class="tab-btn " aria-controls="document-DOJ-OAG-2026-0232-0001--comments" data-tab="comments" role="tab" aria-selected="false" >Comments</button>
         <button type="button" class="tab-btn" aria-controls="document-DOJ-OAG-2026-0232-0001--attachments" data-tab="attachments" role="tab" aria-selected="false">Attachments</button>
       </div>
@@ -42,20 +42,86 @@
         <p><strong>Type:</strong> Proposed Rule | <strong>Comment End:</strong> 2027-01-05T04:59:59Z</p>
         <p><strong>Scores:</strong> pass_1=13 (scaled 85%),
            pass_2=3 (scaled 70%),
-           combined=65%</p>
-        <p><strong>Pass 4:</strong> raw=0 (scaled 0%)</p>
-
-
-
+           combined=100%</p>
+        <p><strong>Pass 4:</strong> raw=7 (scaled 67%)</p>
+               <p><strong>Pass 4 Domain Means:</strong> A=1.60 | E=1.67 | H=1.33 | L=0.75</p>
+               <p><strong>Pass 4 Primary Concern:</strong> The notice cites subgroup evidence of elevated risk but does not compare how its placement and reassessment changes are expected to affect that risk.</p>
+        <h3>Structural Integrity</h3>
+    <p><strong>Pass 5 Structural Integrity:</strong> Extreme · Evidence and Rationale Integrity (scaled 92%)</p>
+    <p><strong>Why:</strong> The notice cites subgroup data supporting elevated victimization risk, then proposes categorical placement rules and broader individualized discretion. It does not compare expected safety outcomes among those provisions, dedicated housing, and reassessment options.</p>
+    <p><strong>Worst defect:</strong> Remedy-Rationale Mismatch
+       2</p>
+    <p><strong>Material flaw count:</strong> 6</p>
+    <p><strong>High-stakes domain:</strong> yes - The rule governs safety, privacy, housing, and sexual-abuse prevention for people confined in custodial settings, including juveniles.</p>
+    <p><strong>Red-flag gate:</strong> none</p>
+    <p><strong>Most important consequence:</strong> The cited data identify elevated risk, but without comparative evidence and a clear review framework, agencies may apply placement decisions inconsistently or fail to detect worsening outcomes.</p>
+    <h4>Failure Mode Classification</h4>
+    <ul>
+    <li>incompetence / administrative incoherence: absent</li>
+    <li>instrumental disruption: absent</li>
+    <li>conversion surface: absent</li>
+    <li>ambiguity as mechanism: present</li>
+  </ul>
+    <h4>Material Flaws</h4>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Flaw</th>
+          <th>Severity</th>
+          <th>Explanation</th>
+          <th>Evidence</th>
+          <th>Comment leverage</th>
+        </tr>
+      </thead>
+      <tbody><tr>
+      <td>Remedy-Rationale Mismatch</td>
+      <td>2</td>
+      <td>Stable aggregate prevalence is described as showing the standards were not successful, but the notice does not isolate which provisions caused that result or show that the proposed replacement remedies it.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: “NIS-4 ... similar percentage as that reported between 2011 and 2012”; proposal changes screening, reassessment, searches, and placement.</td>
+      <td>Ask DOJ to identify causal or comparative evidence and explain each major amendment’s expected effect.</td>
+    </tr><tr>
+      <td>Implementation Fantasy</td>
+      <td>2</td>
+      <td>The proposal assumes broad, consistent case-by-case decisions and policy updates across varied systems without a detailed implementation plan or resource analysis in the available notice.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: The RFA says changes “do not require expenditure” while the impact discussion identifies records systems, classification tools, training, and policy updates.</td>
+      <td>Request facility-type-specific implementation assumptions, costs, and transition steps.</td>
+    </tr><tr>
+      <td>Threat Ambiguity</td>
+      <td>2</td>
+      <td>The notice discusses risk and vulnerability across multiple groups but the operative definition and application depend on agency judgments without specified minimum criteria.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: “Vulnerable inmate means any inmate ... deemed uniquely at risk”; § 115.42(c) requires case-by-case consideration.</td>
+      <td>Clarify decision criteria and how agencies will account for distinct risks without treating group membership as dispositive.</td>
+    </tr><tr>
+      <td>Impact Denial</td>
+      <td>2</td>
+      <td>The notice recognizes possible system, training, and staff costs but characterizes costs as negligible without quantified support.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: “all or most of the actual costs would be ‘opportunity costs’ or otherwise de minimis”; later lists system, training, and policy updates.</td>
+      <td>Provide cost assumptions and address differences among small, rural, and juvenile facilities.</td>
+    </tr><tr>
+      <td>Safeguard Absence</td>
+      <td>2</td>
+      <td>The text requires serious consideration of inmate views and shower requests but does not specify written reasons, timing, periodic review, or appeal in the proposed provisions shown.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: § 115.42(d)-(e): “shall be given serious consideration” and “shall give serious consideration”; no disposition or review procedure stated there.</td>
+      <td>Define how a request is decided, documented, revisited, and challenged.</td>
+    </tr><tr>
+      <td>Externality Dumping</td>
+      <td>2</td>
+      <td>State and local agencies may bear implementation work while the notice concludes costs are negligible and provides no quantified distribution.</td>
+      <td>I.G / proposed regulatory text and regulatory certifications: The certification cites costs to update “records management systems,” “housing classification,” and training, while asserting no significant small-entity impact.</td>
+      <td>Estimate the burden by facility scale and identify support or transition time.</td>
+    </tr></tbody>
+    </table>
+  </div>
 
         <p><strong>Structural Risk:</strong> Moderate Concern (Structural)</p>
         <p><strong>Pass 2 Type:</strong> TECHNICAL</p>
         <h3>Structural Flags</h3>
         <ul><li>Deregulatory carve-out signal</li><li>Facility impacts discussed without representative facility framing</li><li>Missing cost-per-unit signal</li></ul>
         <h3>Pass 4 Axes</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy: 1/3</li><li>arbitrary_line_drawing_risk: 2/3</li><li>cost_benefit_transparency: 2/3</li><li>data_quality_uncertainty_handling: 1/3</li><li>distributional_omission_risk: 2/3</li><li>enforcement_clarity_risk: 1/3</li><li>environmental_justice_analysis_risk: 0/3</li><li>federalism_preemption_risk: 1/3</li><li>implementation_feasibility_risk: 2/3</li><li>monitoring_and_feedback_design_quality: 2/3</li><li>procedural_compliance_risk: 1/3</li><li>reasoned_explanation_completeness: 2/3</li><li>retroactivity_fair_notice_risk: 0/3</li><li>small_entity_impact_rfa_risk: 2/3</li><li>statutory_authority_fit: 1/3</li></ul>
                <h3>Pass 4 Signals</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy</li><li>arbitrary_line_drawing_risk</li><li>cost_benefit_transparency</li><li>data_quality_uncertainty_handling</li><li>distributional_omission_risk</li><li>enforcement_clarity_risk</li><li>federalism_preemption_risk</li><li>implementation_feasibility_risk</li><li>monitoring_and_feedback_design_quality</li><li>procedural_compliance_risk</li><li>reasoned_explanation_completeness</li><li>small_entity_impact_rfa_risk</li><li>statutory_authority_fit</li></ul>
         <h3>Rule Text Sources</h3>
         <ul><li><a href="https://www.federalregister.gov/documents/full_text/html/2026/12/03/2026-24581.html" target="_blank" rel="noopener noreferrer">https://www.federalregister.gov/documents/full_text/html/2026/12/03/2026-24581.html</a></li></ul>
         <h3>Referenced Documents</h3>
@@ -95,64 +161,1071 @@
       </div>
 
       <div class="tab-panel markdown-body" id="document-DOJ-OAG-2026-0232-0001--summary" data-panel="summary" role="tabpanel"><span id="summary"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Public Summary: DOJ-OAG-2026-0232-0001</h3>
+<h4>What This Document Does</h4>
+<p><strong>Regulatory Action:</strong> Amend PREA standards in 28 CFR part 115: revise sex and vulnerability definitions; alter search and training provisions; broaden individualized screening and placement discretion; remove mandatory semiannual reassessments for specified adult provisions; allow dedicated vulnerable-inmate units; prohibit placement of male inmates in female-designated facilities and female inmates in male-designated facilities.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>Correctional agencies and facilities across federal, state, local, private, and nonprofit systems</li>
+<li>Adult inmates and detainees, juvenile residents, and correctional staff</li>
+</ul>
+<p><strong>Key Regulatory Change:</strong> Replace identity-specific standards and placement constraints with sex-based definitions, broader individualized vulnerability considerations, expanded agency discretion over dedicated housing, and categorical facility-sex placement prohibitions.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The proposal amends multiple standards across adult, lockup, community confinement, and juvenile settings.</li>
+<li>The notice reports NIS-3/NIS-4 aggregate comparisons and SSV substantiated incident rates.</li>
+</ul>
+<p><strong>Inference:</strong> The proposal changes both terminology and operational placement rules; commenters can test whether the changes preserve individualized sexual-abuse prevention.</p>
+<h4>Why It Matters</h4>
+<p>Core structural concern: The notice cites subgroup data supporting elevated victimization risk, then proposes categorical placement rules and broader individualized discretion. It does not compare expected safety outcomes among those provisions, dedicated housing, and reassessment options.</p>
+<h5>Computed Scoring Summary</h5>
+<ul>
+<li><p>Pass 4 raw/scaled: 7 / 0.669</p>
+</li>
+<li><p>Pass 4 primary concern: The notice cites subgroup evidence of elevated risk but does not compare how its placement and reassessment changes are expected to affect that risk.</p>
+</li>
+<li><p>Pass 5 assessment/scaled: Extreme · Evidence and Rationale Integrity / 0.923</p>
+</li>
+<li><p>Pass 5 base defect score: 0.900</p>
+</li>
+<li><p>Pass 5 context pressure: 0.235</p>
+</li>
+<li><p>Pass 5 scrutiny/risk multipliers: 1.150 / 1.100</p>
+</li>
+<li><p>Pass 5 worst family: Evidence and Rationale Integrity (evidence_and_rationale_integrity)</p>
+</li>
+<li><p>Core structural concern: The notice cites subgroup data supporting elevated victimization risk, then proposes categorical placement rules and broader individualized discretion. It does not compare expected safety outcomes among those provisions, dedicated housing, and reassessment options.</p>
+</li>
+<li><p>Procedural concern score: 5.900/10</p>
+</li>
+<li><p>Analysis score multiplier: 1.354</p>
+</li>
+<li><p><strong>Id:</strong> DB1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Connect current subgroup risk evidence to the placement and reassessment amendments.</p>
+<p><strong>Key Sentences</strong></p>
+<ul>
+<li>“Statistics ... do not suggest that the Standards have been a success.”</li>
+<li>“agencies will no longer be required to conduct semiannual assessments.”</li>
+<li>BJS reports a higher victimization rate among inmates whose personal identity differed from sex.</li>
+</ul>
+<p><strong>Routine Description:</strong> Connect current risk data to specific provisions and compare practical options.</p>
+<p><strong>Regulatory Effectiveness:</strong> BJS identifies a higher-risk subgroup; option comparisons would show which measures may reduce risk.</p>
+<p><strong>Statutory Compliance:</strong> A clearer connection would show how the revisions serve PREA’s prevention and response objectives.</p>
+<p><strong>Procedural Adequacy:</strong> Request methods, limitations, and comparison of safeguards.</p>
+<p><strong>Real World Consequence:</strong> The data show unequal exposure, but the proposal’s expected effect on that exposure remains unclear.</p>
+<p><strong>Worth A Comment:</strong> high</p>
+</li>
+</ul>
+<h4>Who Is Affected</h4>
+<ul>
+<li>Correctional agencies and facilities across federal, state, local, private, and nonprofit systems</li>
+<li>Adult inmates and detainees, juvenile residents, and correctional staff</li>
+</ul>
+<h4>Issues Worth Commenting On (0-6)</h4>
+<ul>
+<li><p><strong>Id:</strong> A1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Explain how cited subgroup risk data support each placement change.</p>
+<p><strong>Why It Matters:</strong> The BJS table supports elevated victimization risk, but does not compare the proposed placement options.</p>
+<p><strong>Ask Agency To:</strong> Explain how subgroup results inform each amendment and compare the placement options.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 ... similar percentage as that reported between 2011 and 2012</p>
+</li>
+<li><p><strong>Section:</strong> BJS Statistical Tables, table 1.2</p>
+<p><strong>Quote:</strong> Different from sex: 34.8% any sexual victimization; same as sex: 3.5%.</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass4.reasoned_explanation_completeness</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> A3</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Explain implementation and small-facility cost assumptions.</p>
+<p><strong>Why It Matters:</strong> The notice identifies system and training tasks but calls costs negligible.</p>
+<p><strong>Ask Agency To:</strong> Estimate costs by facility size and type.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> updating records management systems, revising housing classification and other tools, and training staff</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.cost_benefit_transparency</li>
+<li>pass4.small_entity_impact_rfa_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> A2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> alternatives push</p>
+<p><strong>Issue:</strong> Compare options for reviewing placement and shower decisions.</p>
+<p><strong>Why It Matters:</strong> The proposal removes a recurring assessment duty and broadens discretion.</p>
+<p><strong>Ask Agency To:</strong> Compare risk-based review intervals with written reasons and prompt reconsideration.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G</p>
+<p><strong>Quote:</strong> agencies will no longer be required to conduct semiannual assessments</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.monitoring_and_feedback_design_quality</li>
+</ul>
+</li>
+</ul>
+<h4>Evidence Quotes</h4>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> The Attorney General further makes this determination ... pursuant to 18 U.S.C. 3621(b), 4001(b), and 4081, and 28 U.S.C. 509.</p>
+</li>
+<li><p><strong>Section:</strong> Dates</p>
+<p><strong>Quote:</strong> Comments must be received on or before January 4, 2027.</p>
+</li>
+<li><p><strong>Section:</strong> I.A</p>
+<p><strong>Quote:</strong> ensure uniformity of policy and definitions across state and federal correctional systems</p>
+</li>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 ... similar percentage as that reported between 2011 and 2012</p>
+</li>
+<li><p><strong>Section:</strong> I.G</p>
+<p><strong>Quote:</strong> the agency may place vulnerable inmates in dedicated facilities, units, or wings</p>
+</li>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> the Department does not possess data directly quantifying the costs and benefits</p>
+</li>
+<li><p><strong>Section:</strong> Proposed § 115.42</p>
+<p><strong>Quote:</strong> The agency shall not place a male inmate in facilities, units, or wings designated for females.</p>
+</li>
+<li><p><strong>Section:</strong> I.A</p>
+<p><strong>Quote:</strong> all vulnerable inmates, including women</p>
+</li>
+<li><p><strong>Section:</strong> Regulatory Flexibility Act</p>
+<p><strong>Quote:</strong> Any costs associated with the proposed changes would be de minimis</p>
+</li>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> updating records management systems, revising housing classification and other tools, and training staff</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel markdown-body" id="document-DOJ-OAG-2026-0232-0001--analysis" data-panel="analysis" role="tabpanel"><span id="analysis"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Administrative Rulemaking Structural Review</h3>
+<p><strong>Document ID:</strong> <code>DOJ-OAG-2026-0232-0001</code></p>
+<p><strong>Document type:</strong> <code>NPRM</code></p>
+<h4>Computed Scoring Summary</h4>
+<ul>
+<li>Pass 4 raw/scaled: 7 / 0.669</li>
+<li>Pass 4 primary concern: The notice cites subgroup evidence of elevated risk but does not compare how its placement and reassessment changes are expected to affect that risk.</li>
+<li>Pass 5 assessment/scaled: Extreme · Evidence and Rationale Integrity / 0.923</li>
+<li>Pass 5 base defect score: 0.900</li>
+<li>Pass 5 context pressure: 0.235</li>
+<li>Pass 5 scrutiny/risk multipliers: 1.150 / 1.100</li>
+<li>Pass 5 worst family: Evidence and Rationale Integrity (evidence_and_rationale_integrity)</li>
+<li>Core structural concern: The notice cites subgroup data supporting elevated victimization risk, then proposes categorical placement rules and broader individualized discretion. It does not compare expected safety outcomes among those provisions, dedicated housing, and reassessment options.</li>
+<li>Procedural concern score: 5.900/10</li>
+<li>Analysis score multiplier: 1.354</li>
+</ul>
+<h3>Phase 1 — Docket Integrity Check</h3>
+<p><strong>Classification:</strong> Substantive NPRM; no correction, extension, or reopening language is present in the selected document. The supplied metadata reports zero supporting related materials and zero ingested materials.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice proposes amendments to 28 CFR part 115, PREA standards covering adult prisons and jails, lockups, community confinement, and juvenile facilities.</li>
+<li>The body identifies BJS National Inmate Survey and Survey of Sexual Victimization results and cites numerous reports, studies, and historical comments.</li>
+<li>The supplied metadata has supporting_related_material_count=0 and supporting_material_ingested_count=0; no document-scoped attachment manifest or cached attachment was found.</li>
+<li>The notice contains a legal/policy analysis and regulatory certifications, but no separate technical or economic analysis is listed in the supplied metadata.</li>
+<li>The notice cites the BJS October 2026 NIS-4 statistical tables (note 84). The tables report 34.8% any sexual victimization, 31.1% inmate-on-inmate, and 7.3% staff-on-inmate among inmates whose personal identity differed from sex (estimated 13,200 male and 2,400 female), compared with 3.5%, 1.8%, and 2.1% among those whose identity was the same as sex.</li>
+<li>The BJS tables define this measure using a two-step self-report of sex and current personal identity; responses with “None of these” were excluded from the personal-identity estimate.</li>
+</ul>
+<p><strong>Inferences</strong></p>
+<ul>
+<li>The notice cites current subgroup data that support a higher-risk premise for people whose personal identity differed from sex. The same table does not test whether the proposed categorical placement rules, dedicated housing, or removal of reassessments reduce victimization.</li>
+<li>The prepared export has no ingested attachment inventory, but the cited official BJS publication was available online and reviewed for this analysis.</li>
+</ul>
+<h3>Phase 2 — Claim-Centered Analysis</h3>
+<h4>Step 0 — Extract Agency Reasoning Claims</h4>
+<ul>
+<li><p><strong>Id:</strong> C1</p>
+<p><strong>Category:</strong> DATA / CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> “Statistics collected by the Department’s Bureau of Justice Statistics’ National Prison Rape Statistics Program do not suggest that the Standards have been a success.”</p>
+<p><strong>Location:</strong> I.B, Brief History</p>
+<p><strong>Procedural Relevance:</strong> Uses aggregate temporal trends as a premise for revising specific placement and screening provisions.</p>
+<p><strong>Support Type:</strong> preamble explanation and docket-cited BJS statistical tables; subgroup source reviewed</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 estimated 4.1% of adult prison inmates reported sexual victimization, similar to 4.0% in NIS-3; inmate-on-inmate reports were 2.0% and 2.3%.</p>
+</li>
+<li><p><strong>Section:</strong> BJS statistical tables, cited at notice note 84</p>
+<p><strong>Quote:</strong> Personal identity different from sex: 34.8% any sexual victimization, 31.1% inmate-on-inmate, and 7.3% staff-on-inmate; same as sex: 3.5%, 1.8%, and 2.1% (table 1.2).</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> C2</p>
+<p><strong>Category:</strong> LEGAL / CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> “By statute, the standards adopted by the Department ‘shall’ be based upon the independent judgment of the Attorney General, after giving due consideration to the Commission’s recommended national standards and after ‘being informed by such data, opinions, and proposals that the Attorney General determines to be appropriate to consider.’”</p>
+<p><strong>Location:</strong> I.B</p>
+<p><strong>Procedural Relevance:</strong> Frames the agency’s discretion and its treatment of the Commission’s evidence.</p>
+<p><strong>Support Type:</strong> preamble explanation; statute cited</p>
+</li>
+<li><p><strong>Id:</strong> C3</p>
+<p><strong>Category:</strong> DATA / METHOD</p>
+<p><strong>Quoted Sentence:</strong> “The Commission did not cite reliable empirical data for its extraordinary recommendation that men should be placed in women’s prisons.”</p>
+<p><strong>Location:</strong> I.C, Scrutinizing the Commission’s Report</p>
+<p><strong>Procedural Relevance:</strong> Critique of the prior evidentiary basis supports replacing categorical restrictions with broader discretion.</p>
+<p><strong>Support Type:</strong> preamble explanation; underlying Commission report and docket comments not ingested</p>
+</li>
+<li><p><strong>Id:</strong> C4</p>
+<p><strong>Category:</strong> SCOPE / CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> “The proposed revisions to the Standards will restore that discretion to [corrections professionals].”</p>
+<p><strong>Location:</strong> I.F–I.G</p>
+<p><strong>Procedural Relevance:</strong> The practical effect depends on how broad discretion is bounded, reviewed, and documented across facility types.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+</li>
+<li><p><strong>Id:</strong> C5</p>
+<p><strong>Category:</strong> CONCLUSION / ALTERNATIVES</p>
+<p><strong>Quoted Sentence:</strong> “The Department does not find the sources upon which the Commission based its third finding with respect to ‘Gender Rules’ sufficient to support a near-categorical ban on dedicated housing.”</p>
+<p><strong>Location:</strong> I.G, discussion of §§ 115.42 and 115.242</p>
+<p><strong>Procedural Relevance:</strong> Supports allowing dedicated housing while raising questions about evidence, safeguards, and equal access.</p>
+<p><strong>Support Type:</strong> preamble explanation; historical comments cited but not ingested</p>
+</li>
+<li><p><strong>Id:</strong> C6</p>
+<p><strong>Category:</strong> METHOD / IMPACT</p>
+<p><strong>Quoted Sentence:</strong> “While the Department does not possess data directly quantifying the costs and benefits of these proposed changes, all or most of the actual costs would be ‘opportunity costs’ or otherwise de minimis costs.”</p>
+<p><strong>Location:</strong> Regulatory certifications</p>
+<p><strong>Procedural Relevance:</strong> Material implementation and small-entity conclusions are made despite acknowledged lack of direct quantification.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+</li>
+<li><p><strong>Id:</strong> C7</p>
+<p><strong>Category:</strong> DATA / CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> The notice cites BJS NIS-4 subgroup data showing substantially higher reported victimization for inmates whose personal identity differed from sex.</p>
+<p><strong>Location:</strong> Endnote 84; I.G discussion cites the source; BJS Statistical Tables, table 1.2</p>
+<p><strong>Procedural Relevance:</strong> This supports an individualized vulnerability concern, while the rulemaking still must explain how the proposed placement and review changes affect that risk.</p>
+<p><strong>Support Type:</strong> docket cited; official BJS source reviewed</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> BJS Statistical Tables, table 1.2</p>
+<p><strong>Quote:</strong> Different from sex: 34.8% any sexual victimization, 31.1% inmate-on-inmate, 7.3% staff-on-inmate; same as sex: 3.5%, 1.8%, 2.1%.</p>
+</li>
+<li><p><strong>Section:</strong> BJS Statistical Tables, Methodology</p>
+<p><strong>Quote:</strong> The NIS-4 used a two-step approach to ask questions about sex and current personal identity.</p>
+</li>
+</ul>
+</li>
+</ul>
+<h4>Step 1 — Claim Stress Test</h4>
+<ul>
+<li><p><strong>Claim Id:</strong> C1</p>
+<p><strong>Underlying Assumption:</strong> National aggregate prevalence trends are informative about whether the specific 2012 standards and the provisions being amended have succeeded.</p>
+<p><strong>Failure Scenario:</strong> The stable overall prison rate can coexist with materially different subgroup rates and trends; treating the aggregate alone as dispositive may obscure both higher-risk populations and the distinction between current prevalence and effects of the proposed regulatory changes.</p>
+<p><strong>Procedural Implication:</strong> Explain how subgroup findings and the aggregate trend jointly inform each amendment, and distinguish identifying elevated risk from evidence that a specific placement rule will reduce it.</p>
+</li>
+<li><p><strong>Claim Id:</strong> C3</p>
+<p><strong>Underlying Assumption:</strong> The cited evidence’s limits justify the proposed replacement approach across adult, juvenile, lockup, and community settings.</p>
+<p><strong>Failure Scenario:</strong> Evidence inadequacy for one categorical restriction does not establish that the opposite categorical placement rules or reduced reassessment duties improve safety.</p>
+<p><strong>Procedural Implication:</strong> Request comparative evidence and explain how the proposal addresses risks to all affected groups.</p>
+</li>
+<li><p><strong>Claim Id:</strong> C4</p>
+<p><strong>Underlying Assumption:</strong> Correctional professionals can apply expanded discretion consistently while protecting vulnerable people.</p>
+<p><strong>Failure Scenario:</strong> Different agencies use inconsistent criteria, omit reassessment, or provide no review after a harmful placement.</p>
+<p><strong>Procedural Implication:</strong> Clarify minimum decision factors, documentation, review, and outcome monitoring.</p>
+</li>
+<li><p><strong>Claim Id:</strong> C6</p>
+<p><strong>Underlying Assumption:</strong> Policy, training, database, and classification changes are de minimis even across diverse facilities.</p>
+<p><strong>Failure Scenario:</strong> Small or juvenile facilities incur staff training, system, policy, or supervision costs not represented by existing budgets.</p>
+<p><strong>Procedural Implication:</strong> Provide a transparent cost range and explain the certification and small-entity assumptions.</p>
+</li>
+</ul>
+<h4>Step 2 — Essence of the Rule</h4>
+<p><strong>Regulatory Action:</strong> Amend PREA standards in 28 CFR part 115: revise sex and vulnerability definitions; alter search and training provisions; broaden individualized screening and placement discretion; remove mandatory semiannual reassessments for specified adult provisions; allow dedicated vulnerable-inmate units; prohibit placement of male inmates in female-designated facilities and female inmates in male-designated facilities.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>Correctional agencies and facilities across federal, state, local, private, and nonprofit systems</li>
+<li>Adult inmates and detainees, juvenile residents, and correctional staff</li>
+</ul>
+<p><strong>Key Regulatory Change:</strong> Replace identity-specific standards and placement constraints with sex-based definitions, broader individualized vulnerability considerations, expanded agency discretion over dedicated housing, and categorical facility-sex placement prohibitions.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The proposal amends multiple standards across adult, lockup, community confinement, and juvenile settings.</li>
+<li>The notice reports NIS-3/NIS-4 aggregate comparisons and SSV substantiated incident rates.</li>
+</ul>
+<p><strong>Inference:</strong> The proposal changes both terminology and operational placement rules; commenters can test whether the changes preserve individualized sexual-abuse prevention.</p>
+<h4>Step 3 — Agency Argument Tree</h4>
+<p><strong>Summary:</strong> DOJ argues the current standards rest on inadequate or ideologically influenced evidence, that national aggregate victimization trends do not show success, and that correctional professionals should have broader discretion to protect individuals and manage facilities. It proposes sex-based definitions and placements, individualized screening and shower consideration, dedicated vulnerable units, and removes a recurring reassessment mandate. The available package does not establish how those changes improve outcomes relative to the existing rules.</p>
+<p><strong>Nodes</strong></p>
+<ul>
+<li><p><strong>Id:</strong> N1</p>
+<p><strong>Label:</strong> PREA requires national standards</p>
+<p><strong>Node Type:</strong> statutory_purpose</p>
+<p><strong>Chain Role:</strong> objective</p>
+<p><strong>Text:</strong> Prevent, detect, reduce, and punish sexual assault in confinement settings.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> PREA requires the development and implementation of national standards for the detection, prevention, reduction, and punishment of sexual assaults in confinement settings.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N2</p>
+<p><strong>Label:</strong> Existing standards have not succeeded</p>
+<p><strong>Node Type:</strong> agency_claim</p>
+<p><strong>Chain Role:</strong> problem_definition</p>
+<p><strong>Text:</strong> DOJ cites stable NIS self-reported prevalence and SSV incident rates as evidence that standards have not been successful.</p>
+<p><strong>Support Status:</strong> supported_as_to_subgroup_risk; not_established_as_to_rule_effect</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 ... similar percentage as that reported between 2011 and 2012 (4.0%)</p>
+</li>
+<li><p><strong>Section:</strong> BJS Statistical Tables, table 1.2</p>
+<p><strong>Quote:</strong> Different from sex: 34.8% any sexual victimization vs 3.5% for same as sex.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N3</p>
+<p><strong>Label:</strong> Prior recommendation evidence is inadequate</p>
+<p><strong>Node Type:</strong> agency_claim</p>
+<p><strong>Chain Role:</strong> evidence_assessment</p>
+<p><strong>Text:</strong> DOJ criticizes the Commission’s support for certain gender-related risk and dedicated-unit recommendations.</p>
+<p><strong>Support Status:</strong> partially_supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.C</p>
+<p><strong>Quote:</strong> the Commission acknowledged that there was a “limited amount of research” about the “factors that increase the risk of sexual abuse in confinement”</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N4</p>
+<p><strong>Label:</strong> Correctional professionals can make better individualized decisions</p>
+<p><strong>Node Type:</strong> agency_claim</p>
+<p><strong>Chain Role:</strong> method</p>
+<p><strong>Text:</strong> DOJ asserts facility professionals have experience and discretion to assess vulnerability and placement.</p>
+<p><strong>Support Status:</strong> partially_supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.F</p>
+<p><strong>Quote:</strong> These professionals, by virtue of their experience operating prisons, are the best qualified to determine ... how to handle inmates in their custody.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N5</p>
+<p><strong>Label:</strong> Proposed sex-based and discretionary provisions will improve safety</p>
+<p><strong>Node Type:</strong> regulatory_change</p>
+<p><strong>Chain Role:</strong> remedy</p>
+<p><strong>Text:</strong> The rule revises definitions and placement standards, permits dedicated units, and ends the adult semiannual reassessment mandate.</p>
+<p><strong>Support Status:</strong> supported_as_to_text; outcome_effect_unknown</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> Proposed § 115.42</p>
+<p><strong>Quote:</strong> The agency may place vulnerable inmates in dedicated facilities, units, or wings ... for the purpose of protecting them.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N6</p>
+<p><strong>Label:</strong> Safety will improve without material burden</p>
+<p><strong>Node Type:</strong> agency_conclusion</p>
+<p><strong>Chain Role:</strong> conclusion</p>
+<p><strong>Text:</strong> The notice expects improved protection and uniformity with de minimis costs.</p>
+<p><strong>Support Status:</strong> partially_supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> The Department does not possess data directly quantifying the costs and benefits of these proposed changes.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>Edges</strong></p>
+<ul>
+<li><p><strong>From:</strong> N1</p>
+<p><strong>To:</strong> N2</p>
+<p><strong>Relationship:</strong> provides statutory objective</p>
+<p><strong>Basis:</strong> The agency evaluates whether existing standards serve the PREA objective.</p>
+<p><strong>Strength:</strong> strong</p>
+</li>
+<li><p><strong>From:</strong> N2</p>
+<p><strong>To:</strong> N5</p>
+<p><strong>Relationship:</strong> motivates revision</p>
+<p><strong>Basis:</strong> Aggregate trend discussion precedes changes to placement and reassessment provisions.</p>
+<p><strong>Strength:</strong> weak</p>
+</li>
+<li><p><strong>From:</strong> N3</p>
+<p><strong>To:</strong> N5</p>
+<p><strong>Relationship:</strong> supports policy reversal</p>
+<p><strong>Basis:</strong> Critique of prior recommendations is used to support broader discretion.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N4</p>
+<p><strong>To:</strong> N5</p>
+<p><strong>Relationship:</strong> supports delegation</p>
+<p><strong>Basis:</strong> The agency relies on professional judgment to administer revised standards.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N5</p>
+<p><strong>To:</strong> N6</p>
+<p><strong>Relationship:</strong> is expected to produce</p>
+<p><strong>Basis:</strong> The agency asserts safety and burden outcomes but the available text does not quantify the effects.</p>
+<p><strong>Strength:</strong> weak</p>
+</li>
+</ul>
+<p><strong>Missing Links</strong></p>
+<ul>
+<li>No provision-specific outcome analysis links NIS/SSV aggregate trends to the particular requirements being amended.</li>
+<li>The notice does not compare expected outcomes under categorical rules, individualized decisionmaking, and mixed safeguards.</li>
+<li>No replacement monitoring or reassessment schedule is specified after removal of the semiannual requirement.</li>
+<li>The BJS subgroup evidence identifies elevated self-reported victimization but does not compare the proposed categorical placement rules, dedicated housing, or reassessment options.</li>
+</ul>
+<p><strong>Logical Jumps</strong></p>
+<ul>
+<li>Stable overall prison prevalence is used to question current standards even though the notice also cites subgroup differences; neither aggregate nor subgroup prevalence alone isolates causal effects of particular standards.</li>
+<li>Evidence gaps in the Commission’s recommendations are treated as support for the proposed alternative without comparative validation.</li>
+<li>Professional discretion is assumed to yield safe and consistent decisions without specified documentation and review mechanisms.</li>
+</ul>
+<h4>Step 4 — Analysis Obligations Review</h4>
+<ul>
+<li><p><strong>Obligation:</strong> Data adequacy</p>
+<p><strong>Classification:</strong> partially addressed</p>
+<p><strong>Observed Fact:</strong> The preamble reports NIS and SSV estimates and describes time periods and aggregate rates.</p>
+<p><strong>Inference:</strong> Underlying publications and subgroup results are needed to judge whether these data support the specific placement changes.</p>
+<p><strong>Tag:</strong> unacknowledged_gap</p>
+</li>
+<li><p><strong>Obligation:</strong> Transparent methodology</p>
+<p><strong>Classification:</strong> partially addressed</p>
+<p><strong>Observed Fact:</strong> The notice describes survey populations and dates at a high level.</p>
+<p><strong>Inference:</strong> It does not provide a provision-specific analytical method for predicting how revised standards affect victimization.</p>
+<p><strong>Tag:</strong> unacknowledged_gap</p>
+</li>
+<li><p><strong>Obligation:</strong> Reasoned explanation</p>
+<p><strong>Classification:</strong> partially addressed</p>
+<p><strong>Observed Fact:</strong> DOJ explains its criticism of the Commission report and the policy reasons for revisions.</p>
+<p><strong>Inference:</strong> The bridge from critique of prior evidence to expected efficacy of the replacement rules remains incomplete.</p>
+<p><strong>Tag:</strong> unacknowledged_gap</p>
+</li>
+<li><p><strong>Obligation:</strong> Reasonable alternatives</p>
+<p><strong>Classification:</strong> partially addressed</p>
+<p><strong>Observed Fact:</strong> The notice discusses dedicated units and past policy choices.</p>
+<p><strong>Inference:</strong> The available text does not systematically compare intermediate safeguards, retained reassessment, or independent review options.</p>
+<p><strong>Tag:</strong> unacknowledged_gap</p>
+</li>
+<li><p><strong>Obligation:</strong> Foreseeable impacts</p>
+<p><strong>Classification:</strong> partially addressed</p>
+<p><strong>Observed Fact:</strong> The impact section acknowledges possible training, database, and policy changes but calls costs negligible.</p>
+<p><strong>Inference:</strong> Distributional burdens and operational effects by facility type are not quantified.</p>
+<p><strong>Tag:</strong> unacknowledged_gap</p>
+</li>
+</ul>
+<h4>Step 5 — Missing Alternatives Detector</h4>
+<ul>
+<li><p><strong>Alternative:</strong> Retain a periodic reassessment requirement with a risk-based interval.</p>
+<p><strong>Why Relevant:</strong> Preserves a recurring check while allowing agencies to focus resources on changing risk.</p>
+<p><strong>Available Record Status:</strong> The proposal deletes the specified semiannual duty; the notice does not compare risk-based intervals.</p>
+</li>
+<li><p><strong>Alternative:</strong> Set minimum written-reason and prompt review requirements for placement and separate-shower decisions.</p>
+<p><strong>Why Relevant:</strong> Preserves discretion while making decisions traceable and correctable.</p>
+<p><strong>Available Record Status:</strong> Serious consideration is required, but the proposed text reviewed does not specify reasons, deadlines, or appeal.</p>
+</li>
+<li><p><strong>Alternative:</strong> Adopt safeguards and access standards for dedicated housing, including programming parity and periodic review.</p>
+<p><strong>Why Relevant:</strong> Addresses the notice’s acknowledged risk that protective housing could become restrictive or segregated.</p>
+<p><strong>Available Record Status:</strong> The notice says the rule does not license restrictive housing under a safety pretext but does not set detailed audit measures.</p>
+</li>
+<li><p><strong>Alternative:</strong> Phase implementation and provide model policy/training guidance by facility type.</p>
+<p><strong>Why Relevant:</strong> Could reduce inconsistent application and reveal operational costs before full implementation.</p>
+<p><strong>Available Record Status:</strong> No phase-in comparison or quantified facility-type implementation plan identified in supplied text.</p>
+</li>
+</ul>
+<h4>Step 6 — Technical Coherence</h4>
+<p><strong>Assessment:</strong> The rule is primarily legal and operational rather than engineering-based. Its operational mechanism is intelligible at a high level: individualized screening and placement plus sex-based facility rules. However, the available text does not specify minimum criteria, documentation, monitoring, or review sufficiently to predict consistent implementation. Technical modeling is not applicable; the cited empirical datasets require source review.</p>
+<h4>Step 7 — Legal Grounding</h4>
+<p><strong>Authorities Cited</strong></p>
+<ul>
+<li>Prison Rape Elimination Act, 34 U.S.C. 30101–30109</li>
+<li>18 U.S.C. 3621, 4001, 4081</li>
+<li>28 U.S.C. 509, 510</li>
+<li>5 U.S.C. 301</li>
+</ul>
+<p><strong>Assessment:</strong> The notice identifies PREA and federal correctional management authorities and explains the Attorney General’s statutory independent judgment. The exact relationship between national standards applicable to state systems, the proposed categorical definitions, and each statutory objective is a useful clarification request. Constitutional questions are outside this record review and remain uncertain.</p>
+<h4>Step 8 — Procedural Normalcy</h4>
+<p><strong>Classification:</strong> Complex but normal</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The proposal follows earlier ANPRM, NPRM, final-rule history and cites prior comments.</li>
+<li>The notice invites comments and states that comments will be public.</li>
+<li>The notice is designated a significant regulatory action and reviewed by OMB.</li>
+</ul>
+<p><strong>Inference:</strong> The procedural form appears ordinary; evidentiary and implementation detail is the more material comment issue.</p>
+<h4>Step 9 — Failure Modes</h4>
+<ul>
+<li>Facility discretion may produce materially inconsistent risk decisions without minimum criteria or documentation.</li>
+<li>Removal of recurring reassessments may allow changed vulnerability or facility conditions to go unreviewed.</li>
+<li>Dedicated units may reduce access to programs, work, or services unless the stated prohibition on restrictive placement is operationalized.</li>
+<li>Categorical facility-sex placement prohibitions may produce safety or privacy conflicts for particular individuals without a specified exception or review route.</li>
+<li>Small facilities may not have staffing, training, or systems capacity assumed by the impact discussion.</li>
+</ul>
+<h4>Step 10 — Regulatory Incentives</h4>
+<ul>
+<li>Agencies may have incentives to use the broad vulnerability definition inconsistently when it permits operational convenience.</li>
+<li>If decisions need not be documented or periodically reviewed, agencies may face little incentive to identify errors or compare outcomes.</li>
+<li>Dedicated units may become a low-cost substitute for individualized services unless access and duration are monitored.</li>
+</ul>
+<h4>Step 11 — Evidentiary Strength</h4>
+<p><strong>Assessment:</strong> Subgroup risk premise supported; expected effects of the specific amendments remain unestablished.</p>
+<p><strong>Observed Fact:</strong> The notice cites BJS NIS-4 results. The official statistical tables report elevated self-reported victimization among inmates whose personal identity differed from sex and describe the two-step survey measure.</p>
+<p><strong>Inference:</strong> These data support taking subgroup vulnerability seriously. They do not show that the proposed categorical placement provisions or reduced reassessment duties will reduce victimization; commenters can ask for the agency’s comparative reasoning.</p>
+<h4>Step 12 — Administrative Record Gaps</h4>
+<ul>
+<li><p><strong>Gap Type:</strong> Connection between subgroup risk and regulatory design</p>
+<p><strong>Why This Matters For Commenters Now:</strong> The BJS tables document a higher reported victimization rate for inmates whose personal identity differed from sex. The notice should explain how that finding informs categorical placement restrictions, dedicated units, and individualized review.</p>
+<p><strong>Agency Already Solicits Input:</strong> The notice invites comments generally; no specific request for comparison of these regulatory options was identified.</p>
+</li>
+<li><p><strong>Gap Type:</strong> Decision safeguards</p>
+<p><strong>Why This Matters For Commenters Now:</strong> The proposed rules do not specify written reasons, review timing, or a replacement reassessment interval for consequential placement decisions.</p>
+<p><strong>Agency Already Solicits Input:</strong> No specific solicitation identified in the available text.</p>
+</li>
+<li><p><strong>Gap Type:</strong> Economic and operational effects</p>
+<p><strong>Why This Matters For Commenters Now:</strong> The notice acknowledges possible policy, system, classification, and training changes while asserting costs are de minimis.</p>
+<p><strong>Agency Already Solicits Input:</strong> The notice discusses costs but no specific request for facility-level cost evidence was identified.</p>
+</li>
+</ul>
+<h4>Step 13 — Litigation Vulnerabilities</h4>
+<ul>
+<li>The record cites subgroup data that support a higher-risk premise, but commenters may ask for a clearer explanation of how the specific amendments follow from those data and how the agency expects them to affect outcomes. Keep the request focused on the missing policy-effect connection.</li>
+<li>The cost and small-entity certifications may benefit from clearer assumptions given acknowledged training, database, and policy updates. This is a secondary issue pending the full supporting record.</li>
+</ul>
+<h4>Step 13A — Structural Integrity / Nonsense Detector</h4>
+<p><strong>Structural Assessment:</strong> The proposal has a coherent statutory objective and identifies concrete amendments, but the evidence-to-remedy connection and the implementation safeguards are incomplete in the available record. Expanded discretion, removal of periodic reassessment, and categorical placement rules operate together without a specified documentation and review framework. The notice also acknowledges implementation activities while characterizing costs as negligible without quantification.</p>
+<p><strong>Why:</strong> The notice cites subgroup data supporting elevated victimization risk, but does not compare expected outcomes under the proposed categorical placement rules, dedicated housing, and reassessment options. The legal and operational structure is understandable; commenters can ask how each amendment addresses the evidenced risk and how decisions will be reviewed.</p>
+<p><strong>High Stakes Domain:</strong> Yes — the rule governs sexual-abuse prevention, housing, privacy, and safety in custodial settings, including juvenile facilities.</p>
+<p><strong>Failure Mode Classification</strong>
+<strong>Incompetence Administrative Incoherence:</strong> absent</p>
+<p><strong>Instrumental Disruption:</strong> absent</p>
+<p><strong>Conversion Surface</strong>
+<strong>Present:</strong> False</p>
+<p><strong>Ambiguity As Mechanism:</strong> present at a limited level: the proposal leaves some vulnerability and placement criteria to facility judgment without specifying documentation details.</p>
+<p><strong>Most Important Consequence:</strong> The cited data identify elevated risk, but without comparative evidence and a clear review framework, agencies may apply placement decisions inconsistently or fail to detect worsening outcomes.</p>
+<p><strong>Flaws</strong></p>
+<ul>
+<li><p><strong>Flaw Key:</strong> authority_substitution</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> statutory_inversion</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> accountability_inversion</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> self_policing_substitution</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> constraint_sequencing_capture</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> evidence_to_intrusion_mismatch</p>
+<p><strong>Severity:</strong> 1</p>
+<p><strong>Explanation:</strong> The BJS subgroup evidence supports the risk premise. The remaining concern is whether the proposed remedy is connected to comparative evidence about regulatory options.</p>
+<p><strong>Comment Leverage:</strong> Request disaggregated evidence and a provision-by-provision link between evidence and proposed placement rules.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> remedy_rationale_mismatch</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> Stable aggregate prevalence is described as showing the standards were not successful, but the notice does not isolate which provisions caused that result or show that the proposed replacement remedies it.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> “NIS-4 ... similar percentage as that reported between 2011 and 2012”; proposal changes screening, reassessment, searches, and placement.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Ask DOJ to identify causal or comparative evidence and explain each major amendment’s expected effect.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> implementation_fantasy</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> The proposal assumes broad, consistent case-by-case decisions and policy updates across varied systems without a detailed implementation plan or resource analysis in the available notice.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> The RFA says changes “do not require expenditure” while the impact discussion identifies records systems, classification tools, training, and policy updates.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Request facility-type-specific implementation assumptions, costs, and transition steps.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> magic_interface_dependency</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> threat_ambiguity</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> The notice discusses risk and vulnerability across multiple groups but the operative definition and application depend on agency judgments without specified minimum criteria.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> “Vulnerable inmate means any inmate ... deemed uniquely at risk”; § 115.42(c) requires case-by-case consideration.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Clarify decision criteria and how agencies will account for distinct risks without treating group membership as dispositive.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> impact_denial</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> The notice recognizes possible system, training, and staff costs but characterizes costs as negligible without quantified support.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> “all or most of the actual costs would be ‘opportunity costs’ or otherwise de minimis”; later lists system, training, and policy updates.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Provide cost assumptions and address differences among small, rural, and juvenile facilities.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> targetability_abuse_surface</p>
+<p><strong>Severity:</strong> 1</p>
+<p><strong>Explanation:</strong> The proposal expands placement discretion, but the available text does not establish a selective targeting mechanism. Review procedures would clarify how discretion is bounded.</p>
+<p><strong>Comment Leverage:</strong> Specify documentation, access protections, duration review, and a complaint/reconsideration route.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> safeguard_absence</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> The text requires serious consideration of inmate views and shower requests but does not specify written reasons, timing, periodic review, or appeal in the proposed provisions shown.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> § 115.42(d)-(e): “shall be given serious consideration” and “shall give serious consideration”; no disposition or review procedure stated there.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Define how a request is decided, documented, revisited, and challenged.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> externality_dumping</p>
+<p><strong>Severity:</strong> 2</p>
+<p><strong>Explanation:</strong> State and local agencies may bear implementation work while the notice concludes costs are negligible and provides no quantified distribution.</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G / proposed regulatory text and regulatory certifications</p>
+<p><strong>Quote Or Absence:</strong> The certification cites costs to update “records management systems,” “housing classification,” and training, while asserting no significant small-entity impact.</p>
+</li>
+</ul>
+<p><strong>Comment Leverage:</strong> Estimate the burden by facility scale and identify support or transition time.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> suspicion_machine</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> accountability_substrate_degradation</p>
+<p><strong>Severity:</strong> 1</p>
+<p><strong>Explanation:</strong> The proposal removes one recurring reassessment duty. The available text does not establish what other agency review practices may remain.</p>
+<p><strong>Comment Leverage:</strong> Explain how changed placements and safety outcomes will be tracked and reassessed.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> harm_before_review</p>
+<p><strong>Severity:</strong> 1</p>
+<p><strong>Explanation:</strong> Placement can have immediate consequences, but the notice text alone does not establish that no other review pathway exists.</p>
+<p><strong>Comment Leverage:</strong> Add prompt reconsideration and interim safety measures for disputed decisions.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> procedural_gateway_control</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> consequence_class_ambiguity</p>
+<p><strong>Severity:</strong> 1</p>
+<p><strong>Explanation:</strong> The proposal does not set urgency tiers in the provisions reviewed; this is an ordinary clarity concern absent evidence of unstable consequences.</p>
+<p><strong>Comment Leverage:</strong> Clarify escalation thresholds and safeguards for high-consequence decisions.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> ambiguity_enabled_gatekeeping</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+<li><p><strong>Flaw Key:</strong> structural_coherence</p>
+<p><strong>Severity:</strong> 0</p>
+<p><strong>Explanation:</strong> No material structural concern is established by the available notice text for this flaw key.</p>
+</li>
+</ul>
+<h3>Phase 3 — Comment Generation</h3>
+<h4>Step 14 — Commentable Sentences</h4>
+<ul>
+<li>“Statistics ... do not suggest that the Standards have been a success.”</li>
+<li>BJS table 1.2 reports higher victimization rates among inmates whose personal identity differed from sex.</li>
+<li>“The focus remains on the individual.”</li>
+<li>“Agencies will no longer be required to conduct semiannual assessments.”</li>
+<li>“The agency shall give serious consideration to a request by a vulnerable inmate to shower separately from other inmates.”</li>
+<li>“The agency may place vulnerable inmates in dedicated facilities, units, or wings ...”</li>
+<li>“The Department does not possess data directly quantifying the costs and benefits of these proposed changes.”</li>
+</ul>
+<h4>Step 15 — Procedural Concern Score</h4>
+<p><strong>Score:</strong> 5.9</p>
+<p><strong>Weighted Sum:</strong> 23</p>
+<p><strong>Max Weighted Sum:</strong> 39</p>
+<p><strong>Categories</strong>
+<strong>Data Issues</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 2</p>
+<p><strong>Rationale:</strong> The NPRM relies on aggregate BJS trends for a broad performance premise, but the prepared materials lack source publications and subgroup analysis.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N2</li>
+<li>N6</li>
+</ul>
+<p><strong>Methodology Gaps</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The record package does not connect the proposed placement and reassessment changes to comparative expected outcomes or a defined implementation method.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N3</li>
+<li>N4</li>
+<li>N5</li>
+</ul>
+<p><strong>Missing Alternatives</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 4</p>
+<p><strong>Rationale:</strong> The notice does not compare retained or risk-based reassessment, written reasons, review, and dedicated-housing safeguards as intermediate options.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N5</li>
+</ul>
+<p><strong>Scope Exclusions</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The proposed standards span different facility types, but implementation and effects are not separately developed by facility context.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N5</li>
+<li>N6</li>
+</ul>
+<p><strong>Unsupported Conclusions</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 1</p>
+<p><strong>Rationale:</strong> The expected safety improvement and negligible cost conclusions are not demonstrated by the evidence in the prepared package.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N6</li>
+</ul>
+<h4>Step 16 — Evidence Requests</h4>
+<ul>
+<li><p><strong>Id:</strong> ER3</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Support the cost and small-entity conclusions with transparent operational assumptions.</p>
+<p><strong>Why It Matters:</strong> The notice recognizes possible systems, classification, policy, and training work.</p>
+<p><strong>Ask Agency To:</strong> Estimate one-time and recurring burdens by facility size and type, including training, database, staffing, and review tasks.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> updating records management systems, revising housing classification and other tools, and training staff</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.cost_benefit_transparency</li>
+<li>pass4.small_entity_impact_rfa_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> ER2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Explain the expected safety effects of removing semiannual reassessment and expanding dedicated housing discretion.</p>
+<p><strong>Why It Matters:</strong> These are direct changes to recurring review and placement safeguards.</p>
+<p><strong>Ask Agency To:</strong> Provide comparative evidence or explain the basis for concluding the changes will maintain or improve safety across adult and juvenile settings.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G</p>
+<p><strong>Quote:</strong> agencies will no longer be required to conduct semiannual assessments</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.monitoring_and_feedback_design_quality</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> ER1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Provide and explain the BJS NIS and SSV evidence used to assess PREA standards.</p>
+<p><strong>Why It Matters:</strong> The notice uses aggregate trends as a premise for specific changes.</p>
+<p><strong>Ask Agency To:</strong> Identify the exact datasets, methods, confidence intervals, subgroup results, and limitations, and explain what outcomes can and cannot be attributed to the standards.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 ... similar percentage as that reported between 2011 and 2012</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+</ul>
+</li>
+</ul>
+<h4>Step 17 — High-Leverage Comment Angles</h4>
+<ul>
+<li><p><strong>Id:</strong> A1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Explain how cited subgroup risk data support each placement change.</p>
+<p><strong>Why It Matters:</strong> The BJS table supports elevated victimization risk, but does not compare the proposed placement options.</p>
+<p><strong>Ask Agency To:</strong> Explain how subgroup results inform each amendment and compare the placement options.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B</p>
+<p><strong>Quote:</strong> NIS-4 ... similar percentage as that reported between 2011 and 2012</p>
+</li>
+<li><p><strong>Section:</strong> BJS Statistical Tables, table 1.2</p>
+<p><strong>Quote:</strong> Different from sex: 34.8% any sexual victimization; same as sex: 3.5%.</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass4.reasoned_explanation_completeness</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> A3</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Explain implementation and small-facility cost assumptions.</p>
+<p><strong>Why It Matters:</strong> The notice identifies system and training tasks but calls costs negligible.</p>
+<p><strong>Ask Agency To:</strong> Estimate costs by facility size and type.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> Regulatory certifications</p>
+<p><strong>Quote:</strong> updating records management systems, revising housing classification and other tools, and training staff</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.cost_benefit_transparency</li>
+<li>pass4.small_entity_impact_rfa_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> A2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> alternatives push</p>
+<p><strong>Issue:</strong> Compare options for reviewing placement and shower decisions.</p>
+<p><strong>Why It Matters:</strong> The proposal removes a recurring assessment duty and broadens discretion.</p>
+<p><strong>Ask Agency To:</strong> Compare risk-based review intervals with written reasons and prompt reconsideration.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.G</p>
+<p><strong>Quote:</strong> agencies will no longer be required to conduct semiannual assessments</p>
+</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.monitoring_and_feedback_design_quality</li>
+</ul>
+</li>
+</ul>
+<h4>Step 18 — Decision Brief</h4>
+<ul>
+<li><p><strong>Id:</strong> DB1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Connect current subgroup risk evidence to the placement and reassessment amendments.</p>
+<p><strong>Key Sentences</strong></p>
+<ul>
+<li>“Statistics ... do not suggest that the Standards have been a success.”</li>
+<li>“agencies will no longer be required to conduct semiannual assessments.”</li>
+<li>BJS reports a higher victimization rate among inmates whose personal identity differed from sex.</li>
+</ul>
+<p><strong>Routine Description:</strong> Connect current risk data to specific provisions and compare practical options.</p>
+<p><strong>Regulatory Effectiveness:</strong> BJS identifies a higher-risk subgroup; option comparisons would show which measures may reduce risk.</p>
+<p><strong>Statutory Compliance:</strong> A clearer connection would show how the revisions serve PREA’s prevention and response objectives.</p>
+<p><strong>Procedural Adequacy:</strong> Request methods, limitations, and comparison of safeguards.</p>
+<p><strong>Real World Consequence:</strong> The data show unequal exposure, but the proposal’s expected effect on that exposure remains unclear.</p>
+<p><strong>Worth A Comment:</strong> high</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel reasoning-panel" id="document-DOJ-OAG-2026-0232-0001--reasoning" data-panel="reasoning" role="tabpanel"><span id="reasoning"></span>
-        <p>No agency reasoning graph is available for this document.</p>
+        <div class="argument-graph-shell" tabindex="0" aria-label="Agency reasoning graph scroll area">
+    <div class="argument-graph-canvas"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 13.1.2 (20250808.2320)
+ -->
+<!-- Title: AgencyReasoningGraph Pages: 1 -->
+<svg width="1004pt" height="348pt"
+ viewBox="0.00 0.00 1004.00 348.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="DOJ-OAG-2026-0232-0001--graph-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 344)">
+<title>AgencyReasoningGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-344 999.81,-344 999.81,4 -4,4"/>
+<text xml:space="preserve" text-anchor="middle" x="497.9" y="-318.9" font-family="Arial" font-size="18.00">DOJ&#45;OAG&#45;2026&#45;0232&#45;0001: Agency Reasoning Graph</text>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust1" class="cluster">
+<title>cluster_objective</title>
+<path fill="none" stroke="#b6d7a8" d="M20,-218C20,-218 170.52,-218 170.52,-218 176.52,-218 182.52,-224 182.52,-230 182.52,-230 182.52,-287 182.52,-287 182.52,-293 176.52,-299 170.52,-299 170.52,-299 20,-299 20,-299 14,-299 8,-293 8,-287 8,-287 8,-230 8,-230 8,-224 14,-218 20,-218"/>
+<text xml:space="preserve" text-anchor="middle" x="95.26" y="-277.9" font-family="Arial" font-size="18.00">objective</text>
+</g>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust2" class="cluster">
+<title>cluster_problem_definition</title>
+<path fill="none" stroke="#b6d7a8" d="M302.27,-214C302.27,-214 438.27,-214 438.27,-214 444.27,-214 450.27,-220 450.27,-226 450.27,-226 450.27,-291 450.27,-291 450.27,-297 444.27,-303 438.27,-303 438.27,-303 302.27,-303 302.27,-303 296.27,-303 290.27,-297 290.27,-291 290.27,-291 290.27,-226 290.27,-226 290.27,-220 296.27,-214 302.27,-214"/>
+<text xml:space="preserve" text-anchor="middle" x="370.27" y="-281.9" font-family="Arial" font-size="18.00">problem_definition</text>
+</g>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust3" class="cluster">
+<title>cluster_conclusion</title>
+<path fill="none" stroke="#999999" d="M854.54,-117C854.54,-117 975.81,-117 975.81,-117 981.81,-117 987.81,-123 987.81,-129 987.81,-129 987.81,-194 987.81,-194 987.81,-200 981.81,-206 975.81,-206 975.81,-206 854.54,-206 854.54,-206 848.54,-206 842.54,-200 842.54,-194 842.54,-194 842.54,-129 842.54,-129 842.54,-123 848.54,-117 854.54,-117"/>
+<text xml:space="preserve" text-anchor="middle" x="915.17" y="-184.9" font-family="Arial" font-size="18.00">conclusion</text>
+</g>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust4" class="cluster">
+<title>cluster_evidence_assessment</title>
+<path fill="none" stroke="#999999" d="M286.52,-117C286.52,-117 454.02,-117 454.02,-117 460.02,-117 466.02,-123 466.02,-129 466.02,-129 466.02,-194 466.02,-194 466.02,-200 460.02,-206 454.02,-206 454.02,-206 286.52,-206 286.52,-206 280.52,-206 274.52,-200 274.52,-194 274.52,-194 274.52,-129 274.52,-129 274.52,-123 280.52,-117 286.52,-117"/>
+<text xml:space="preserve" text-anchor="middle" x="370.27" y="-184.9" font-family="Arial" font-size="18.00">evidence_assessment</text>
+</g>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust5" class="cluster">
+<title>cluster_method</title>
+<path fill="none" stroke="#999999" d="M302.01,-8C302.01,-8 437.53,-8 437.53,-8 443.53,-8 449.53,-14 449.53,-20 449.53,-20 449.53,-97 449.53,-97 449.53,-103 443.53,-109 437.53,-109 437.53,-109 302.01,-109 302.01,-109 296.01,-109 290.01,-103 290.01,-97 290.01,-97 290.01,-20 290.01,-20 290.01,-14 296.01,-8 302.01,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-87.9" font-family="Arial" font-size="18.00">method</text>
+</g>
+<g id="DOJ-OAG-2026-0232-0001--graph-clust6" class="cluster">
+<title>cluster_remedy</title>
+<path fill="none" stroke="#999999" d="M594.77,-111C594.77,-111 718.29,-111 718.29,-111 724.29,-111 730.29,-117 730.29,-123 730.29,-123 730.29,-200 730.29,-200 730.29,-206 724.29,-212 718.29,-212 718.29,-212 594.77,-212 594.77,-212 588.77,-212 582.77,-206 582.77,-200 582.77,-200 582.77,-123 582.77,-123 582.77,-117 588.77,-111 594.77,-111"/>
+<text xml:space="preserve" text-anchor="middle" x="656.53" y="-190.9" font-family="Arial" font-size="18.00">remedy</text>
+</g>
+<!-- N1 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node1" class="node">
+<title>N1</title>
+<path fill="#eeeeee" stroke="black" d="M162.52,-262C162.52,-262 28,-262 28,-262 22,-262 16,-256 16,-250 16,-250 16,-238 16,-238 16,-232 22,-226 28,-226 28,-226 162.52,-226 162.52,-226 168.52,-226 174.52,-232 174.52,-238 174.52,-238 174.52,-250 174.52,-250 174.52,-256 168.52,-262 162.52,-262"/>
+<text xml:space="preserve" text-anchor="middle" x="95.26" y="-246.5" font-family="Arial" font-size="10.00">Statutory Purpose</text>
+<text xml:space="preserve" text-anchor="middle" x="95.26" y="-234.5" font-family="Arial" font-size="10.00">PREA requires national standards</text>
+</g>
+<!-- N2 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node2" class="node">
+<title>N2</title>
+<path fill="#fff2cc" stroke="black" d="M424.28,-265.6C424.28,-265.6 315.26,-265.6 315.26,-265.6 309.26,-265.6 303.26,-259.6 303.26,-253.6 303.26,-253.6 303.26,-234.4 303.26,-234.4 303.26,-228.4 309.26,-222.4 315.26,-222.4 315.26,-222.4 424.28,-222.4 424.28,-222.4 430.28,-222.4 436.28,-228.4 436.28,-234.4 436.28,-234.4 436.28,-253.6 436.28,-253.6 436.28,-259.6 430.28,-265.6 424.28,-265.6"/>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-252.5" font-family="Arial" font-size="10.00">Agency Claim</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-240.5" font-family="Arial" font-size="10.00">Existing standards have not</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-228.5" font-family="Arial" font-size="10.00">succeeded</text>
+</g>
+<!-- N1&#45;&gt;N2 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-edge1" class="edge">
+<title>N1&#45;&gt;N2</title>
+<path fill="none" stroke="#555555" d="M174.72,-244C212.43,-244 257.4,-244 294.54,-244"/>
+<polygon fill="#555555" stroke="#555555" points="294.32,-246.45 301.32,-244 294.32,-241.55 294.32,-246.45"/>
+<text xml:space="preserve" text-anchor="middle" x="228.52" y="-256.45" font-family="Arial" font-size="9.00">provides statutory</text>
+<text xml:space="preserve" text-anchor="middle" x="228.52" y="-245.95" font-family="Arial" font-size="9.00">objective</text>
+</g>
+<!-- N5 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node6" class="node">
+<title>N5</title>
+<path fill="#eeeeee" stroke="black" d="M710.29,-174.6C710.29,-174.6 602.77,-174.6 602.77,-174.6 596.77,-174.6 590.77,-168.6 590.77,-162.6 590.77,-162.6 590.77,-131.4 590.77,-131.4 590.77,-125.4 596.77,-119.4 602.77,-119.4 602.77,-119.4 710.29,-119.4 710.29,-119.4 716.29,-119.4 722.29,-125.4 722.29,-131.4 722.29,-131.4 722.29,-162.6 722.29,-162.6 722.29,-168.6 716.29,-174.6 710.29,-174.6"/>
+<text xml:space="preserve" text-anchor="middle" x="656.53" y="-161.5" font-family="Arial" font-size="10.00">Regulatory Change</text>
+<text xml:space="preserve" text-anchor="middle" x="656.53" y="-149.5" font-family="Arial" font-size="10.00">Proposed sex&#45;based and</text>
+<text xml:space="preserve" text-anchor="middle" x="656.53" y="-137.5" font-family="Arial" font-size="10.00">discretionary provisions will</text>
+<text xml:space="preserve" text-anchor="middle" x="656.53" y="-125.5" font-family="Arial" font-size="10.00">improve safety</text>
+</g>
+<!-- N2&#45;&gt;N5 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-edge2" class="edge">
+<title>N2&#45;&gt;N5</title>
+<path fill="none" stroke="#555555" d="M435.39,-221.99C479.19,-207.07 537.17,-187.32 582.63,-171.83"/>
+<polygon fill="#555555" stroke="#555555" points="583.41,-174.16 589.24,-169.58 581.83,-169.52 583.41,-174.16"/>
+<text xml:space="preserve" text-anchor="middle" x="524.39" y="-208.99" font-family="Arial" font-size="9.00">motivates revision</text>
+</g>
+<!-- N6 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node3" class="node">
+<title>N6</title>
+<path fill="#eeeeee" stroke="black" d="M967.81,-168.6C967.81,-168.6 862.54,-168.6 862.54,-168.6 856.54,-168.6 850.54,-162.6 850.54,-156.6 850.54,-156.6 850.54,-137.4 850.54,-137.4 850.54,-131.4 856.54,-125.4 862.54,-125.4 862.54,-125.4 967.81,-125.4 967.81,-125.4 973.81,-125.4 979.81,-131.4 979.81,-137.4 979.81,-137.4 979.81,-156.6 979.81,-156.6 979.81,-162.6 973.81,-168.6 967.81,-168.6"/>
+<text xml:space="preserve" text-anchor="middle" x="915.17" y="-155.5" font-family="Arial" font-size="10.00">Agency Conclusion</text>
+<text xml:space="preserve" text-anchor="middle" x="915.17" y="-143.5" font-family="Arial" font-size="10.00">Safety will improve without</text>
+<text xml:space="preserve" text-anchor="middle" x="915.17" y="-131.5" font-family="Arial" font-size="10.00">material burden</text>
+</g>
+<!-- N3 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node4" class="node">
+<title>N3</title>
+<path fill="#fff2cc" stroke="black" d="M437.4,-168.6C437.4,-168.6 302.13,-168.6 302.13,-168.6 296.13,-168.6 290.13,-162.6 290.13,-156.6 290.13,-156.6 290.13,-137.4 290.13,-137.4 290.13,-131.4 296.13,-125.4 302.13,-125.4 302.13,-125.4 437.4,-125.4 437.4,-125.4 443.4,-125.4 449.4,-131.4 449.4,-137.4 449.4,-137.4 449.4,-156.6 449.4,-156.6 449.4,-162.6 443.4,-168.6 437.4,-168.6"/>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-155.5" font-family="Arial" font-size="10.00">Agency Claim</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-143.5" font-family="Arial" font-size="10.00">Prior recommendation evidence is</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-131.5" font-family="Arial" font-size="10.00">inadequate</text>
+</g>
+<!-- N3&#45;&gt;N5 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-edge3" class="edge">
+<title>N3&#45;&gt;N5</title>
+<path fill="none" stroke="#555555" d="M449.71,-147C491.05,-147 541.35,-147 581.88,-147"/>
+<polygon fill="#555555" stroke="#555555" points="581.86,-149.45 588.86,-147 581.86,-144.55 581.86,-149.45"/>
+<text xml:space="preserve" text-anchor="middle" x="524.39" y="-148.95" font-family="Arial" font-size="9.00">supports policy reversal</text>
+</g>
+<!-- N4 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-node5" class="node">
+<title>N4</title>
+<path fill="#fff2cc" stroke="black" d="M429.53,-71.6C429.53,-71.6 310.01,-71.6 310.01,-71.6 304.01,-71.6 298.01,-65.6 298.01,-59.6 298.01,-59.6 298.01,-28.4 298.01,-28.4 298.01,-22.4 304.01,-16.4 310.01,-16.4 310.01,-16.4 429.53,-16.4 429.53,-16.4 435.53,-16.4 441.53,-22.4 441.53,-28.4 441.53,-28.4 441.53,-59.6 441.53,-59.6 441.53,-65.6 435.53,-71.6 429.53,-71.6"/>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-58.5" font-family="Arial" font-size="10.00">Agency Claim</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-46.5" font-family="Arial" font-size="10.00">Correctional professionals can</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-34.5" font-family="Arial" font-size="10.00">make better individualized</text>
+<text xml:space="preserve" text-anchor="middle" x="369.77" y="-22.5" font-family="Arial" font-size="10.00">decisions</text>
+</g>
+<!-- N4&#45;&gt;N5 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-edge4" class="edge">
+<title>N4&#45;&gt;N5</title>
+<path fill="none" stroke="#555555" d="M441.89,-69.73C484.85,-85.26 539.47,-105.02 582.72,-120.67"/>
+<polygon fill="#555555" stroke="#555555" points="581.83,-122.95 589.24,-123.02 583.49,-118.34 581.83,-122.95"/>
+<text xml:space="preserve" text-anchor="middle" x="524.39" y="-118.51" font-family="Arial" font-size="9.00">supports delegation</text>
+</g>
+<!-- N5&#45;&gt;N6 -->
+<g id="DOJ-OAG-2026-0232-0001--graph-edge5" class="edge">
+<title>N5&#45;&gt;N6</title>
+<path fill="none" stroke="#555555" d="M722.62,-147C759.07,-147 804.59,-147 842.11,-147"/>
+<polygon fill="#555555" stroke="#555555" points="841.97,-149.45 848.97,-147 841.97,-144.55 841.97,-149.45"/>
+<text xml:space="preserve" text-anchor="middle" x="786.41" y="-148.95" font-family="Arial" font-size="9.00">is expected to produce</text>
+</g>
+</g>
+</svg>
+</div>
+  </div>
+  <p class="graph-caption">Generated from the canonical report handoff's structured argument tree.</p>
       </div>
 
       <div class="tab-panel" id="document-DOJ-OAG-2026-0232-0001--comments" data-panel="comments" role="tabpanel"><span id="comments"></span>
         <div class="comment-metrics-grid">
-          <div class="metric-card"><div class="metric-label">Total comments</div><div class="metric-value">2</div></div>
-          <div class="metric-card"><div class="metric-label">Fetched sample</div><div class="metric-value">2</div></div>
-          <div class="metric-card"><div class="metric-label">Hydrated text</div><div class="metric-value">2</div></div>
-          <div class="metric-card"><div class="metric-label">Unique clusters</div><div class="metric-value">2</div></div>
+          <div class="metric-card"><div class="metric-label">Total comments</div><div class="metric-value">20</div></div>
+          <div class="metric-card"><div class="metric-label">Fetched sample</div><div class="metric-value">18</div></div>
+          <div class="metric-card"><div class="metric-label">Hydrated text</div><div class="metric-value">19</div></div>
+          <div class="metric-card"><div class="metric-label">Unique clusters</div><div class="metric-value">20</div></div>
           <div class="metric-card"><div class="metric-label">Clustered duplicates</div><div class="metric-value">0</div></div>
           <div class="metric-card"><div class="metric-label">Source</div><div class="metric-value">api</div></div>
-          <div class="metric-card"><div class="metric-label">Citizen comments</div><div class="metric-value">2</div></div>
+          <div class="metric-card"><div class="metric-label">Citizen comments</div><div class="metric-value">20</div></div>
           <div class="metric-card"><div class="metric-label">Novel cluster share</div><div class="metric-value">100%</div></div>
-          <div class="metric-card"><div class="metric-label">Public channel</div><div class="metric-value">2</div></div>
+          <div class="metric-card"><div class="metric-label">Public channel</div><div class="metric-value">20</div></div>
           <div class="metric-card"><div class="metric-label">Recorded channel</div><div class="metric-value">0</div></div>
           <div class="metric-card"><div class="metric-label">Agency material</div><div class="metric-value">0</div></div>
           <div class="metric-card"><div class="metric-label">Positive</div><div class="metric-value">0%</div></div>
-          <div class="metric-card"><div class="metric-label">Negative</div><div class="metric-value">50%</div></div>
-          <div class="metric-card"><div class="metric-label">Neutral</div><div class="metric-value">50%</div></div>
-          <div class="metric-card"><div class="metric-label">Net sentiment</div><div class="metric-value"><span class="review-pill sentiment-negative">Net: -50%</span></div></div>
-          <div class="metric-card"><div class="metric-label">Sentiment sample</div><div class="metric-value">2</div></div>
+          <div class="metric-card"><div class="metric-label">Negative</div><div class="metric-value">60%</div></div>
+          <div class="metric-card"><div class="metric-label">Neutral</div><div class="metric-value">40%</div></div>
+          <div class="metric-card"><div class="metric-label">Net sentiment</div><div class="metric-value"><span class="review-pill sentiment-negative">Net: -60%</span></div></div>
+          <div class="metric-card"><div class="metric-label">Sentiment sample</div><div class="metric-value">20</div></div>
         </div>
-        <p><strong>Commenter types:</strong> citizen: 2</p>
-        <p><strong>Submission roles:</strong> individual: 2</p>
-        <p><strong>Submission channels:</strong> public_portal: 2</p>
+        <p><strong>Commenter types:</strong> citizen: 20</p>
+        <p><strong>Submission roles:</strong> individual: 20</p>
+        <p><strong>Submission channels:</strong> public_portal: 20</p>
 
-        <p><strong>Selection:</strong> balanced_v1 | first-page coverage 100% | stance mix negative: 1 | neutral: 1 | days represented 1</p>
+        <p><strong>Selection:</strong> balanced_v1 | first-page coverage 100% | stance mix negative: 12 | neutral: 8 | days represented 2</p>
         <div class="comment-heatmaps">
-          <div class="mini-heatmap"><div class="mini-heatmap-label">New clusters/day</div><table class="mini-heat-grid"><thead><tr><th>Wk</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th></tr></thead><tbody><tr><th>1</th><td class="mini-heat-grid-cell " style="" title="2026-11-30: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-01: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-02: 0"></td><td class="mini-heat-grid-cell has-value" style="opacity:1.000" title="2026-12-03: 2">2</td><td class="mini-heat-grid-cell " style="" title="2026-12-04: 0"></td></tr></tbody></table></div>
-          <div class="mini-heatmap"><div class="mini-heatmap-label">High-signal/day</div><div class="mini-heatmap-empty">no data</div></div>
+          <div class="mini-heatmap"><div class="mini-heatmap-label">New clusters/day</div><table class="mini-heat-grid"><thead><tr><th>Wk</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th></tr></thead><tbody><tr><th>1</th><td class="mini-heat-grid-cell " style="" title="2026-11-30: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-01: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-02: 0"></td><td class="mini-heat-grid-cell has-value" style="opacity:0.180" title="2026-12-03: 2">2</td><td class="mini-heat-grid-cell has-value" style="opacity:1.000" title="2026-12-04: 18">18</td></tr></tbody></table></div>
+          <div class="mini-heatmap"><div class="mini-heatmap-label">High-signal/day</div><table class="mini-heat-grid"><thead><tr><th>Wk</th><th>Mo</th><th>Tu</th><th>We</th><th>Th</th><th>Fr</th></tr></thead><tbody><tr><th>1</th><td class="mini-heat-grid-cell " style="" title="2026-11-30: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-01: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-02: 0"></td><td class="mini-heat-grid-cell " style="" title="2026-12-03: 0"></td><td class="mini-heat-grid-cell has-value" style="opacity:1.000" title="2026-12-04: 3">3</td></tr></tbody></table></div>
         </div>
-        <p><strong>Freshness (ET):</strong> bulk snapshot n/a | API last seen Dec 04, 2026, 1:02 AM ET</p>
+        <p><strong>Freshness (ET):</strong> bulk snapshot n/a | API last seen Dec 05, 2026, 1:54 AM ET</p>
         <p><strong>Sampling basis:</strong> Representative sample
-      | <strong>Representative:</strong> 2 selected (1 prior, 1 new)
+      | <strong>Representative:</strong> 20 selected (20 prior, 0 new)
       | <strong>Cap:</strong> 5K/period
-      | <strong>Sample size:</strong> 2
-      | <strong>Must-keep:</strong> 0
-      | <strong>Run budget:</strong> 1
+      | <strong>Sample size:</strong> 20
+      | <strong>Must-keep:</strong> 1
+      | <strong>Run budget:</strong> 0
       | <strong>Overflow:</strong> no
       | <strong>Missing archive:</strong> 0 (prior 0)
       | <strong>Backfill:</strong> in progress
       (next page 1, sort -postedDate)</p>
 
-
+        <p><em>Comment sample is truncated for performance.</em></p>
 
         <div class="comment-metrics-grid">
-                <div class="metric-card"><div class="metric-label">Displayed / analyzed clusters</div><div class="metric-value">2/2</div></div>
-                <div class="metric-card"><div class="metric-label">High-signal on page 1</div><div class="metric-value">0</div></div>
+                <div class="metric-card"><div class="metric-label">Displayed / analyzed clusters</div><div class="metric-value">20/20</div></div>
+                <div class="metric-card"><div class="metric-label">High-signal on page 1</div><div class="metric-value">3</div></div>
                 <div class="metric-card"><div class="metric-label">Novelty on page 1</div><div class="metric-value">0</div></div>
-                <div class="metric-card"><div class="metric-label">Represented comments</div><div class="metric-value">2/2</div></div>
+                <div class="metric-card"><div class="metric-label">Represented comments</div><div class="metric-value">20/20</div></div>
               </div>
               <table>
                 <thead>
@@ -170,10 +1243,50 @@
     <td>1</td>
     <td><span class="review-pill sentiment-negative">negative</span></td>
     <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0011" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0011</a></td>
+    <td>2026-12-04</td>
+    <td>2052</td>
+    <td>Every inmate should follow the facility&#39;s ordinary shower schedule and cellmate assignment process. I oppose granting separate showers or separate housing as a matter of personal preference. I would authorize an ongoing exception only when an investigation substantiates abuse at the facility where the inmate is currently housed. A supervisor should record...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0007" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0007</a></td>
+    <td>2026-12-04</td>
+    <td>4347</td>
+    <td>Among incarcerated men whose personal identity differed from the sex recorded for the survey, 34.8% reported having experienced sexual victimization, compared with 3.5% of those...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0013" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0013</a></td>
+    <td>2026-12-04</td>
+    <td>1514</td>
+    <td>I strongly oppose &quot;Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape&quot;. According to Bureau of Justice Statistics (BJS) National Inmate Survey data (2007–2012), about 34.6% of transgender adults in state and federal prisons and 34.0% in local jails reported sexual victimization (reaching 39.9% in the 2011–12...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
     <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0002" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0002</a></td>
     <td>2026-12-03</td>
     <td>4469</td>
     <td>If a prisoner has not committed a sex crime, has been on HRT for 2+ years, obtained some degree of surgical intervention, or both… their placement should be handled on a case by case basis, depending on circumstantial reasoning, if they haven’t committed a violent crime or violent sex crime, and are determined not to be a danger to themselves or others....</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0009" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0009</a></td>
+    <td>2026-12-04</td>
+    <td>2236</td>
+    <td>This proposed rule does the exact opposite and lets the world (including prisoners) know that we won’t protect them and are actively encouraging rape and sexual violence against trans persons. It is incomprehensible and horrific that any of us should have to convince our own government to take an anti-rape position, but this rule is clearly pro-rape....</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0016" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0016</a></td>
+    <td>2026-12-04</td>
+    <td>2048</td>
+    <td>Compliance should mean real safety, real independent investigation, and real accountability, not a paper certification. Under PREA, a jurisdiction that cannot certify full compliance is subject to the loss of 5 percent of certain federal grant funds, unless it assures that 5 percent will be used to achieve full compliance. Please change the standards so...</td>
   </tr><tr>
     <td>1</td>
     <td><span class="review-pill sentiment-neutral">neutral</span></td>
@@ -182,6 +1295,110 @@
     <td>2026-12-03</td>
     <td>258</td>
     <td>What is your logic for weakening protection against rape? People in my community are dying because they can&#39;t afford medication. Singling out gender minorities like this is further evidence of your animosity towards them, and history will not be kind to you.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0004" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0004</a></td>
+    <td>2026-12-04</td>
+    <td>361</td>
+    <td>Insisting on enforcing a binary where one does not exist is illogical. The data shows that cis men are the ones who are most likely to be harmful and now you will be putting women in harms way. This is a waste of resources and focus, and does nothing to ensure justice, safety, and reform for people inside and outside of prisons, jails, and holding...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0015" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0015</a></td>
+    <td>2026-12-04</td>
+    <td>396</td>
+    <td>It is not reasonable for a proposal that would make a major policy change to have only a 30-day comment period. It is also not reasonable to have a 30-day comment period that includes Christmas, New Years, and Hanukkah. Many people and organizations take vacation time to spend with their families during this month. Please extend the comment period....</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0005" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0005</a></td>
+    <td>2026-12-04</td>
+    <td>195</td>
+    <td>This is only going to cost taxpayer money from lawsuits against the government from assaults that will happen if the rules are relaxed. This is also a violation of basic human rights and decency.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0006" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0006</a></td>
+    <td>2026-12-04</td>
+    <td>118</td>
+    <td>The proposed rule is completely inhumane and almost certainly unconstitutional. I vehemently oppose the proposed rule.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0008" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0008</a></td>
+    <td>2026-12-04</td>
+    <td>338</td>
+    <td>This administration has been grossly misfocused on the transgender community. The only reason being that it distracts from the REAL issues facing our country. This proposal is not only unnecessary, it is cruel and misinformed. Stop the attacks on the American people and govern. That’s what you were elected to do. I oppose this proposal.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0010" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0010</a></td>
+    <td>2026-12-04</td>
+    <td>221</td>
+    <td>Please don’t do this. Trans rights are human rights, and just because someone identifies as trans doesn’t mean we should treat them less than human. Theres much better, more efficient, and humane ways to solve this issue.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0012" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0012</a></td>
+    <td>2026-12-04</td>
+    <td>148</td>
+    <td>Gender ideology has no grounding in biology and should be removed. Sex, Adult humans are either female or male, should be used in all legal matters.</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0014" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0014</a></td>
+    <td>2026-12-04</td>
+    <td>643</td>
+    <td>Transgender adults make up about 1% of the total American population, meaning that only a minute fraction of that percentage are even in this country’s prison system. Regardless of one’s views on transgender people, the math does not make sense to then claim that this change will actually better the lives of other inmates, when the number of people this...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0017" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0017</a></td>
+    <td>2026-12-04</td>
+    <td>1081</td>
+    <td>It just makes them TARGETS. I&#39;m sick of the government getting involved in people&#39;s Sexual Orientation. IT IS DONE OF YOUR BUSINESS. STAY IN YOUR LANE. I work as an APRN in a Juvenile Detention Facility. I see first-hand how important it is to protect LGBTQI+ people ESPECIALLY Transgender people. The current administrative has taken GIANT STEPS BACKWARDS...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-negative">negative</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0018" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0018</a></td>
+    <td>2026-12-04</td>
+    <td>600</td>
+    <td>The men had no privacy. The cameras in the pod I was housed in had full view of the shared toilet and shower. And, while I still am not allowed to have contact with my Wife, (pretrial) and haven&#39;t been able to ask her, I&#39;m guessing that the pod she was housed in was the same. In my opinion, women, as well as men, but especially women should be protected...</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0019" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0019</a></td>
+    <td>2026-12-04</td>
+    <td>1178</td>
+    <td>Revising gender-related terminology does not diminish the fundamental purpose of these standards or the protections afforded to incarcerated individuals. Rather, the proposed changes would allow facilities to establish search procedures that best align with their operational needs, institutional security requirements, and available staffing resources....</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0020" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0020</a></td>
+    <td>2026-12-04</td>
+    <td>401</td>
+    <td>Trans women do not commit assault in higher rates than cis women. Therefore, this proposed rule discriminates on the basis of sex. In addition, trans women on HRT are biologically female in many ways, arguing that they are not is a blatant attack against peer-reviewed science....</td>
+  </tr><tr>
+    <td>1</td>
+    <td><span class="review-pill sentiment-neutral">neutral</span></td>
+    <td><span class="review-pill sentiment-positive">Public</span></td>
+    <td><a href="https://www.regulations.gov/comment/DOJ-OAG-2026-0232-0021" target="_blank" rel="noopener noreferrer">DOJ-OAG-2026-0232-0021</a></td>
+    <td>2026-12-04</td>
+    <td>2</td>
+    <td>NO</td>
   </tr></tbody>
               </table>
               <div class="inline-actions" data-comment-id="commentPager" data-total-pages="1" data-page-size="25">
@@ -200,7 +1417,7 @@
       </div>
     </section>
 
-    <script type="application/json" class="comment-data">[{"cluster_id":2,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0002","representative_posted_date":"2026-12-03T05:00:00Z","representative_length":4469,"representative_excerpt":"If a prisoner has not committed a sex crime, has been on HRT for 2+ years, obtained some degree of surgical intervention, or both… their placement should be handled on a case by case basis, depending on circumstantial reasoning, if they haven’t committed a violent crime or violent sex crime, and are determined not to be a danger to themselves or others....","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0002":{"organization":"","postedDate":"2026-12-03T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.9500000000000001},{"cluster_id":1,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0003","representative_posted_date":"2026-12-03T05:00:00Z","representative_length":258,"representative_excerpt":"What is your logic for weakening protection against rape? People in my community are dying because they can't afford medication. Singling out gender minorities like this is further evidence of your animosity towards them, and history will not be kind to you.","representative_signal_score":1,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0003":{"organization":"","postedDate":"2026-12-03T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.75}]</script></article></main>
+    <script type="application/json" class="comment-data">[{"cluster_id":11,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0011","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":2052,"representative_excerpt":"Every inmate should follow the facility's ordinary shower schedule and cellmate assignment process. I oppose granting separate showers or separate housing as a matter of personal preference. I would authorize an ongoing exception only when an investigation substantiates abuse at the facility where the inmate is currently housed. A supervisor should record...","representative_signal_score":4,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0011":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.9500000000000001},{"cluster_id":15,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0007","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":4347,"representative_excerpt":"Among incarcerated men whose personal identity differed from the sex recorded for the survey, 34.8% reported having experienced sexual victimization, compared with 3.5% of those...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0007":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.85},{"cluster_id":9,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0013","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":1514,"representative_excerpt":"I strongly oppose \"Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape\". According to Bureau of Justice Statistics (BJS) National Inmate Survey data (2007–2012), about 34.6% of transgender adults in state and federal prisons and 34.0% in local jails reported sexual victimization (reaching 39.9% in the 2011–12...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0013":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.85},{"cluster_id":20,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0002","representative_posted_date":"2026-12-03T05:00:00Z","representative_length":4469,"representative_excerpt":"If a prisoner has not committed a sex crime, has been on HRT for 2+ years, obtained some degree of surgical intervention, or both… their placement should be handled on a case by case basis, depending on circumstantial reasoning, if they haven’t committed a violent crime or violent sex crime, and are determined not to be a danger to themselves or others....","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0002":{"organization":"","postedDate":"2026-12-03T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.65},{"cluster_id":13,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0009","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":2236,"representative_excerpt":"This proposed rule does the exact opposite and lets the world (including prisoners) know that we won’t protect them and are actively encouraging rape and sexual violence against trans persons. It is incomprehensible and horrific that any of us should have to convince our own government to take an anti-rape position, but this rule is clearly pro-rape....","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0009":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.75},{"cluster_id":6,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0016","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":2048,"representative_excerpt":"Compliance should mean real safety, real independent investigation, and real accountability, not a paper certification. Under PREA, a jurisdiction that cannot certify full compliance is subject to the loss of 5 percent of certain federal grant funds, unless it assures that 5 percent will be used to achieve full compliance. Please change the standards so...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0016":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.75},{"cluster_id":19,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0003","representative_posted_date":"2026-12-03T05:00:00Z","representative_length":258,"representative_excerpt":"What is your logic for weakening protection against rape? People in my community are dying because they can't afford medication. Singling out gender minorities like this is further evidence of your animosity towards them, and history will not be kind to you.","representative_signal_score":1,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0003":{"organization":"","postedDate":"2026-12-03T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":18,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0004","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":361,"representative_excerpt":"Insisting on enforcing a binary where one does not exist is illogical. The data shows that cis men are the ones who are most likely to be harmful and now you will be putting women in harms way. This is a waste of resources and focus, and does nothing to ensure justice, safety, and reform for people inside and outside of prisons, jails, and holding...","representative_signal_score":1,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0004":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.65},{"cluster_id":7,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0015","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":396,"representative_excerpt":"It is not reasonable for a proposal that would make a major policy change to have only a 30-day comment period. It is also not reasonable to have a 30-day comment period that includes Christmas, New Years, and Hanukkah. Many people and organizations take vacation time to spend with their families during this month. Please extend the comment period....","representative_signal_score":1,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0015":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.65},{"cluster_id":17,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0005","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":195,"representative_excerpt":"This is only going to cost taxpayer money from lawsuits against the government from assaults that will happen if the rules are relaxed. This is also a violation of basic human rights and decency.","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0005":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":16,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0006","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":118,"representative_excerpt":"The proposed rule is completely inhumane and almost certainly unconstitutional. I vehemently oppose the proposed rule.","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0006":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":14,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0008","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":338,"representative_excerpt":"This administration has been grossly misfocused on the transgender community. The only reason being that it distracts from the REAL issues facing our country. This proposal is not only unnecessary, it is cruel and misinformed. Stop the attacks on the American people and govern. That’s what you were elected to do. I oppose this proposal.","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0008":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":12,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0010","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":221,"representative_excerpt":"Please don’t do this. Trans rights are human rights, and just because someone identifies as trans doesn’t mean we should treat them less than human. Theres much better, more efficient, and humane ways to solve this issue.","representative_signal_score":0,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0010":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":10,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0012","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":148,"representative_excerpt":"Gender ideology has no grounding in biology and should be removed. Sex, Adult humans are either female or male, should be used in all legal matters.","representative_signal_score":0,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0012":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":8,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0014","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":643,"representative_excerpt":"Transgender adults make up about 1% of the total American population, meaning that only a minute fraction of that percentage are even in this country’s prison system. Regardless of one’s views on transgender people, the math does not make sense to then claim that this change will actually better the lives of other inmates, when the number of people this...","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0014":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":5,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0017","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":1081,"representative_excerpt":"It just makes them TARGETS. I'm sick of the government getting involved in people's Sexual Orientation. IT IS DONE OF YOUR BUSINESS. STAY IN YOUR LANE. I work as an APRN in a Juvenile Detention Facility. I see first-hand how important it is to protect LGBTQI+ people ESPECIALLY Transgender people. The current administrative has taken GIANT STEPS BACKWARDS...","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0017":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":4,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0018","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":600,"representative_excerpt":"The men had no privacy. The cameras in the pod I was housed in had full view of the shared toilet and shower. And, while I still am not allowed to have contact with my Wife, (pretrial) and haven't been able to ask her, I'm guessing that the pod she was housed in was the same. In my opinion, women, as well as men, but especially women should be protected...","representative_signal_score":0,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0018":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":3,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0019","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":1178,"representative_excerpt":"Revising gender-related terminology does not diminish the fundamental purpose of these standards or the protections afforded to incarcerated individuals. Rather, the proposed changes would allow facilities to establish search procedures that best align with their operational needs, institutional security requirements, and available staffing resources....","representative_signal_score":0,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0019":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":2,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0020","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":401,"representative_excerpt":"Trans women do not commit assault in higher rates than cis women. Therefore, this proposed rule discriminates on the basis of sex. In addition, trans women on HRT are biologically female in many ways, arguing that they are not is a blatant attack against peer-reviewed science....","representative_signal_score":0,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0020":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.55},{"cluster_id":1,"count":1,"page_count":0,"representative_comment_id":"DOJ-OAG-2026-0232-0021","representative_posted_date":"2026-12-04T05:00:00Z","representative_length":2,"representative_excerpt":"NO","representative_signal_score":-1,"representative_stance":"neutral","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"DOJ-OAG-2026-0232-0021":{"organization":"","postedDate":"2026-12-04T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on FR Doc # 2026-24581","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.44999999999999996}]</script></article></main>
   <footer class="site-footer">© <span class="current-year"></span>, Kiteframe, L.L.C. — regs@kiteframe.app</footer>
   <script src="/comments_common.js"></script><script src="/detail.js"></script><script src="/footer.js"></script>
 </body></html>
