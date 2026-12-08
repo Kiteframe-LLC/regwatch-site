@@ -9,9 +9,9 @@
   "comment_action_url": "https://www.regulations.gov/commenton/ED-2026-OS-3169-0001",
   "comment_action_label": "Comment",
   "comment_action_supported": true,
-  "comment_action_status_code": 403,
-  "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-07T11:02:31.923509+00:00",
+  "comment_action_status_code": null,
+  "comment_action_error": null,
+  "comment_action_checked_at": null,
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -34,12 +34,12 @@
   "comment_end_date": "2026-12-08T04:59:59Z",
   "pass_1_score": 7,
   "pass_2_score": 0,
-  "pass_3_score": 4.454545454545455,
+  "pass_3_score": 4.5588235294117645,
   "pass_1_scaled": 0.6144897670005335,
   "pass_2_scaled": 0.0,
-  "pass_3_scaled": 0.5240413234187706,
+  "pass_3_scaled": 0.532241864699962,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.4463675918095453,
+  "combined_score": 0.45046786245014103,
   "score_total": 7,
   "pass_2_rule_type": "ECONOMIC",
   "pass_2_rule_class": "ANALYTICAL_RULEMAKING",
@@ -97,41 +97,42 @@
   "referenced_comments": [],
   "referenced_comments_count": 0,
   "referenced_comments_mentions": 0,
-  "comments_total": 53,
-  "comments_velocity_total": 48,
-  "comments_public_total_estimate": 48,
-  "comments_fetched": 0,
-  "comments_text_hydrated": 0,
-  "comments_cached_records": 53,
-  "comments_unique_clusters": 47,
+  "comments_total": 59,
+  "comments_velocity_total": 53,
+  "comments_public_total_estimate": 53,
+  "comments_fetched": 6,
+  "comments_text_hydrated": 7,
+  "comments_cached_records": 59,
+  "comments_unique_clusters": 53,
   "comments_clustered_duplicates": 6,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
-  "comments_citizen_count": 16,
+  "comments_citizen_count": 20,
   "comments_commenter_type_counts": {
+    "citizen": 20,
+    "organization_other": 5,
+    "other": 29,
     "industry": 4,
-    "other": 28,
-    "citizen": 16,
-    "organization_other": 4,
     "government": 1
   },
   "comments_submission_role_counts": {
-    "organization": 8,
-    "unknown": 27,
-    "individual": 16,
+    "individual": 20,
+    "organization": 9,
+    "unknown": 28,
     "government_local": 2
   },
   "comments_submission_channel_counts": {
-    "public_portal": 48,
-    "other_channel_recorded": 3,
+    "public_portal": 53,
+    "other_channel_recorded": 4,
     "agency_material": 2
   },
-  "comments_public_count": 48,
-  "comments_recorded_count": 3,
+  "comments_public_count": 53,
+  "comments_recorded_count": 4,
   "comments_agency_material_count": 2,
   "comments_unknown_channel_count": 0,
   "comments_new_cluster_count_by_day": {
+    "2026-12-07": 6,
     "2026-12-01": 2,
     "2026-11-30": 5,
     "2026-11-24": 4,
@@ -141,6 +142,7 @@
     "2026-11-12": 6
   },
   "comments_high_signal_cluster_count_by_day": {
+    "2026-12-07": 2,
     "2026-11-30": 4,
     "2026-11-24": 1,
     "2026-11-23": 1,
@@ -148,41 +150,41 @@
     "2026-11-17": 5,
     "2026-11-12": 1
   },
-  "comments_novel_comment_rate": 0.8867924528301887,
-  "comments_sentiment_positive_pct": 0.09566991003618831,
-  "comments_sentiment_negative_pct": 0.2417320359855248,
-  "comments_sentiment_neutral_pct": 0.662598053978287,
-  "comments_sentiment_net": -0.14606212594933649,
-  "comments_sentiment_sample_size": 50,
+  "comments_novel_comment_rate": 0.8983050847457628,
+  "comments_sentiment_positive_pct": 0.12442108321635574,
+  "comments_sentiment_negative_pct": 0.21889472919591121,
+  "comments_sentiment_neutral_pct": 0.6566841875877331,
+  "comments_sentiment_net": -0.09447364597955547,
+  "comments_sentiment_sample_size": 55,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 53,
+  "comments_analysis_sample_size": 59,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 53,
+  "comments_representative_selected": 59,
   "comments_representative_prior_selected": 53,
-  "comments_representative_newly_selected": 0,
-  "comments_representative_must_keep": 13,
-  "comments_representative_run_budget": 0,
+  "comments_representative_newly_selected": 6,
+  "comments_representative_must_keep": 15,
+  "comments_representative_run_budget": 6,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
-    "must_keep": 13,
+    "must_keep": 15,
     "salience_rank": 1,
-    "weighted_fill": 39
+    "weighted_fill": 43
   },
-  "comments_representative_selected_by_counts_total": 53,
+  "comments_representative_selected_by_counts_total": 59,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
   "comments_bulk_last_posted_date": null,
-  "comments_api_last_seen_at": "2026-12-07T06:01:10.102389+00:00",
-  "comments_checked_at": "2026-12-07T06:01:10.559474+00:00",
+  "comments_api_last_seen_at": "2026-12-08T06:04:13.225726+00:00",
+  "comments_checked_at": "2026-12-08T06:04:14.154541+00:00",
   "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 39,
+      "cluster_id": 45,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0012",
@@ -230,10 +232,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6938755961303936
+      "presentation_score": 0.6875598066567095
     },
     {
-      "cluster_id": 43,
+      "cluster_id": 49,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0007",
@@ -284,7 +286,7 @@
       "presentation_score": 0.6375598066567094
     },
     {
-      "cluster_id": 30,
+      "cluster_id": 36,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0023",
@@ -332,10 +334,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.6638755961303936
+      "presentation_score": 0.6575598066567094
     },
     {
-      "cluster_id": 28,
+      "cluster_id": 34,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0025",
@@ -383,10 +385,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6138755961303936
+      "presentation_score": 0.6075598066567094
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 8,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0053",
@@ -434,10 +436,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6075598066567094
+      "presentation_score": 0.5835598066567094
     },
     {
-      "cluster_id": 18,
+      "cluster_id": 24,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0036",
@@ -485,10 +487,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4644019119198673
+      "presentation_score": 0.4555598066567094
     },
     {
-      "cluster_id": 47,
+      "cluster_id": 53,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0003",
@@ -524,7 +526,7 @@
       "presentation_score": 0.7914213562373096
     },
     {
-      "cluster_id": 41,
+      "cluster_id": 47,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0009",
@@ -557,10 +559,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8177371457109938
+      "presentation_score": 0.8114213562373096
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 11,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0049",
@@ -593,10 +595,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8861581983425728
+      "presentation_score": 0.8634213562373095
     },
     {
-      "cluster_id": 9,
+      "cluster_id": 15,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0045",
@@ -629,10 +631,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8545792509741517
+      "presentation_score": 0.8394213562373096
     },
     {
-      "cluster_id": 12,
+      "cluster_id": 18,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0042",
@@ -665,103 +667,31 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8493160930794148
+      "presentation_score": 0.8354213562373096
     },
     {
-      "cluster_id": 7,
+      "cluster_id": 1,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "ED-2026-OS-3169-0047",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 2618,
-      "representative_excerpt": "I recognize that implementing additional safeguards may require financial resources, training, and administrative support, particularly for smaller educational institutions. However, incorporating these considerations during the initial planning and implementation stages may help reduce the potential costs and consequences associated with data breaches...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
+      "representative_comment_id": "ED-2026-OS-3169-0060",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 2653,
+      "representative_excerpt": "I used to run a hands-on career lab for Deaf K-12 students in Michigan, so I saw firsthand how those daily supports kept kids from quitting when coursework got rough. But here is what happens in the real world: private employers hosting apprenticeships and digital Learning and Employment Records...",
+      "representative_signal_score": 4,
+      "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "ED-2026-OS-3169-0047": {
+        "ED-2026-OS-3169-0060": {
           "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
+          "postedDate": "2026-12-07T05:00:00Z",
           "zip": "",
-          "city": "",
-          "stateProvinceRegion": "OH",
+          "city": "Mount Morris",
+          "stateProvinceRegion": "MI",
           "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment on FR Doc # 2026-22615",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7261581983425727
-    },
-    {
-      "cluster_id": 6,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "ED-2026-OS-3169-0048",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 3365,
-      "representative_excerpt": "Existing interoperable credential standards, including the W3C Verifiable Credentials Data Model, may provide useful implementation mechanisms. No particular technical standard or vendor should be mandated solely on the basis of this recommendation. 3. Distinguish missing competency evidence from demonstrated lack of competency. The proposed Skills-Based...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "ED-2026-OS-3169-0048": {
-          "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
-          "zip": "",
-          "city": "Coconut Creek",
-          "stateProvinceRegion": "FL",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment on FR Doc # 2026-22615",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7261581983425727
-    },
-    {
-      "cluster_id": 4,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "ED-2026-OS-3169-0050",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 4933,
-      "representative_excerpt": "In 2016-17, 83 percent of students in disability-focused voucher programs were in programs giving no or inaccurate information on changes in IDEA rights. In Louisiana's program, voucher use cut math scores 0.4 standard deviations. (GAO 2017, https://www.gao.gov/products/GAO-18-94; Abdulkadiroglu et al. 2018, https://doi.org/10.1257/app.20160634)...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "ED-2026-OS-3169-0050": {
-          "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
           "attachmentCount": 0,
           "title": "Comment on FR Doc # 2026-22615",
           "withdrawn": false,
@@ -773,10 +703,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7261581983425727
+      "presentation_score": 0.8114213562373095
     },
     {
-      "cluster_id": 14,
+      "cluster_id": 6,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0055",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 2067,
+      "representative_excerpt": "December 1, 2026 Dear Secretary McMahon: I am a professor of special education at Sonoma State University, where I prepare special education teachers. I write in support of the Department's proposal to connect educator Registered Apprenticeship programs to educator preparation programs and to State certification and licensure, in proposed parts (g)(iii)(6)...",
+      "representative_signal_score": 3,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0055": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "Santa Rosa",
+          "stateProvinceRegion": "CA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "unknown",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7314213562373094
+    },
+    {
+      "cluster_id": 20,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0040",
@@ -809,10 +775,118 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.7182634615004674
+      "presentation_score": 0.7094213562373095
     },
     {
-      "cluster_id": 1,
+      "cluster_id": 13,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0047",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 2618,
+      "representative_excerpt": "I recognize that implementing additional safeguards may require financial resources, training, and administrative support, particularly for smaller educational institutions. However, incorporating these considerations during the initial planning and implementation stages may help reduce the potential costs and consequences associated with data breaches...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0047": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "OH",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7034213562373094
+    },
+    {
+      "cluster_id": 12,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0048",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 3365,
+      "representative_excerpt": "Existing interoperable credential standards, including the W3C Verifiable Credentials Data Model, may provide useful implementation mechanisms. No particular technical standard or vendor should be mandated solely on the basis of this recommendation. 3. Distinguish missing competency evidence from demonstrated lack of competency. The proposed Skills-Based...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0048": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "Coconut Creek",
+          "stateProvinceRegion": "FL",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7034213562373094
+    },
+    {
+      "cluster_id": 10,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0050",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4933,
+      "representative_excerpt": "In 2016-17, 83 percent of students in disability-focused voucher programs were in programs giving no or inaccurate information on changes in IDEA rights. In Louisiana's program, voucher use cut math scores 0.4 standard deviations. (GAO 2017, https://www.gao.gov/products/GAO-18-94; Abdulkadiroglu et al. 2018, https://doi.org/10.1257/app.20160634)...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0050": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7034213562373094
+    },
+    {
+      "cluster_id": 7,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0054",
@@ -845,46 +919,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.7014213562373096
+      "presentation_score": 0.6774213562373097
     },
     {
-      "cluster_id": 24,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "ED-2026-OS-3169-0029",
-      "representative_posted_date": "2026-11-19T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "An especially important application of governance training involves schools identified for Comprehensive Support and Improvement (CSI), Targeted Support and Improvement (TSI), or Additional Targeted Support and Improvement (ATSI) under the Every Student Succeeds Act (ESSA). School board members should understand why schools have been identified, the...",
-      "representative_signal_score": 3,
-      "representative_stance": "positive",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "ED-2026-OS-3169-0029": {
-          "organization": "",
-          "postedDate": "2026-11-19T05:00:00Z",
-          "zip": "",
-          "city": "Suffolk",
-          "stateProvinceRegion": "VA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment on FR Doc # 2026-22615",
-          "withdrawn": false,
-          "submissionRole": "unknown",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6682634615004673
-    },
-    {
-      "cluster_id": 8,
+      "cluster_id": 14,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0046",
@@ -917,10 +955,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.6645792509741517
+      "presentation_score": 0.6494213562373097
     },
     {
-      "cluster_id": 11,
+      "cluster_id": 5,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0056",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 1486,
+      "representative_excerpt": "We support expanding career pathways and ask the Department to make disability access explicit in the proposed priorities. Accessible recruitment and training materials, reasonable accommodations, assistive technology, individualized support, and coordination with vocational rehabilitation can help people with disabilities enter and complete education and...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0056": {
+          "organization": "Southern Illinois Pathways Arts Foundation",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.6214213562373095
+    },
+    {
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0043",
@@ -953,10 +1027,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.5845792509741516
+      "presentation_score": 0.5694213562373096
     },
     {
-      "cluster_id": 33,
+      "cluster_id": 30,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0029",
+      "representative_posted_date": "2026-11-19T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "An especially important application of governance training involves schools identified for Comprehensive Support and Improvement (CSI), Targeted Support and Improvement (TSI), or Additional Targeted Support and Improvement (ATSI) under the Every Student Succeeds Act (ESSA). School board members should understand why schools have been identified, the...",
+      "representative_signal_score": 3,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0029": {
+          "organization": "",
+          "postedDate": "2026-11-19T05:00:00Z",
+          "zip": "",
+          "city": "Suffolk",
+          "stateProvinceRegion": "VA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "unknown",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6594213562373095
+    },
+    {
+      "cluster_id": 2,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0059",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 1335,
+      "representative_excerpt": "Homeschooling is a long-standing right of parents, and many families choose it for academic, religious or personal reasons. Clear, accurate information helps them follow the law with confidence and avoids needless conflict with school districts. I ask...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0059": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "Mansfield",
+          "stateProvinceRegion": "CT",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6514213562373096
+    },
+    {
+      "cluster_id": 39,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0019",
@@ -989,10 +1135,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6577371457109936
+      "presentation_score": 0.6514213562373095
     },
     {
-      "cluster_id": 29,
+      "cluster_id": 35,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0024",
@@ -1025,10 +1171,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6577371457109936
+      "presentation_score": 0.6514213562373095
     },
     {
-      "cluster_id": 25,
+      "cluster_id": 31,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0028",
@@ -1061,10 +1207,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6577371457109936
+      "presentation_score": 0.6514213562373095
     },
     {
-      "cluster_id": 10,
+      "cluster_id": 16,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0044",
@@ -1097,10 +1243,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6145792509741517
+      "presentation_score": 0.5994213562373096
     },
     {
-      "cluster_id": 40,
+      "cluster_id": 46,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0010",
@@ -1133,10 +1279,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5777371457109938
+      "presentation_score": 0.5714213562373096
     },
     {
-      "cluster_id": 32,
+      "cluster_id": 38,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0020",
@@ -1169,10 +1315,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5777371457109938
+      "presentation_score": 0.5714213562373096
     },
     {
-      "cluster_id": 26,
+      "cluster_id": 32,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0027",
@@ -1205,10 +1351,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5777371457109938
+      "presentation_score": 0.5714213562373096
     },
     {
-      "cluster_id": 15,
+      "cluster_id": 3,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0058",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 1700,
+      "representative_excerpt": "I also support the change to help students navigate state/ tribal regulations, as well as the expansion of the priorities of Expanding Education Choice to include help with scholarships supported by the EFTC, and helping student parents, children/ youth in foster care, caregivers, and other individuals with higher support needs I agree with the change in...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0058": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "Blacksburg",
+          "stateProvinceRegion": "VA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5714213562373095
+    },
+    {
+      "cluster_id": 21,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0039",
@@ -1241,10 +1423,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5082634615004674
+      "presentation_score": 0.49942135623730954
     },
     {
-      "cluster_id": 36,
+      "cluster_id": 42,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0016",
@@ -1277,10 +1459,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.49773714571099376
+      "presentation_score": 0.49142135623730954
     },
     {
-      "cluster_id": 27,
+      "cluster_id": 33,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0026",
@@ -1313,16 +1495,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.49773714571099376
+      "presentation_score": 0.49142135623730954
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 4,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "ED-2026-OS-3169-0051",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 215,
-      "representative_excerpt": "Donald Trump can tell you to call it SI, but he can\u2019t tell me what to call it. Please keep \u2018AI literacy\u2019 in the grant guidance so educators can find it under the same name as the materials you\u2019re asking them to use.",
+      "representative_comment_id": "ED-2026-OS-3169-0057",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 439,
+      "representative_excerpt": "As a college student, I think AI can be helpful in education, especially when students struggle to understand a concept in class. However, I also worry that some students might rely on AI too much instead of thinking for themselves. I think colleges should teach students when and how to use AI, rather than just encouraging or discouraging its use. AI...",
       "representative_signal_score": 0,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -1331,17 +1513,17 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "ED-2026-OS-3169-0051": {
+        "ED-2026-OS-3169-0057": {
           "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
+          "postedDate": "2026-12-07T05:00:00Z",
           "zip": "",
-          "city": "Utica",
-          "stateProvinceRegion": "NY",
-          "country": "United States",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
           "attachmentCount": 0,
           "title": "Comment on FR Doc # 2026-22615",
           "withdrawn": false,
-          "submissionRole": "unknown",
+          "submissionRole": "individual",
           "submissionRoleConfidence": "low",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
@@ -1349,10 +1531,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4861581983425727
+      "presentation_score": 0.49142135623730954
     },
     {
-      "cluster_id": 46,
+      "cluster_id": 52,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0004",
@@ -1388,7 +1570,43 @@
       "presentation_score": 0.4714213562373095
     },
     {
-      "cluster_id": 13,
+      "cluster_id": 9,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "ED-2026-OS-3169-0051",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 215,
+      "representative_excerpt": "Donald Trump can tell you to call it SI, but he can\u2019t tell me what to call it. Please keep \u2018AI literacy\u2019 in the grant guidance so educators can find it under the same name as the materials you\u2019re asking them to use.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "ED-2026-OS-3169-0051": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "Utica",
+          "stateProvinceRegion": "NY",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-22615",
+          "withdrawn": false,
+          "submissionRole": "unknown",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4634213562373095
+    },
+    {
+      "cluster_id": 19,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0041",
@@ -1421,10 +1639,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4493160930794148
+      "presentation_score": 0.4354213562373095
     },
     {
-      "cluster_id": 23,
+      "cluster_id": 29,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0030",
@@ -1457,10 +1675,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 22,
+      "cluster_id": 28,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0031",
@@ -1493,10 +1711,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 21,
+      "cluster_id": 27,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0033",
@@ -1529,10 +1747,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 20,
+      "cluster_id": 26,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0034",
@@ -1565,10 +1783,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 19,
+      "cluster_id": 25,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0035",
@@ -1601,10 +1819,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 17,
+      "cluster_id": 23,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0037",
@@ -1637,10 +1855,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 16,
+      "cluster_id": 22,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0038",
@@ -1673,10 +1891,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4282634615004674
+      "presentation_score": 0.41942135623730953
     },
     {
-      "cluster_id": 38,
+      "cluster_id": 44,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0014",
@@ -1709,10 +1927,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.41773714571099374
+      "presentation_score": 0.4114213562373095
     },
     {
-      "cluster_id": 37,
+      "cluster_id": 43,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0015",
@@ -1745,10 +1963,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.41773714571099374
+      "presentation_score": 0.4114213562373095
     },
     {
-      "cluster_id": 35,
+      "cluster_id": 41,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0017",
@@ -1781,10 +1999,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.41773714571099374
+      "presentation_score": 0.4114213562373095
     },
     {
-      "cluster_id": 34,
+      "cluster_id": 40,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0018",
@@ -1817,10 +2035,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.41773714571099374
+      "presentation_score": 0.4114213562373095
     },
     {
-      "cluster_id": 31,
+      "cluster_id": 37,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0021",
@@ -1853,10 +2071,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.41773714571099374
+      "presentation_score": 0.4114213562373095
     },
     {
-      "cluster_id": 45,
+      "cluster_id": 51,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0005",
@@ -1892,7 +2110,7 @@
       "presentation_score": 0.3914213562373095
     },
     {
-      "cluster_id": 44,
+      "cluster_id": 50,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0006",
@@ -1928,7 +2146,7 @@
       "presentation_score": 0.3914213562373095
     },
     {
-      "cluster_id": 42,
+      "cluster_id": 48,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "ED-2026-OS-3169-0008",
@@ -1980,7 +2198,7 @@
       "withdrawn": false,
       "representative_excerpt": "",
       "source_cluster_ids": [
-        28
+        34
       ]
     },
     {
@@ -1996,24 +2214,24 @@
       "withdrawn": false,
       "representative_excerpt": "",
       "source_cluster_ids": [
-        39
+        45
       ]
     }
   ],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.5849056603773585,
+  "comments_first_page_coverage_share": 0.5254237288135594,
   "comments_first_page_coverage_count": 31,
-  "comments_clusters_total_available": 47,
-  "comments_clusters_displayed": 47,
-  "comments_first_page_high_signal_clusters": 14,
-  "comments_first_page_novelty_clusters": 6,
+  "comments_clusters_total_available": 53,
+  "comments_clusters_displayed": 53,
+  "comments_first_page_high_signal_clusters": 15,
+  "comments_first_page_novelty_clusters": 7,
   "comments_first_page_stance_counts": {
     "neutral": 15,
-    "positive": 4,
-    "negative": 6
+    "positive": 5,
+    "negative": 5
   },
-  "comments_first_page_unique_days": 7,
+  "comments_first_page_unique_days": 8,
   "summary_available": false,
   "raw_summary_available": false,
   "argument_graph_available": false,
