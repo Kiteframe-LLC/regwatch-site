@@ -26,9 +26,9 @@
     <section class="tabs">
       <div class="tab-list" role="tablist" aria-label="Document sections">
         <button type="button" class="tab-btn is-active" aria-controls="document-FINCEN-2026-0331-0001--overview" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-FINCEN-2026-0331-0001--summary" data-tab="summary" role="tab" aria-selected="false" disabled>Summary</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-FINCEN-2026-0331-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" disabled>Full Analysis</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-FINCEN-2026-0331-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" disabled>Reasoning Graph</button>
+        <button type="button" class="tab-btn " aria-controls="document-FINCEN-2026-0331-0001--summary" data-tab="summary" role="tab" aria-selected="false" >Summary</button>
+        <button type="button" class="tab-btn " aria-controls="document-FINCEN-2026-0331-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" >Full Analysis</button>
+        <button type="button" class="tab-btn " aria-controls="document-FINCEN-2026-0331-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" >Reasoning Graph</button>
         <button type="button" class="tab-btn " aria-controls="document-FINCEN-2026-0331-0001--comments" data-tab="comments" role="tab" aria-selected="false" >Comments</button>
         <button type="button" class="tab-btn" aria-controls="document-FINCEN-2026-0331-0001--attachments" data-tab="attachments" role="tab" aria-selected="false">Attachments</button>
       </div>
@@ -42,20 +42,56 @@
         <p><strong>Type:</strong> Proposed Rule | <strong>Comment End:</strong> 2027-01-05T04:59:59Z</p>
         <p><strong>Scores:</strong> pass_1=6 (scaled 55%),
            pass_2=3 (scaled 70%),
-           combined=50%</p>
-        <p><strong>Pass 4:</strong> raw=0 (scaled 0%)</p>
-
-
-
+           combined=65%</p>
+        <p><strong>Pass 4:</strong> raw=3 (scaled 35%)</p>
+               <p><strong>Pass 4 Domain Means:</strong> A=1.20 | E=0.67 | H=0.67 | L=0.25</p>
+               <p><strong>Pass 4 Primary Concern:</strong> The public record does not expose enough bank-specific evidence to independently assess the scope of the proposed correspondent-account prohibition.</p>
+        <h3>Structural Integrity</h3>
+    <p><strong>Pass 5 Structural Integrity:</strong> Material · Evidence and Rationale Integrity (scaled 68%)</p>
+    <p><strong>Why:</strong> The proposal is institution-specific and tied to section 311, but the public account of its bank-specific evidence is not independently reproducible.</p>
+    <p><strong>Worst defect:</strong> Evidence-to-Intrusion Mismatch
+       2</p>
+    <p><strong>Material flaw count:</strong> 1</p>
+    <p><strong>High-stakes domain:</strong> yes - The proposal concerns sanctions evasion, correspondent access to the U.S. financial system, and family remittances.</p>
+    <p><strong>Red-flag gate:</strong> none</p>
+    <p><strong>Most important consequence:</strong> Commenters may be unable to assess the fit between the alleged activity, the scope of the prohibition, and potential legitimate payment effects without non-sensitive supporting detail.</p>
+    <h4>Failure Mode Classification</h4>
+    <ul>
+    <li>incompetence / administrative incoherence: absent</li>
+    <li>instrumental disruption: absent</li>
+    <li>conversion surface: absent</li>
+    <li>ambiguity as mechanism: absent</li>
+  </ul>
+    <h4>Material Flaws</h4>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Flaw</th>
+          <th>Severity</th>
+          <th>Explanation</th>
+          <th>Evidence</th>
+          <th>Comment leverage</th>
+        </tr>
+      </thead>
+      <tbody><tr>
+      <td>Evidence-to-Intrusion Mismatch</td>
+      <td>2</td>
+      <td>The proposed categorical correspondent-account prohibition is consequential, while the bank-specific evidentiary explanation combines public and nonpublic information and does not provide a reproducible public example.</td>
+      <td>II. Summary: Based on public and non-public information, FinCEN assesses that United Bank Limited UAE enables significant access to the U.S. dollar (USD) in support of Iranian illicit finance and sanctions evasion.</td>
+      <td>Ask FinCEN to provide a public, non-sensitive explanation, aggregate examples, or clearer implementation guidance.</td>
+    </tr></tbody>
+    </table>
+  </div>
 
         <p><strong>Structural Risk:</strong> Moderate Concern (Structural)</p>
         <p><strong>Pass 2 Type:</strong> ECONOMIC</p>
         <h3>Structural Flags</h3>
         <ul><li>Deregulatory carve-out signal</li><li>Frequent scope exclusion language</li><li>Missing baseline signal</li></ul>
         <h3>Pass 4 Axes</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy: 1/3</li><li>arbitrary_line_drawing_risk: 1/3</li><li>cost_benefit_transparency: 1/3</li><li>data_quality_uncertainty_handling: 2/3</li><li>distributional_omission_risk: 1/3</li><li>enforcement_clarity_risk: 1/3</li><li>environmental_justice_analysis_risk: 0/3</li><li>federalism_preemption_risk: 0/3</li><li>implementation_feasibility_risk: 1/3</li><li>monitoring_and_feedback_design_quality: 0/3</li><li>procedural_compliance_risk: 1/3</li><li>reasoned_explanation_completeness: 1/3</li><li>retroactivity_fair_notice_risk: 0/3</li><li>small_entity_impact_rfa_risk: 1/3</li><li>statutory_authority_fit: 0/3</li></ul>
                <h3>Pass 4 Signals</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy</li><li>arbitrary_line_drawing_risk</li><li>cost_benefit_transparency</li><li>data_quality_uncertainty_handling</li><li>distributional_omission_risk</li><li>enforcement_clarity_risk</li><li>implementation_feasibility_risk</li><li>procedural_compliance_risk</li><li>reasoned_explanation_completeness</li><li>small_entity_impact_rfa_risk</li></ul>
         <h3>Rule Text Sources</h3>
         <ul><li><a href="https://www.federalregister.gov/documents/full_text/html/2026/12/04/2026-24633.html" target="_blank" rel="noopener noreferrer">https://www.federalregister.gov/documents/full_text/html/2026/12/04/2026-24633.html</a></li></ul>
         <h3>Referenced Documents</h3>
@@ -63,15 +99,749 @@
       </div>
 
       <div class="tab-panel markdown-body" id="document-FINCEN-2026-0331-0001--summary" data-panel="summary" role="tabpanel"><span id="summary"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Public Summary: FINCEN-2026-0331-0001</h3>
+<h4>What This Document Does</h4>
+<p><strong>Regulatory Action:</strong> FinCEN proposes to find United Bank Limited UAE, comprising UAE branches of Pakistan-headquartered United Bank Limited, a foreign financial institution of primary money laundering concern and impose section 311 special measure five: bar U.S. correspondent accounts for or on behalf of it, require reasonable steps not to process involving transactions through foreign banks’ U.S. correspondent accounts, and require due diligence on foreign correspondent accounts.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>United Bank Limited UAE branches</li>
+<li>U.S. banks and other covered financial institutions that maintain foreign correspondent accounts</li>
+<li>foreign banks whose U.S. correspondent-account transactions involve United Bank Limited UAE</li>
+<li>customers and remittance senders/recipients potentially affected by screening or payment rerouting</li>
+</ul>
+<p><strong>Purpose:</strong> Reduce alleged Iranian illicit-finance and sanctions-evasion access to U.S. dollar clearing and the U.S. financial system.</p>
+<h4>Why It Matters</h4>
+<p>Core structural concern: The proposal is institution-specific and tied to section 311, but the public account of its bank-specific evidence is not independently reproducible.</p>
+<h5>Computed Scoring Summary</h5>
+<ul>
+<li><p>Pass 4 raw/scaled: 3 / 0.348</p>
+</li>
+<li><p>Pass 4 primary concern: The public record does not expose enough bank-specific evidence to independently assess the scope of the proposed correspondent-account prohibition.</p>
+</li>
+<li><p>Pass 5 assessment/scaled: Material · Evidence and Rationale Integrity / 0.677</p>
+</li>
+<li><p>Pass 5 base defect score: 0.620</p>
+</li>
+<li><p>Pass 5 context pressure: 0.150</p>
+</li>
+<li><p>Pass 5 scrutiny/risk multipliers: 1.150 / 1.000</p>
+</li>
+<li><p>Pass 5 worst family: Evidence and Rationale Integrity (evidence_and_rationale_integrity)</p>
+</li>
+<li><p>Core structural concern: The proposal is institution-specific and tied to section 311, but the public account of its bank-specific evidence is not independently reproducible.</p>
+</li>
+<li><p>Procedural concern score: 3.800/10</p>
+</li>
+<li><p>Analysis score multiplier: 1.230</p>
+</li>
+<li><p><strong>Id:</strong> commenter_brief</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Decision:</strong> Prioritize institution-specific evidence and the non-sensitive basis for the proposed scope.</p>
+<p><strong>Practical Next Step:</strong> Give anonymized payment-path examples with routing, timing, costs, and legitimate purpose; keep confidential information out of public comments.</p>
+</li>
+</ul>
+<h4>Who Is Affected</h4>
+<ul>
+<li>United Bank Limited UAE branches</li>
+<li>U.S. banks and other covered financial institutions that maintain foreign correspondent accounts</li>
+<li>foreign banks whose U.S. correspondent-account transactions involve United Bank Limited UAE</li>
+<li>customers and remittance senders/recipients potentially affected by screening or payment rerouting</li>
+</ul>
+<h4>Issues Worth Commenting On (0-6)</h4>
+<ul>
+<li><p><strong>Id:</strong> evidence_scope</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> Constructive evidence request</p>
+<p><strong>Issue:</strong> Make the public evidence-to-scope chain assessable without exposing sensitive sources.</p>
+<p><strong>Why It Matters:</strong> A clear account helps the agency confirm that all defined UAE branches and covered indirect flows are appropriately included.</p>
+<p><strong>Ask Agency To:</strong> Publish redacted examples or aggregate indicators, identify relevant periods and transaction patterns, and explain how they support the proposed scope.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>The NPRM relies on public and nonpublic information.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass5.evidence_to_intrusion_mismatch</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> payments_and_remittances</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> Impact evidence</p>
+<p><strong>Issue:</strong> Document family remittance and other legitimate payment pathways.</p>
+<p><strong>Why It Matters:</strong> FinCEN specifically asks for this evidence and expects alternative mechanisms to be available.</p>
+<p><strong>Ask Agency To:</strong> Provide realistic pathway examples, rerouting costs and delays, and a way to distinguish permitted payments from transactions covered by the rule.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Section VIII requests comment on the effect on remittances among family members.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.distributional_omission_risk</li>
+<li>pass4.cost_benefit_transparency</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> measure_comparison</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> Comparative policy comment</p>
+<p><strong>Issue:</strong> Compare prohibition with reporting, conditions, or narrower channel controls.</p>
+<p><strong>Why It Matters:</strong> The proposal asks for this input, and comparative evidence can improve effectiveness while limiting collateral effects.</p>
+<p><strong>Ask Agency To:</strong> Explain which alternatives would or would not interrupt the identified mechanisms and what evidence supports that judgment.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Section VIII expressly asks about special measure five versus measures one through four or conditions.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.alternatives_analysis_adequacy</li>
+</ul>
+</li>
+</ul>
+<h4>Evidence Quotes</h4>
+<ul>
+<li><p><strong>Section:</strong> VIII. Request for Comments</p>
+<p><strong>Quote:</strong> FinCEN is requesting comments for 30 days after the publication of this NPRM.</p>
+</li>
+<li><p><strong>Section:</strong> V. Finding of Primary Money Laundering Concern</p>
+<p><strong>Quote:</strong> Based on public and non-public information, FinCEN assesses that United Bank Limited UAE enables significant access to the U.S. dollar (USD) in support of Iranian illicit finance and sanctions evasion.</p>
+</li>
+<li><p><strong>Section:</strong> VIII. Request for Comments</p>
+<p><strong>Quote:</strong> FinCEN invites comments on ... special measure five ... as opposed to imposing special measures one through four or imposing conditions under special measure five.</p>
+</li>
+<li><p><strong>Section:</strong> X.A. Executive Orders</p>
+<p><strong>Quote:</strong> This proposed rule is not a significant regulatory action under section 3(f) of Executive Order 12866. Accordingly, a regulatory impact analysis is not required.</p>
+</li>
+<li><p><strong>Section:</strong> V. The Extent of United Bank Limited UAE’s Use for Legitimate Business Purposes</p>
+<p><strong>Quote:</strong> Based on public and non-public information</p>
+</li>
+<li><p><strong>Section:</strong> VII.A.1. Definition of United Bank Limited UAE</p>
+<p><strong>Quote:</strong> Pakistan-based United Bank Limited, and its branches and operations in countries other than the UAE, are expressly excluded</p>
+</li>
+<li><p><strong>Section:</strong> VIII. Request for Comments</p>
+<p><strong>Quote:</strong> The effect of a special measure five prohibition on remittances among family members</p>
+</li>
+<li><p><strong>Section:</strong> X.B. Regulatory Flexibility Act</p>
+<p><strong>Quote:</strong> FinCEN is not in possession of any data, studies, or qualitative evidence that any such covered financial institution meets the applicable definitional criteria to be deemed a “small entity” under the RFA.</p>
+</li>
+<li><p><strong>Section:</strong> VI. Proposed Special Measure</p>
+<p><strong>Quote:</strong> covered financial institutions must take reasonable steps not to process a transaction ... if such a transaction involves United Bank Limited UAE</p>
+</li>
+<li><p><strong>Section:</strong> VII. Section-by-Section Analysis</p>
+<p><strong>Quote:</strong> The form and scope of the notice to certain correspondent account holders that would be required under the rule</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel markdown-body" id="document-FINCEN-2026-0331-0001--analysis" data-panel="analysis" role="tabpanel"><span id="analysis"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Administrative Rulemaking Structural Review</h3>
+<p><strong>Document ID:</strong> <code>FINCEN-2026-0331-0001</code></p>
+<p><strong>Document type:</strong> <code>NPRM</code></p>
+<h4>Computed Scoring Summary</h4>
+<ul>
+<li>Pass 4 raw/scaled: 3 / 0.348</li>
+<li>Pass 4 primary concern: The public record does not expose enough bank-specific evidence to independently assess the scope of the proposed correspondent-account prohibition.</li>
+<li>Pass 5 assessment/scaled: Material · Evidence and Rationale Integrity / 0.677</li>
+<li>Pass 5 base defect score: 0.620</li>
+<li>Pass 5 context pressure: 0.150</li>
+<li>Pass 5 scrutiny/risk multipliers: 1.150 / 1.000</li>
+<li>Pass 5 worst family: Evidence and Rationale Integrity (evidence_and_rationale_integrity)</li>
+<li>Core structural concern: The proposal is institution-specific and tied to section 311, but the public account of its bank-specific evidence is not independently reproducible.</li>
+<li>Procedural concern score: 3.800/10</li>
+<li>Analysis score multiplier: 1.230</li>
+</ul>
+<h3>Phase 1 — Docket Integrity Check</h3>
+<p><strong>Classification:</strong> Partial analytical spine</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The selected item is an NPRM and the notice itself contains statutory findings, institutional and special-measure factors, regulatory impact analysis, RFA discussion, and PRA burden tables.</li>
+<li>Docket/export metadata reports zero supporting related materials; the notice text does not identify an availability-of-documents appendix or separate supporting attachment.</li>
+<li>The NPRM describes its central assessment as based on public and non-public information.</li>
+</ul>
+<p><strong>Inferences</strong></p>
+<ul>
+<li>The preamble provides enough analysis to assess the proposal and formulate focused comments, but the public basis for the bank-specific finding is not fully reproducible.</li>
+</ul>
+<p><strong>Unknown</strong></p>
+<ul>
+<li>Whether additional nonpublic or later docket materials exist beyond the supplied docket inventory.</li>
+</ul>
+<p><strong>Attachment Assessment:</strong> No required supporting attachment is identified in the supplied docket inventory or notice-side document list. The notice contains its cost and burden discussion in the text. No manifest is needed for this run.</p>
+<h3>Phase 2 — Claim-Centered Analysis</h3>
+<h4>Step 0 — Extract Agency Reasoning Claims</h4>
+<ul>
+<li><p><strong>Id:</strong> risk_finding</p>
+<p><strong>Category:</strong> FACTUAL_FINDING</p>
+<p><strong>Quoted Sentence:</strong> Based on public and non-public information, FinCEN assesses that United Bank Limited UAE enables significant access to the U.S. dollar (USD) in support of Iranian illicit finance and sanctions evasion.</p>
+<p><strong>Analysis:</strong> This is the central factual proposition. The public preamble describes the general shadow-banking mechanism and selected links, but the full transaction-level basis is partly nonpublic.</p>
+</li>
+<li><p><strong>Id:</strong> choice_of_measure</p>
+<p><strong>Category:</strong> POLICY_CHOICE</p>
+<p><strong>Quoted Sentence:</strong> FinCEN proposes imposing special measure five.</p>
+<p><strong>Analysis:</strong> The notice favors a prohibition over measures one through four or conditional restrictions and invites comments on that choice.</p>
+</li>
+<li><p><strong>Id:</strong> cost_estimate</p>
+<p><strong>Category:</strong> ECONOMIC_ESTIMATE</p>
+<p><strong>Quoted Sentence:</strong> FinCEN assesses that ... additional compliance costs ... will be minimal.</p>
+<p><strong>Analysis:</strong> The estimate rests on limited existing direct correspondent relationships, expected screening integration, and available alternative payment mechanisms.</p>
+</li>
+<li><p><strong>Id:</strong> burden_estimate</p>
+<p><strong>Category:</strong> PRA_ESTIMATE</p>
+<p><strong>Quoted Sentence:</strong> Approximately 128 [expected respondents].</p>
+<p><strong>Analysis:</strong> PRA tables estimate first-year and subsequent-year burdens, including the expected affected-institution population and wage assumptions.</p>
+</li>
+<li><p><strong>Id:</strong> remittance_effect</p>
+<p><strong>Category:</strong> DISTRIBUTIONAL_EFFECT</p>
+<p><strong>Quoted Sentence:</strong> The effect of a special measure five prohibition on remittances among family members.</p>
+<p><strong>Analysis:</strong> The notice expressly requests evidence on family remittance effects, treating the magnitude and operational pathways as an open comment question.</p>
+</li>
+</ul>
+<h4>Step 1 — Claim Stress Test</h4>
+<ul>
+<li><p><strong>Claim Id:</strong> risk_finding</p>
+<p><strong>Underlying Assumption:</strong> The observed UAE-branch relationships and customer activity sufficiently connect the institution to the alleged Iranian illicit-finance networks.</p>
+<p><strong>Failure Scenario:</strong> Public information may not allow commenters to distinguish verified transactions from indicators or to test whether controls could isolate specific high-risk activity.</p>
+</li>
+<li><p><strong>Claim Id:</strong> choice_of_measure</p>
+<p><strong>Underlying Assumption:</strong> A categorical prohibition is more effective and proportionate than reporting, information collection, or conditions.</p>
+<p><strong>Failure Scenario:</strong> A narrower condition or enhanced reporting could address the identified pathways with less disruption to legitimate transactions.</p>
+</li>
+<li><p><strong>Claim Id:</strong> cost_estimate</p>
+<p><strong>Underlying Assumption:</strong> Existing compliance tools and other payment routes will absorb implementation and substitution costs.</p>
+<p><strong>Failure Scenario:</strong> Indirect flows and false positive screening may produce higher costs or disruptions than the direct account count suggests.</p>
+</li>
+</ul>
+<h4>Step 2 — Essence of the Rule</h4>
+<p><strong>Regulatory Action:</strong> FinCEN proposes to find United Bank Limited UAE, comprising UAE branches of Pakistan-headquartered United Bank Limited, a foreign financial institution of primary money laundering concern and impose section 311 special measure five: bar U.S. correspondent accounts for or on behalf of it, require reasonable steps not to process involving transactions through foreign banks’ U.S. correspondent accounts, and require due diligence on foreign correspondent accounts.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>United Bank Limited UAE branches</li>
+<li>U.S. banks and other covered financial institutions that maintain foreign correspondent accounts</li>
+<li>foreign banks whose U.S. correspondent-account transactions involve United Bank Limited UAE</li>
+<li>customers and remittance senders/recipients potentially affected by screening or payment rerouting</li>
+</ul>
+<p><strong>Purpose:</strong> Reduce alleged Iranian illicit-finance and sanctions-evasion access to U.S. dollar clearing and the U.S. financial system.</p>
+<h4>Step 3 — Agency Argument Tree</h4>
+<p><strong>Summary:</strong> FinCEN links alleged UAE-branch facilitation of Iranian shadow banking to a section 311 finding, then reasons that a correspondent-account prohibition plus downstream screening and due diligence will reduce access to U.S. dollar channels. The principal public-record gap is the limited ability to independently evaluate bank-specific evidence and the measure’s marginal effect.</p>
+<p><strong>Nodes</strong></p>
+<ul>
+<li><p><strong>Id:</strong> risk</p>
+<p><strong>Label:</strong> UBL UAE facilitates illicit finance</p>
+<p><strong>Node Type:</strong> agency_claim</p>
+<p><strong>Chain Role:</strong> factual_premise</p>
+<p><strong>Text:</strong> FinCEN asserts the UAE branches enable substantial USD access in support of Iranian illicit finance and sanctions evasion.</p>
+<p><strong>Support Status:</strong> partly_supported_public_and_nonpublic</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> II. Summary</p>
+<p><strong>Quote:</strong> Based on public and non-public information</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> section311</p>
+<p><strong>Label:</strong> Section 311 finding is available</p>
+<p><strong>Node Type:</strong> legal_authority</p>
+<p><strong>Chain Role:</strong> authority</p>
+<p><strong>Text:</strong> FinCEN applies the statutory primary-money-laundering-concern finding framework and consultation factors.</p>
+<p><strong>Support Status:</strong> stated</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I. Statutory Provisions</p>
+<p><strong>Quote:</strong> reasonable grounds exist for concluding</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> measure</p>
+<p><strong>Label:</strong> Impose special measure five</p>
+<p><strong>Node Type:</strong> agency_choice</p>
+<p><strong>Chain Role:</strong> remedy</p>
+<p><strong>Text:</strong> Prohibit U.S. correspondent accounts for or on behalf of UBL UAE and regulate involving transactions and foreign correspondent due diligence.</p>
+<p><strong>Support Status:</strong> proposed</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> II. Summary</p>
+<p><strong>Quote:</strong> proposes imposing special measure five</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> effect</p>
+<p><strong>Label:</strong> Reduce access and illicit flows</p>
+<p><strong>Node Type:</strong> agency_claim</p>
+<p><strong>Chain Role:</strong> expected_effect</p>
+<p><strong>Text:</strong> FinCEN expects the measure to combat illicit finance and prevent UBL UAE from using the U.S. financial system.</p>
+<p><strong>Support Status:</strong> asserted</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> X. Regulatory Impact Analysis</p>
+<p><strong>Quote:</strong> The rule is expected to ... combat and deter money laundering</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> public_gap</p>
+<p><strong>Label:</strong> Public basis is not fully reproducible</p>
+<p><strong>Node Type:</strong> record_gap</p>
+<p><strong>Chain Role:</strong> diagnostic_gap</p>
+<p><strong>Text:</strong> The notice relies partly on nonpublic information and provides no separate docketed supporting document in the supplied docket inventory.</p>
+<p><strong>Support Status:</strong> observed_limit</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> II. Summary and docket export metadata</p>
+<p><strong>Quote:</strong> public and non-public information; supporting related material count: 0</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> alternatives</p>
+<p><strong>Label:</strong> Alternatives and burdens need commenter evidence</p>
+<p><strong>Node Type:</strong> open_question</p>
+<p><strong>Chain Role:</strong> comment_question</p>
+<p><strong>Text:</strong> The notice asks about alternative special measures, remittances, notice scope, and due-diligence scope.</p>
+<p><strong>Support Status:</strong> explicit_solicitation</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> VIII. Request for Comments</p>
+<p><strong>Quote:</strong> FinCEN invites comments on all aspects of the proposed rule</p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>Edges</strong></p>
+<ul>
+<li><p><strong>From:</strong> risk</p>
+<p><strong>To:</strong> section311</p>
+<p><strong>Relationship:</strong> supports</p>
+<p><strong>Basis:</strong> factual predicate for statutory finding</p>
+<p><strong>Strength:</strong> claimed</p>
+</li>
+<li><p><strong>From:</strong> section311</p>
+<p><strong>To:</strong> measure</p>
+<p><strong>Relationship:</strong> authorizes consideration of</p>
+<p><strong>Basis:</strong> section 311 special measure framework</p>
+<p><strong>Strength:</strong> stated</p>
+</li>
+<li><p><strong>From:</strong> measure</p>
+<p><strong>To:</strong> effect</p>
+<p><strong>Relationship:</strong> intended to produce</p>
+<p><strong>Basis:</strong> interruption of direct and indirect correspondent access</p>
+<p><strong>Strength:</strong> plausible but not quantified</p>
+</li>
+<li><p><strong>From:</strong> public_gap</p>
+<p><strong>To:</strong> risk</p>
+<p><strong>Relationship:</strong> limits independent evaluation of</p>
+<p><strong>Basis:</strong> underlying evidence partly nonpublic</p>
+<p><strong>Strength:</strong> material limitation</p>
+</li>
+<li><p><strong>From:</strong> alternatives</p>
+<p><strong>To:</strong> measure</p>
+<p><strong>Relationship:</strong> invites comparison of</p>
+<p><strong>Basis:</strong> express request for comments</p>
+<p><strong>Strength:</strong> open</p>
+</li>
+</ul>
+<p><strong>Missing Links</strong></p>
+<ul>
+<li>The public text does not give a redacted transaction example or enough detail to reconstruct the bank-specific evidence-to-risk inference.</li>
+<li>The expected displacement or reduction in illicit flows is not quantified against a baseline.</li>
+<li>The practical process for resolving mistaken matches in indirect correspondent flows is not specified in the supplied notice text.</li>
+</ul>
+<p><strong>Logical Jumps</strong></p>
+<ul>
+<li>The assessment that alternative payment mechanisms are available is not accompanied by evidence on costs, capacity, or timing for each affected group.</li>
+</ul>
+<h4>Step 4 — Analysis Obligations Review</h4>
+<p><strong>Classification:</strong> Substantially addressed in the preamble; some public evidence remains unavailable.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice identifies section 311 authority, consultation requirements, relevant institutional factors, and special-measure selection factors.</li>
+<li>It includes an Executive Order analysis, RFA certification discussion, UMRA treatment, and PRA burden tables.</li>
+</ul>
+<p><strong>Inferences</strong></p>
+<ul>
+<li>Because this is a targeted section 311 action, a full conventional RIA is not required according to the notice; the key analytic question is whether the specific findings and scope are adequately supported.</li>
+</ul>
+<p><strong>Unknown</strong></p>
+<ul>
+<li>The public docket inventory supplied with the export contains no separate supporting analysis or underlying data.</li>
+</ul>
+<h4>Step 5 — Missing Alternatives Detector</h4>
+<p><strong>Classification:</strong> Alternatives are expressly solicited; comparative analysis is bounded.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>FinCEN asks why special measure five is preferable to measures one through four or conditions under measure five.</li>
+<li>The proposal explains the expected utility of the prohibition and burdens but does not provide a quantified comparative effectiveness analysis.</li>
+</ul>
+<p><strong>Inference:</strong> A useful comment can compare reporting or tailored conditions against the total prohibition using effectiveness, evasion risk, compliance burden, and legitimate payment effects.</p>
+<p><strong>Comment Leverage:</strong> Provide a concrete alternative and explain how it would close the identified channels while preserving legitimate activity.</p>
+<h4>Step 6 — Technical Coherence</h4>
+<p><strong>Classification:</strong> Generally coherent, with implementation questions for indirect flows.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The rule distinguishes direct correspondent-account prohibition from reasonable steps for involving transactions routed through foreign banks.</li>
+<li>It incorporates existing definitions of correspondent account and covered financial institution.</li>
+</ul>
+<p><strong>Inference:</strong> Existing screening programs offer a plausible implementation path, but the breadth of “involves” and matching of indirect flows may produce divergent practices.</p>
+<p><strong>Unknown:</strong> No operational examples or implementation testing are supplied.</p>
+<h4>Step 7 — Legal Grounding</h4>
+<p><strong>Classification:</strong> Statutory basis is clearly identified; legal merits are not independently resolved here.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice invokes 31 U.S.C. 5318A and describes institutional and special-measure factors.</li>
+<li>It states required interagency consultations and addresses criminal mens rea language under Executive Order 14294.</li>
+</ul>
+<p><strong>Inference:</strong> Commenters can focus on the factual fit of the finding and the proportionality and scope of the selected measure rather than asserting a legal conclusion from this text alone.</p>
+<p><strong>Unknown:</strong> The public record excerpt does not establish the contents of nonpublic consultation or intelligence materials.</p>
+<h4>Step 8 — Procedural Normalcy</h4>
+<p><strong>Classification:</strong> Ordinary NPRM process with a compressed 30-day period expressly justified by asserted urgency.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice requests comments for 30 days and gives a January 4, 2027 deadline.</li>
+<li>It explicitly requests comments on four identified subjects.</li>
+</ul>
+<p><strong>Inference:</strong> The short period may constrain evidence collection on complex payment-chain and remittance effects; focused examples can still inform the record.</p>
+<h4>Step 9 — Failure Modes</h4>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The measure could miss activity that shifts to other routes or create mistaken positives in intermediary flows.</li>
+<li>The notice expects existing tools and alternative payment mechanisms to limit costs.</li>
+</ul>
+<p><strong>Inference:</strong> Implementation failure is most plausibly a calibration and evasion problem, rather than the absence of an implementation mechanism.</p>
+<p><strong>Comment Leverage:</strong> Ask for monitoring indicators, periodic review, and a process to correct misidentification while preserving sensitive information.</p>
+<h4>Step 10 — Regulatory Incentives</h4>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The rule creates incentives for covered firms to screen and notify correspondent account holders and for counterparties to avoid transactions involving the named UAE branches.</li>
+</ul>
+<p><strong>Inference:</strong> Intermediaries may over-screen to reduce enforcement risk, particularly when beneficial ownership and payment-chain details are incomplete.</p>
+<h4>Step 11 — Evidentiary Strength</h4>
+<p><strong>Classification:</strong> Mixed.</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice describes broad Iran-linked shadow-banking mechanisms, names the subject institution and some customer links, and cites public and nonpublic information.</li>
+<li>It cites prior FinCEN estimates of approximately $9 billion in potential Iranian shadow-banking activity in 2024 and hundreds of millions subsequently identified, including at UAE institutions.</li>
+</ul>
+<p><strong>Inference:</strong> Those system-level figures establish context but do not, standing alone, quantify the share attributable to UBL UAE or the expected incremental effect of this rule.</p>
+<h4>Step 12 — Administrative Record Gaps</h4>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice contains a substantial rationale, statutory analysis, cost discussion, RFA analysis, and PRA estimates.</li>
+<li>The supplied export lists zero related supporting materials and the notice does not identify a separate supporting appendix.</li>
+</ul>
+<p><strong>Inference:</strong> The gap is transparency and reproducibility of the institution-specific evidence, not a lack of any analytical discussion.</p>
+<p><strong>Unknown:</strong> Whether additional nonpublic or separately docketed materials exist outside the supplied inventory.</p>
+<h4>Step 13 — Litigation Vulnerabilities</h4>
+<p><strong>Classification:</strong> Potential explanation and record-development issues; no legal conclusion.</p>
+<p><strong>Issues</strong></p>
+<ul>
+<li>Whether the public explanation adequately connects identified evidence to the bank-wide prohibition.</li>
+<li>Whether the cost, remittance, and downstream-flow assumptions are supported and appropriately bounded.</li>
+</ul>
+<p><strong>Stage Aware Note:</strong> These are constructive NPRM questions. The notice expressly solicits input on measure choice, remittances, notice scope, and due diligence.</p>
+<h4>Step 13A — Structural Integrity / Nonsense Detector</h4>
+<p><strong>Classification:</strong> Coherent targeted remedy with a material evidence-transparency question.</p>
+<p><strong>Structural Read:</strong> The target is bounded to UAE branches, and the duties follow from the identified correspondent-access theory. The available text does not reveal a structural incoherence or a mechanism that transfers the designation decision to private actors.</p>
+<p><strong>Primary Concern:</strong> The public rationale is difficult to independently reproduce because the institution-specific finding relies partly on nonpublic evidence.</p>
+<p><strong>Severity:</strong> Limited to material; request non-sensitive detail and implementation safeguards.</p>
+<h3>Phase 3 — Comment Generation</h3>
+<h4>Step 14 — Commentable Sentences</h4>
+<ul>
+<li><p><strong>Claim Id:</strong> risk_finding</p>
+<p><strong>Sentence:</strong> “Based on public and non-public information, FinCEN assesses that United Bank Limited UAE enables significant access to the U.S. dollar (USD) in support of Iranian illicit finance and sanctions evasion.”</p>
+<p><strong>Commentability:</strong> Ask for the public evidentiary bridge and whether the finding depends on particular transaction patterns.</p>
+</li>
+<li><p><strong>Claim Id:</strong> cost_estimate</p>
+<p><strong>Sentence:</strong> “FinCEN assesses that ... the additional burden ... will be minimal.”</p>
+<p><strong>Commentability:</strong> Request assumptions and examples for direct and indirect compliance costs.</p>
+</li>
+<li><p><strong>Claim Id:</strong> remittance_effect</p>
+<p><strong>Sentence:</strong> “The effect of a special measure five prohibition on remittances among family members.”</p>
+<p><strong>Commentability:</strong> Provide concrete payment pathways and likely disruption, including alternatives and timing.</p>
+</li>
+</ul>
+<h4>Step 15 — Procedural Concern Score</h4>
+<p><strong>Score:</strong> 3.8</p>
+<p><strong>Weighted Sum:</strong> 15</p>
+<p><strong>Max Weighted Sum:</strong> 39</p>
+<p><strong>Categories</strong>
+<strong>Data Issues</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 2</p>
+<p><strong>Rationale:</strong> The central institution-specific finding rests partly on nonpublic information, limiting independent public evaluation of the evidence-to-scope connection.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>risk</li>
+<li>public_gap</li>
+</ul>
+<p><strong>Methodology Gaps</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The rule includes PRA and cost assumptions, but does not quantify the expected reduction in illicit flows or show sensitivity to displacement.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>effect</li>
+</ul>
+<p><strong>Missing Alternatives</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 4</p>
+<p><strong>Rationale:</strong> Alternatives are expressly invited and the notice identifies a comparison set; comparative effectiveness is not quantified.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>alternatives</li>
+</ul>
+<p><strong>Scope Exclusions</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The definition excludes non-UAE branches and operations, while indirect transactions involving the UAE branches remain operationally broad enough to merit clarification.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>measure</li>
+</ul>
+<p><strong>Unsupported Conclusions</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 1</p>
+<p><strong>Rationale:</strong> Assertions of minimal burden and available alternatives are reasoned but would benefit from practical evidence and sensitivity information.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>effect</li>
+</ul>
+<h4>Step 16 — Evidence Requests</h4>
+<ul>
+<li><p><strong>Id:</strong> public_basis</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Issue:</strong> Request a non-sensitive account of the institution-specific evidence and the chain connecting it to the proposed bank-wide prohibition.</p>
+<p><strong>Why It Matters:</strong> System-wide shadow-banking context does not show the scale or pattern attributable to this institution.</p>
+<p><strong>Ask Agency To:</strong> Provide redacted or aggregate examples, time periods, transaction typologies, and an explanation of how the evidence supports the defined scope, consistent with protecting sensitive sources.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Section II says the assessment uses public and nonpublic information.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass5.evidence_to_intrusion_mismatch</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> burden_and_displacement</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Issue:</strong> Request evidence on costs, alternative routes, remittances, and displacement.</p>
+<p><strong>Why It Matters:</strong> The expected effectiveness and legitimate-payment effects depend on actual payment pathways and substitution capacity.</p>
+<p><strong>Ask Agency To:</strong> Describe the baseline, affected flows, sensitivity of the minimal-cost conclusion, and measurable indicators for evaluating displacement and legitimate disruption.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Sections VI and VIII discuss alternative mechanisms and invite comments on family remittances.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.cost_benefit_transparency</li>
+<li>pass4.distributional_omission_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> implementation_guidance</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Issue:</strong> Clarify “reasonable steps,” involving transactions, notice, and correction of mistaken matches.</p>
+<p><strong>Why It Matters:</strong> Consistent implementation can reduce both evasion and overblocking.</p>
+<p><strong>Ask Agency To:</strong> Give anonymized scenarios for indirect transactions, screening expectations, escalation, recordkeeping, and correction timelines.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>The proposed rule applies to transactions involving UBL UAE through foreign correspondent accounts.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.enforcement_clarity_risk</li>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+</ul>
+<h4>Step 17 — High-Leverage Comment Angles</h4>
+<ul>
+<li><p><strong>Id:</strong> evidence_scope</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> Constructive evidence request</p>
+<p><strong>Issue:</strong> Make the public evidence-to-scope chain assessable without exposing sensitive sources.</p>
+<p><strong>Why It Matters:</strong> A clear account helps the agency confirm that all defined UAE branches and covered indirect flows are appropriately included.</p>
+<p><strong>Ask Agency To:</strong> Publish redacted examples or aggregate indicators, identify relevant periods and transaction patterns, and explain how they support the proposed scope.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>The NPRM relies on public and nonpublic information.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass5.evidence_to_intrusion_mismatch</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> payments_and_remittances</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> Impact evidence</p>
+<p><strong>Issue:</strong> Document family remittance and other legitimate payment pathways.</p>
+<p><strong>Why It Matters:</strong> FinCEN specifically asks for this evidence and expects alternative mechanisms to be available.</p>
+<p><strong>Ask Agency To:</strong> Provide realistic pathway examples, rerouting costs and delays, and a way to distinguish permitted payments from transactions covered by the rule.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Section VIII requests comment on the effect on remittances among family members.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.distributional_omission_risk</li>
+<li>pass4.cost_benefit_transparency</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> measure_comparison</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> Comparative policy comment</p>
+<p><strong>Issue:</strong> Compare prohibition with reporting, conditions, or narrower channel controls.</p>
+<p><strong>Why It Matters:</strong> The proposal asks for this input, and comparative evidence can improve effectiveness while limiting collateral effects.</p>
+<p><strong>Ask Agency To:</strong> Explain which alternatives would or would not interrupt the identified mechanisms and what evidence supports that judgment.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Section VIII expressly asks about special measure five versus measures one through four or conditions.</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.alternatives_analysis_adequacy</li>
+</ul>
+</li>
+</ul>
+<h4>Step 18 — Decision Brief</h4>
+<ul>
+<li><p><strong>Id:</strong> commenter_brief</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Decision:</strong> Prioritize institution-specific evidence and the non-sensitive basis for the proposed scope.</p>
+<p><strong>Practical Next Step:</strong> Give anonymized payment-path examples with routing, timing, costs, and legitimate purpose; keep confidential information out of public comments.</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel reasoning-panel" id="document-FINCEN-2026-0331-0001--reasoning" data-panel="reasoning" role="tabpanel"><span id="reasoning"></span>
-        <p>No agency reasoning graph is available for this document.</p>
+        <div class="argument-graph-shell" tabindex="0" aria-label="Agency reasoning graph scroll area">
+    <div class="argument-graph-canvas"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 13.1.2 (20250808.2320)
+ -->
+<!-- Title: AgencyReasoningGraph Pages: 1 -->
+<svg width="1156pt" height="235pt"
+ viewBox="0.00 0.00 1156.00 235.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="FINCEN-2026-0331-0001--graph-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 231)">
+<title>AgencyReasoningGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-231 1152.42,-231 1152.42,4 -4,4"/>
+<text xml:space="preserve" text-anchor="middle" x="574.21" y="-205.9" font-family="Arial" font-size="18.00">FINCEN&#45;2026&#45;0331&#45;0001: Agency Reasoning Graph</text>
+<g id="FINCEN-2026-0331-0001--graph-clust1" class="cluster">
+<title>cluster_diagnostic_gap</title>
+<path fill="none" stroke="#cc0000" stroke-dasharray="5,2" d="M13.13,-101C13.13,-101 132.63,-101 132.63,-101 138.63,-101 144.63,-107 144.63,-113 144.63,-113 144.63,-178 144.63,-178 144.63,-184 138.63,-190 132.63,-190 132.63,-190 13.13,-190 13.13,-190 7.13,-190 1.13,-184 1.13,-178 1.13,-178 1.13,-113 1.13,-113 1.13,-107 7.13,-101 13.13,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="72.88" y="-168.9" font-family="Arial" font-size="18.00">diagnostic_gaps</text>
+</g>
+<g id="FINCEN-2026-0331-0001--graph-clust2" class="cluster">
+<title>cluster_authority</title>
+<path fill="none" stroke="#999999" d="M449.75,-105C449.75,-105 587.52,-105 587.52,-105 593.52,-105 599.52,-111 599.52,-117 599.52,-117 599.52,-174 599.52,-174 599.52,-180 593.52,-186 587.52,-186 587.52,-186 449.75,-186 449.75,-186 443.75,-186 437.75,-180 437.75,-174 437.75,-174 437.75,-117 437.75,-117 437.75,-111 443.75,-105 449.75,-105"/>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-164.9" font-family="Arial" font-size="18.00">authority</text>
+</g>
+<g id="FINCEN-2026-0331-0001--graph-clust3" class="cluster">
+<title>cluster_comment_question</title>
+<path fill="none" stroke="#999999" d="M448.13,-8C448.13,-8 590.13,-8 590.13,-8 596.13,-8 602.13,-14 602.13,-20 602.13,-20 602.13,-85 602.13,-85 602.13,-91 596.13,-97 590.13,-97 590.13,-97 448.13,-97 448.13,-97 442.13,-97 436.13,-91 436.13,-85 436.13,-85 436.13,-20 436.13,-20 436.13,-14 442.13,-8 448.13,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="519.13" y="-75.9" font-family="Arial" font-size="18.00">comment_question</text>
+</g>
+<g id="FINCEN-2026-0331-0001--graph-clust4" class="cluster">
+<title>cluster_expected_effect</title>
+<path fill="none" stroke="#999999" d="M989.15,-66C989.15,-66 1128.42,-66 1128.42,-66 1134.42,-66 1140.42,-72 1140.42,-78 1140.42,-78 1140.42,-135 1140.42,-135 1140.42,-141 1134.42,-147 1128.42,-147 1128.42,-147 989.15,-147 989.15,-147 983.15,-147 977.15,-141 977.15,-135 977.15,-135 977.15,-78 977.15,-78 977.15,-72 983.15,-66 989.15,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="1058.79" y="-125.9" font-family="Arial" font-size="18.00">expected_effect</text>
+</g>
+<g id="FINCEN-2026-0331-0001--graph-clust5" class="cluster">
+<title>cluster_factual_premise</title>
+<path fill="none" stroke="#999999" d="M251.63,-101C251.63,-101 368.88,-101 368.88,-101 374.88,-101 380.88,-107 380.88,-113 380.88,-113 380.88,-178 380.88,-178 380.88,-184 374.88,-190 368.88,-190 368.88,-190 251.63,-190 251.63,-190 245.63,-190 239.63,-184 239.63,-178 239.63,-178 239.63,-113 239.63,-113 239.63,-107 245.63,-101 251.63,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="310.26" y="-168.9" font-family="Arial" font-size="18.00">factual_premise</text>
+</g>
+<g id="FINCEN-2026-0331-0001--graph-clust6" class="cluster">
+<title>cluster_remedy</title>
+<path fill="none" stroke="#999999" d="M734.63,-66C734.63,-66 863.4,-66 863.4,-66 869.4,-66 875.4,-72 875.4,-78 875.4,-78 875.4,-135 875.4,-135 875.4,-141 869.4,-147 863.4,-147 863.4,-147 734.63,-147 734.63,-147 728.63,-147 722.63,-141 722.63,-135 722.63,-135 722.63,-78 722.63,-78 722.63,-72 728.63,-66 734.63,-66"/>
+<text xml:space="preserve" text-anchor="middle" x="799.02" y="-125.9" font-family="Arial" font-size="18.00">remedy</text>
+</g>
+<!-- public_gap -->
+<g id="FINCEN-2026-0331-0001--graph-node1" class="node">
+<title>public_gap</title>
+<path fill="#f4cccc" stroke="black" d="M116.77,-152.6C116.77,-152.6 28,-152.6 28,-152.6 22,-152.6 16,-146.6 16,-140.6 16,-140.6 16,-121.4 16,-121.4 16,-115.4 22,-109.4 28,-109.4 28,-109.4 116.77,-109.4 116.77,-109.4 122.77,-109.4 128.77,-115.4 128.77,-121.4 128.77,-121.4 128.77,-140.6 128.77,-140.6 128.77,-146.6 122.77,-152.6 116.77,-152.6"/>
+<text xml:space="preserve" text-anchor="middle" x="72.38" y="-139.5" font-family="Arial" font-size="10.00">Record Gap</text>
+<text xml:space="preserve" text-anchor="middle" x="72.38" y="-127.5" font-family="Arial" font-size="10.00">Public basis is not fully</text>
+<text xml:space="preserve" text-anchor="middle" x="72.38" y="-115.5" font-family="Arial" font-size="10.00">reproducible</text>
+</g>
+<!-- risk -->
+<g id="FINCEN-2026-0331-0001--graph-node5" class="node">
+<title>risk</title>
+<path fill="#fff2cc" stroke="black" d="M359.02,-152.6C359.02,-152.6 260.5,-152.6 260.5,-152.6 254.5,-152.6 248.5,-146.6 248.5,-140.6 248.5,-140.6 248.5,-121.4 248.5,-121.4 248.5,-115.4 254.5,-109.4 260.5,-109.4 260.5,-109.4 359.02,-109.4 359.02,-109.4 365.02,-109.4 371.02,-115.4 371.02,-121.4 371.02,-121.4 371.02,-140.6 371.02,-140.6 371.02,-146.6 365.02,-152.6 359.02,-152.6"/>
+<text xml:space="preserve" text-anchor="middle" x="309.76" y="-139.5" font-family="Arial" font-size="10.00">Agency Claim</text>
+<text xml:space="preserve" text-anchor="middle" x="309.76" y="-127.5" font-family="Arial" font-size="10.00">UBL UAE facilitates illicit</text>
+<text xml:space="preserve" text-anchor="middle" x="309.76" y="-115.5" font-family="Arial" font-size="10.00">finance</text>
+</g>
+<!-- public_gap&#45;&gt;risk -->
+<g id="FINCEN-2026-0331-0001--graph-edge4" class="edge">
+<title>public_gap&#45;&gt;risk</title>
+<path fill="none" stroke="#555555" d="M129.17,-131C162.27,-131 204.5,-131 239.69,-131"/>
+<polygon fill="#555555" stroke="#555555" points="239.5,-133.45 246.5,-131 239.5,-128.55 239.5,-133.45"/>
+<text xml:space="preserve" text-anchor="middle" x="192.13" y="-143.45" font-family="Arial" font-size="9.00">limits independent</text>
+<text xml:space="preserve" text-anchor="middle" x="192.13" y="-132.95" font-family="Arial" font-size="9.00">evaluation of</text>
+</g>
+<!-- section311 -->
+<g id="FINCEN-2026-0331-0001--graph-node2" class="node">
+<title>section311</title>
+<path fill="#eeeeee" stroke="black" d="M579.52,-149C579.52,-149 457.75,-149 457.75,-149 451.75,-149 445.75,-143 445.75,-137 445.75,-137 445.75,-125 445.75,-125 445.75,-119 451.75,-113 457.75,-113 457.75,-113 579.52,-113 579.52,-113 585.52,-113 591.52,-119 591.52,-125 591.52,-125 591.52,-137 591.52,-137 591.52,-143 585.52,-149 579.52,-149"/>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-133.5" font-family="Arial" font-size="10.00">Legal Authority</text>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-121.5" font-family="Arial" font-size="10.00">Section 311 finding is available</text>
+</g>
+<!-- measure -->
+<g id="FINCEN-2026-0331-0001--graph-node6" class="node">
+<title>measure</title>
+<path fill="#eeeeee" stroke="black" d="M855.4,-110C855.4,-110 742.63,-110 742.63,-110 736.63,-110 730.63,-104 730.63,-98 730.63,-98 730.63,-86 730.63,-86 730.63,-80 736.63,-74 742.63,-74 742.63,-74 855.4,-74 855.4,-74 861.4,-74 867.4,-80 867.4,-86 867.4,-86 867.4,-98 867.4,-98 867.4,-104 861.4,-110 855.4,-110"/>
+<text xml:space="preserve" text-anchor="middle" x="799.02" y="-94.5" font-family="Arial" font-size="10.00">Agency Choice</text>
+<text xml:space="preserve" text-anchor="middle" x="799.02" y="-82.5" font-family="Arial" font-size="10.00">Impose special measure five</text>
+</g>
+<!-- section311&#45;&gt;measure -->
+<g id="FINCEN-2026-0331-0001--graph-edge2" class="edge">
+<title>section311&#45;&gt;measure</title>
+<path fill="none" stroke="#555555" d="M591.69,-120.91C631.78,-115.29 681.64,-108.3 722.31,-102.61"/>
+<polygon fill="#555555" stroke="#555555" points="722.48,-105.06 729.07,-101.66 721.8,-100.2 722.48,-105.06"/>
+<text xml:space="preserve" text-anchor="middle" x="662.38" y="-129.72" font-family="Arial" font-size="9.00">authorizes consideration</text>
+<text xml:space="preserve" text-anchor="middle" x="662.38" y="-119.22" font-family="Arial" font-size="9.00">of</text>
+</g>
+<!-- alternatives -->
+<g id="FINCEN-2026-0331-0001--graph-node3" class="node">
+<title>alternatives</title>
+<path fill="#eeeeee" stroke="black" d="M578.39,-59.6C578.39,-59.6 458.88,-59.6 458.88,-59.6 452.88,-59.6 446.88,-53.6 446.88,-47.6 446.88,-47.6 446.88,-28.4 446.88,-28.4 446.88,-22.4 452.88,-16.4 458.88,-16.4 458.88,-16.4 578.39,-16.4 578.39,-16.4 584.39,-16.4 590.39,-22.4 590.39,-28.4 590.39,-28.4 590.39,-47.6 590.39,-47.6 590.39,-53.6 584.39,-59.6 578.39,-59.6"/>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-46.5" font-family="Arial" font-size="10.00">Open Question</text>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-34.5" font-family="Arial" font-size="10.00">Alternatives and burdens need</text>
+<text xml:space="preserve" text-anchor="middle" x="518.63" y="-22.5" font-family="Arial" font-size="10.00">commenter evidence</text>
+</g>
+<!-- alternatives&#45;&gt;measure -->
+<g id="FINCEN-2026-0331-0001--graph-edge5" class="edge">
+<title>alternatives&#45;&gt;measure</title>
+<path fill="none" stroke="#555555" d="M590.6,-51.77C630.84,-59.57 681.19,-69.34 722.2,-77.29"/>
+<polygon fill="#555555" stroke="#555555" points="721.71,-79.69 729.05,-78.62 722.65,-74.88 721.71,-79.69"/>
+<text xml:space="preserve" text-anchor="middle" x="662.38" y="-76.48" font-family="Arial" font-size="9.00">invites comparison of</text>
+</g>
+<!-- effect -->
+<g id="FINCEN-2026-0331-0001--graph-node4" class="node">
+<title>effect</title>
+<path fill="#fff2cc" stroke="black" d="M1120.42,-110C1120.42,-110 997.15,-110 997.15,-110 991.15,-110 985.15,-104 985.15,-98 985.15,-98 985.15,-86 985.15,-86 985.15,-80 991.15,-74 997.15,-74 997.15,-74 1120.42,-74 1120.42,-74 1126.42,-74 1132.42,-80 1132.42,-86 1132.42,-86 1132.42,-98 1132.42,-98 1132.42,-104 1126.42,-110 1120.42,-110"/>
+<text xml:space="preserve" text-anchor="middle" x="1058.79" y="-94.5" font-family="Arial" font-size="10.00">Agency Claim</text>
+<text xml:space="preserve" text-anchor="middle" x="1058.79" y="-82.5" font-family="Arial" font-size="10.00">Reduce access and illicit flows</text>
+</g>
+<!-- risk&#45;&gt;section311 -->
+<g id="FINCEN-2026-0331-0001--graph-edge1" class="edge">
+<title>risk&#45;&gt;section311</title>
+<path fill="none" stroke="#555555" d="M371.43,-131C391.94,-131 415.17,-131 436.98,-131"/>
+<polygon fill="#555555" stroke="#555555" points="436.75,-133.45 443.75,-131 436.75,-128.55 436.75,-133.45"/>
+<text xml:space="preserve" text-anchor="middle" x="408.51" y="-132.95" font-family="Arial" font-size="9.00">supports</text>
+</g>
+<!-- measure&#45;&gt;effect -->
+<g id="FINCEN-2026-0331-0001--graph-edge3" class="edge">
+<title>measure&#45;&gt;effect</title>
+<path fill="none" stroke="#555555" d="M867.75,-92C901.16,-92 941.73,-92 976.78,-92"/>
+<polygon fill="#555555" stroke="#555555" points="976.58,-94.45 983.58,-92 976.58,-89.55 976.58,-94.45"/>
+<text xml:space="preserve" text-anchor="middle" x="926.28" y="-93.95" font-family="Arial" font-size="9.00">intended to produce</text>
+</g>
+</g>
+</svg>
+</div>
+  </div>
+  <p class="graph-caption">Generated from the canonical report handoff's structured argument tree.</p>
       </div>
 
       <div class="tab-panel" id="document-FINCEN-2026-0331-0001--comments" data-panel="comments" role="tabpanel"><span id="comments"></span>
