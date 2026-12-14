@@ -26,9 +26,9 @@
     <section class="tabs">
       <div class="tab-list" role="tablist" aria-label="Document sections">
         <button type="button" class="tab-btn is-active" aria-controls="document-USPS-2026-2740-0001--overview" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-USPS-2026-2740-0001--summary" data-tab="summary" role="tab" aria-selected="false" disabled>Summary</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-USPS-2026-2740-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" disabled>Full Analysis</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-USPS-2026-2740-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" disabled>Reasoning Graph</button>
+        <button type="button" class="tab-btn " aria-controls="document-USPS-2026-2740-0001--summary" data-tab="summary" role="tab" aria-selected="false" >Summary</button>
+        <button type="button" class="tab-btn " aria-controls="document-USPS-2026-2740-0001--analysis" data-tab="analysis" role="tab" aria-selected="false" >Full Analysis</button>
+        <button type="button" class="tab-btn " aria-controls="document-USPS-2026-2740-0001--reasoning" data-tab="reasoning" role="tab" aria-selected="false" >Reasoning Graph</button>
         <button type="button" class="tab-btn " aria-controls="document-USPS-2026-2740-0001--comments" data-tab="comments" role="tab" aria-selected="false" >Comments</button>
         <button type="button" class="tab-btn" aria-controls="document-USPS-2026-2740-0001--attachments" data-tab="attachments" role="tab" aria-selected="false">Attachments</button>
       </div>
@@ -42,20 +42,62 @@
         <p><strong>Type:</strong> Proposed Rule | <strong>Comment End:</strong> 2026-12-15T04:59:59Z</p>
         <p><strong>Scores:</strong> pass_1=8 (scaled 65%),
            pass_2=4 (scaled 80%),
-           combined=35%</p>
-        <p><strong>Pass 4:</strong> raw=0 (scaled 0%)</p>
-
-
-
+           combined=45%</p>
+        <p><strong>Pass 4:</strong> raw=4 (scaled 45%)</p>
+               <p><strong>Pass 4 Domain Means:</strong> A=1.60 | E=2.00 | H=0.00 | L=0.00</p>
+               <p><strong>Pass 4 Primary Concern:</strong> The notice does not show why a one-day average deposit adequately covers peak advances or settlement failures.</p>
+        <h3>Structural Integrity</h3>
+    <p><strong>Pass 5 Structural Integrity:</strong> Material · Implementation Reality (scaled 61%)</p>
+    <p><strong>Why:</strong> The proposal is coherent in outline but its average-based protection is not calibrated with exposure data or defined implementation controls in the supplied notice.</p>
+    <p><strong>Worst defect:</strong> Remedy-Rationale Mismatch
+       2</p>
+    <p><strong>Material flaw count:</strong> 2</p>
+    <p><strong>High-stakes domain:</strong> no</p>
+    <p><strong>Red-flag gate:</strong> none</p>
+    <p><strong>Most important consequence:</strong> If peak advances exceed the deposit and next-day transfers fail, USPS could face unrecovered advances; unclear calculations could also produce inconsistent compliance.</p>
+    <h4>Failure Mode Classification</h4>
+    <ul>
+    <li>incompetence / administrative incoherence: absent</li>
+    <li>instrumental disruption: absent</li>
+    <li>conversion surface: absent</li>
+    <li>ambiguity as mechanism: absent</li>
+  </ul>
+    <h4>Material Flaws</h4>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Flaw</th>
+          <th>Severity</th>
+          <th>Explanation</th>
+          <th>Evidence</th>
+          <th>Comment leverage</th>
+        </tr>
+      </thead>
+      <tbody><tr>
+      <td>Remedy-Rationale Mismatch</td>
+      <td>2</td>
+      <td>The notice selects an average-based deposit without showing that it addresses peak exposure or settlement failure.</td>
+      <td>SUMMARY: The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur; no supporting exposure data appear in the supplied notice.</td>
+      <td>Ask USPS to quantify peak exposure and justify the deposit floor.</td>
+    </tr><tr>
+      <td>Implementation Fantasy</td>
+      <td>2</td>
+      <td>The proposed calculation and settlement obligation lack defined measurement and compliance mechanics in the available text.</td>
+      <td>Proposed 39 CFR 501.15(c): “one (1) day’s average funds advanced” is stated without a calculation window or method.</td>
+      <td>Request a defined calculation, reporting, monitoring, and shortfall process.</td>
+    </tr></tbody>
+    </table>
+  </div>
 
         <p><strong>Structural Risk:</strong> Moderate Concern (Structural)</p>
         <p><strong>Pass 2 Type:</strong> LEGAL_PROCEDURAL</p>
         <h3>Structural Flags</h3>
         <ul><li>high_obligation_low_evidence_language</li><li>Missing procedural alternatives signal</li><li>Missing rights-impact signal</li><li>Missing supporting-analysis references</li></ul>
         <h3>Pass 4 Axes</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy: 2/3</li><li>arbitrary_line_drawing_risk: 1/3</li><li>cost_benefit_transparency: 1/3</li><li>data_quality_uncertainty_handling: 2/3</li><li>distributional_omission_risk: 0/3</li><li>enforcement_clarity_risk: 2/3</li><li>environmental_justice_analysis_risk: 0/3</li><li>federalism_preemption_risk: 0/3</li><li>implementation_feasibility_risk: 2/3</li><li>monitoring_and_feedback_design_quality: 2/3</li><li>procedural_compliance_risk: 0/3</li><li>reasoned_explanation_completeness: 2/3</li><li>retroactivity_fair_notice_risk: 0/3</li><li>small_entity_impact_rfa_risk: 0/3</li><li>statutory_authority_fit: 0/3</li></ul>
                <h3>Pass 4 Signals</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy</li><li>arbitrary_line_drawing_risk</li><li>cost_benefit_transparency</li><li>data_quality_uncertainty_handling</li><li>enforcement_clarity_risk</li><li>implementation_feasibility_risk</li><li>monitoring_and_feedback_design_quality</li><li>reasoned_explanation_completeness</li></ul>
         <h3>Rule Text Sources</h3>
         <ul><li><a href="https://www.federalregister.gov/documents/full_text/html/2026/11/12/2026-23064.html" target="_blank" rel="noopener noreferrer">https://www.federalregister.gov/documents/full_text/html/2026/11/12/2026-23064.html</a></li></ul>
         <h3>Referenced Documents</h3>
@@ -63,15 +105,741 @@
       </div>
 
       <div class="tab-panel markdown-body" id="document-USPS-2026-2740-0001--summary" data-panel="summary" role="tabpanel"><span id="summary"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Public Summary: USPS-2026-2740-0001</h3>
+<h4>What This Document Does</h4>
+<p><strong>Rule Summary:</strong> The Postal Service proposes to revise 39 CFR 501.15(c). A resetting company (RC) choosing to advance funds to customers would maintain a USPS deposit at least equal to one day’s average funds advanced, transfer each day’s net advances by the next business-day morning, and remain solely responsible for collecting customer advances; USPS disclaims liability for customer nonreimbursement.</p>
+<p><strong>Policy Problem:</strong> USPS says existing rules assume the deposit always covers amounts advanced and do not permit advances above the deposit, while actual operations can produce excess advances.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>Resetting companies that advance postage to customers</li>
+<li>Customers receiving postage advances</li>
+<li>USPS, which holds deposits and receives next-business-day transfers</li>
+</ul>
+<p><strong>Key Mechanisms</strong></p>
+<ul>
+<li>Replace an always-covering deposit condition with a minimum deposit equal to one day’s average advances</li>
+<li>Require transfer of daily net advances by the next business-day morning</li>
+<li>Place customer collection and customer nonpayment risk on the resetting company</li>
+<li>Disclaim USPS liability for customer advances not reimbursed to the RC</li>
+</ul>
+<h4>Why It Matters</h4>
+<p>Core structural concern: The proposal is coherent in outline but its average-based protection is not calibrated with exposure data or defined implementation controls in the supplied notice.</p>
+<h5>Computed Scoring Summary</h5>
+<ul>
+<li><p>Pass 4 raw/scaled: 4 / 0.450</p>
+</li>
+<li><p>Pass 4 primary concern: The notice does not show why a one-day average deposit adequately covers peak advances or settlement failures.</p>
+</li>
+<li><p>Pass 5 assessment/scaled: Material · Implementation Reality / 0.610</p>
+</li>
+<li><p>Pass 5 base defect score: 0.610</p>
+</li>
+<li><p>Pass 5 context pressure: 0.000</p>
+</li>
+<li><p>Pass 5 scrutiny/risk multipliers: 1.000 / 1.000</p>
+</li>
+<li><p>Pass 5 worst family: Implementation Reality (implementation_reality)</p>
+</li>
+<li><p>Core structural concern: The proposal is coherent in outline but its average-based protection is not calibrated with exposure data or defined implementation controls in the supplied notice.</p>
+</li>
+<li><p>Procedural concern score: 5.900/10</p>
+</li>
+<li><p>Analysis score multiplier: 1.230</p>
+</li>
+<li><p><strong>Id:</strong> d1</p>
+<p><strong>Decision:</strong> Ask USPS to document the exposure and explain calibration of the deposit floor.</p>
+<p><strong>Brief:</strong> The proposal identifies a plausible operational mismatch. A useful comment can request anonymized flow data and the calculation showing that one day’s average advances protects USPS despite peak amounts and settlement delays.</p>
+<p><strong>Recommended Posture:</strong> collaborative evidence request</p>
+</li>
+<li><p><strong>Id:</strong> d2</p>
+<p><strong>Decision:</strong> Seek a clear formula and contingency safeguards.</p>
+<p><strong>Brief:</strong> The proposed text gives a settlement deadline but does not define how deposits are computed or what happens after a shortfall. Comments can recommend transparent calculations, monitoring, and remedies for late or incomplete transfers.</p>
+<p><strong>Recommended Posture:</strong> clarification and implementation safeguards</p>
+</li>
+<li><p><strong>Id:</strong> d3</p>
+<p><strong>Decision:</strong> Ask for a comparison with risk-limiting alternatives.</p>
+<p><strong>Brief:</strong> Peak-based reserves, caps, collateral, and pilots could preserve operational flexibility while addressing risk. Ask USPS to compare them using actual exposure data.</p>
+<p><strong>Recommended Posture:</strong> alternatives push</p>
+</li>
+</ul>
+<h4>Who Is Affected</h4>
+<ul>
+<li>Resetting companies that advance postage to customers</li>
+<li>Customers receiving postage advances</li>
+<li>USPS, which holds deposits and receives next-business-day transfers</li>
+</ul>
+<h4>Issues Worth Commenting On (0-6)</h4>
+<ul>
+<li><p><strong>Id:</strong> a1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request evidence</p>
+<p><strong>Issue:</strong> The notice does not quantify the excess advances the proposal is designed to address.</p>
+<p><strong>Why It Matters:</strong> Without the size and duration of excess balances, commenters cannot assess whether the deposit floor is calibrated to actual exposure.</p>
+<p><strong>Ask Agency To:</strong> Publish anonymized historical distributions of daily advances, deposits, peak excesses, and settlement timing.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>SUMMARY</li>
+<li>SUPPLEMENTARY INFORMATION</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass4.reasoned_explanation_completeness</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request clarification</p>
+<p><strong>Issue:</strong> The phrase “one day’s average funds advanced” lacks a defined period and calculation method in the proposed text.</p>
+<p><strong>Why It Matters:</strong> Different methods can produce materially different deposits and inconsistent compliance outcomes.</p>
+<p><strong>Ask Agency To:</strong> Define the period, formula, included transactions, update schedule, and treatment of unusual peaks.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Proposed 39 CFR 501.15(c)</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.enforcement_clarity_risk</li>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a3</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request safeguards</p>
+<p><strong>Issue:</strong> The proposal does not explain protections if next-business-day settlement is late or an RC becomes unable to pay.</p>
+<p><strong>Why It Matters:</strong> An average deposit may not cover peak or prolonged exposure, leaving USPS with unreimbursed advances.</p>
+<p><strong>Ask Agency To:</strong> Describe monitoring, collateral or reserve requirements, cure periods, escalation, and consequences for shortfalls.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Proposed 39 CFR 501.15(c)</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.reasoned_explanation_completeness</li>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a4</p>
+<p><strong>Priority:</strong> medium</p>
+<p><strong>Posture:</strong> propose alternatives</p>
+<p><strong>Issue:</strong> The notice does not compare average-based deposits with peak reserves, caps, guarantees, or a pilot.</p>
+<p><strong>Why It Matters:</strong> Tailored alternatives may permit normal operational flows while limiting risk during exceptional conditions.</p>
+<p><strong>Ask Agency To:</strong> Compare these approaches and explain why the selected method best balances operational flexibility and protection of USPS funds.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Available notice text</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.alternatives_analysis_adequacy</li>
+<li>pass4.cost_benefit_transparency</li>
+</ul>
+</li>
+</ul>
+<h4>Evidence Quotes</h4>
+<ul>
+<li><p><strong>Section:</strong> SUMMARY</p>
+<p><strong>Quote:</strong> The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur.</p>
+</li>
+<li><p><strong>Section:</strong> Available notice text</p>
+<p><strong>Quote:</strong> No alternative deposit or risk-control approaches are discussed in the supplied notice.</p>
+</li>
+<li><p><strong>Section:</strong> Available notice text</p>
+<p><strong>Quote:</strong> The supplied notice gives no quantitative cost, exposure, or benefit estimates.</p>
+</li>
+<li><p><strong>Section:</strong> Available notice text</p>
+<p><strong>Quote:</strong> No data on the frequency, size, or duration of excess advances are provided.</p>
+</li>
+<li><p><strong>Section:</strong> Proposed 39 CFR 501.15(c)</p>
+<p><strong>Quote:</strong> equal to at least one (1) day’s average funds advanced</p>
+</li>
+<li><p><strong>Section:</strong> Proposed 39 CFR 501.15(c)</p>
+<p><strong>Quote:</strong> on or before the morning of the next business day</p>
+</li>
+<li><p><strong>Section:</strong> Available notice text</p>
+<p><strong>Quote:</strong> The available text does not define the averaging period or explain remedies for a late transfer.</p>
+</li>
+<li><p><strong>Section:</strong> Available notice text</p>
+<p><strong>Quote:</strong> The available text does not describe monitoring, recalculation, or post-implementation review.</p>
+</li>
+<li><p><strong>Section:</strong> SUMMARY</p>
+<p><strong>Quote:</strong> The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur; no supporting exposure data appear in the supplied notice.</p>
+</li>
+<li><p><strong>Section:</strong> Proposed 39 CFR 501.15(c)</p>
+<p><strong>Quote:</strong> “one (1) day’s average funds advanced” is stated without a calculation window or method.</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel markdown-body" id="document-USPS-2026-2740-0001--analysis" data-panel="analysis" role="tabpanel"><span id="analysis"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Administrative Rulemaking Structural Review</h3>
+<p><strong>Document ID:</strong> <code>USPS-2026-2740-0001</code></p>
+<p><strong>Document type:</strong> <code>NPRM</code></p>
+<h4>Computed Scoring Summary</h4>
+<ul>
+<li>Pass 4 raw/scaled: 4 / 0.450</li>
+<li>Pass 4 primary concern: The notice does not show why a one-day average deposit adequately covers peak advances or settlement failures.</li>
+<li>Pass 5 assessment/scaled: Material · Implementation Reality / 0.610</li>
+<li>Pass 5 base defect score: 0.610</li>
+<li>Pass 5 context pressure: 0.000</li>
+<li>Pass 5 scrutiny/risk multipliers: 1.000 / 1.000</li>
+<li>Pass 5 worst family: Implementation Reality (implementation_reality)</li>
+<li>Core structural concern: The proposal is coherent in outline but its average-based protection is not calibrated with exposure data or defined implementation controls in the supplied notice.</li>
+<li>Procedural concern score: 5.900/10</li>
+<li>Analysis score multiplier: 1.230</li>
+</ul>
+<h3>Phase 1 — Docket Integrity Check</h3>
+<p><strong>Classification:</strong> Partial analytical spine</p>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice is a proposed rule amending 39 CFR 501.15(c).</li>
+<li>It identifies the operative deposit, transfer, and customer-collection provisions.</li>
+<li>The supplied metadata lists zero supporting-related materials and zero ingested attachments.</li>
+<li>The selected document is the proposal itself; no extension, reopening, or correction language appears in the supplied text.</li>
+</ul>
+<p><strong>Inferences</strong></p>
+<ul>
+<li>The selected document is substantive and can be reviewed without an override.</li>
+<li>Because the notice is short and contains the operative text, a defensible initial review is possible; however, financial-risk evidence may exist elsewhere in the docket.</li>
+</ul>
+<p><strong>Unknowns</strong></p>
+<ul>
+<li>Whether supporting analyses or historical advance data exist elsewhere in the docket.</li>
+<li>The current distribution and magnitude of advances by resetting companies.</li>
+</ul>
+<p><strong>Attachment Assessment:</strong> No specific supporting attachment is identified by the notice or supplied metadata as necessary to understand the proposed text. The available text supports proceeding; data gaps are identified as comment requests rather than presumed missing mandatory attachments.</p>
+<h3>Phase 2 — Claim-Centered Analysis</h3>
+<h4>Step 0 — Extract Agency Reasoning Claims</h4>
+<ul>
+<li><p><strong>Id:</strong> c1</p>
+<p><strong>Category:</strong> CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> The current regulation contemplates that the amount on deposit will always cover amounts advanced and does not permit a resetting company to advance funds in excess of the amount maintained on deposit.</p>
+<p><strong>Location:</strong> SUMMARY / SUPPLEMENTARY INFORMATION</p>
+<p><strong>Procedural Relevance:</strong> States the regulatory constraint USPS seeks to change.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+</li>
+<li><p><strong>Id:</strong> c2</p>
+<p><strong>Category:</strong> CONCLUSION</p>
+<p><strong>Quoted Sentence:</strong> Operational realities will create circumstances where it is necessary to advance funds in excess of the amount on deposit.</p>
+<p><strong>Location:</strong> SUMMARY / SUPPLEMENTARY INFORMATION</p>
+<p><strong>Procedural Relevance:</strong> Supplies the central operational justification, without examples or frequency data in the notice.</p>
+<p><strong>Support Type:</strong> support not found</p>
+</li>
+<li><p><strong>Id:</strong> c3</p>
+<p><strong>Category:</strong> METHOD</p>
+<p><strong>Quoted Sentence:</strong> The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur.</p>
+<p><strong>Location:</strong> SUMMARY / SUPPLEMENTARY INFORMATION</p>
+<p><strong>Procedural Relevance:</strong> Justifies replacing a same-day coverage condition with an average-balance deposit plus next-business-day settlement.</p>
+<p><strong>Support Type:</strong> support not found</p>
+</li>
+</ul>
+<h4>Step 1 — Claim Stress Test</h4>
+<ul>
+<li><p><strong>Claim:</strong> Operational realities will create circumstances where it is necessary to advance funds in excess of the amount on deposit.</p>
+<p><strong>Underlying Assumption:</strong> Same-day excess advances arise in ordinary operations and are limited or short-lived enough that a one-day average deposit plus next-business-day transfer adequately protects USPS.</p>
+<p><strong>Failure Scenario:</strong> If excesses are large, persistent, correlated across resetting companies, or not transferred on time, the average-balance floor may leave USPS exposed to unsecured balances.</p>
+<p><strong>Procedural Implication:</strong> Request anonymized historical daily balances, peak excess amounts, duration, frequency, and settlement performance.</p>
+</li>
+<li><p><strong>Claim:</strong> The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur.</p>
+<p><strong>Underlying Assumption:</strong> The average balance method is more workable and no less protective than requiring deposits to cover all advances at all times.</p>
+<p><strong>Failure Scenario:</strong> Averaging can mask peaks and does not by itself establish liquidity or recovery if a resetting company fails before settlement.</p>
+<p><strong>Procedural Implication:</strong> Ask USPS to compare the proposed standard with peak-based, collateral, reserve, or exception approaches and explain risk controls.</p>
+</li>
+<li><p><strong>Claim:</strong> The provider shall transfer ... the net amount advanced ... on or before the morning of the next business day.</p>
+<p><strong>Underlying Assumption:</strong> Next-business-day funding is operationally measurable, enforceable, and sufficient to address timing and nonpayment risks.</p>
+<p><strong>Failure Scenario:</strong> A missed transfer or holiday/weekend timing dispute could leave advances uncovered longer than contemplated.</p>
+<p><strong>Procedural Implication:</strong> Request definitions, monitoring, escalation, and remedies for late or incomplete transfers.</p>
+</li>
+</ul>
+<h4>Step 2 — Essence of the Rule</h4>
+<p><strong>Rule Summary:</strong> The Postal Service proposes to revise 39 CFR 501.15(c). A resetting company (RC) choosing to advance funds to customers would maintain a USPS deposit at least equal to one day’s average funds advanced, transfer each day’s net advances by the next business-day morning, and remain solely responsible for collecting customer advances; USPS disclaims liability for customer nonreimbursement.</p>
+<p><strong>Policy Problem:</strong> USPS says existing rules assume the deposit always covers amounts advanced and do not permit advances above the deposit, while actual operations can produce excess advances.</p>
+<p><strong>Affected Entities</strong></p>
+<ul>
+<li>Resetting companies that advance postage to customers</li>
+<li>Customers receiving postage advances</li>
+<li>USPS, which holds deposits and receives next-business-day transfers</li>
+</ul>
+<p><strong>Key Mechanisms</strong></p>
+<ul>
+<li>Replace an always-covering deposit condition with a minimum deposit equal to one day’s average advances</li>
+<li>Require transfer of daily net advances by the next business-day morning</li>
+<li>Place customer collection and customer nonpayment risk on the resetting company</li>
+<li>Disclaim USPS liability for customer advances not reimbursed to the RC</li>
+</ul>
+<h4>Step 3 — Agency Argument Tree</h4>
+<p><strong>Summary:</strong> USPS identifies a mismatch between current deposit rules and daily operational flows, then proposes a one-day-average deposit with next-business-day settlement. The rationale is plausible in outline, but the notice supplies no examples, exposure data, averaging method, or safeguards to show that the deposit protects USPS through peak or failed-settlement conditions.</p>
+<p><strong>Nodes</strong></p>
+<ul>
+<li><p><strong>Id:</strong> n1</p>
+<p><strong>Label:</strong> Current deposit rule does not match daily flows</p>
+<p><strong>Node Type:</strong> problem</p>
+<p><strong>Chain Role:</strong> premise</p>
+<p><strong>Text:</strong> The current regulation contemplates that the amount on deposit will always cover amounts advanced and does not permit a resetting company to advance funds in excess of the amount maintained on deposit.</p>
+<p><strong>Support Status:</strong> supported_as_agency_claim</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li>SUPPLEMENTARY INFORMATION</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> n2</p>
+<p><strong>Label:</strong> Excess advances occur in operations</p>
+<p><strong>Node Type:</strong> premise</p>
+<p><strong>Chain Role:</strong> factual_predicate</p>
+<p><strong>Text:</strong> Operational realities will create circumstances where it is necessary to advance funds in excess of the amount on deposit.</p>
+<p><strong>Support Status:</strong> asserted_not_documented</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li>SUMMARY</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> n3</p>
+<p><strong>Label:</strong> One-day average deposit and next-day transfer address excess advances</p>
+<p><strong>Node Type:</strong> instrument</p>
+<p><strong>Chain Role:</strong> mechanism</p>
+<p><strong>Text:</strong> If the RC chooses to offer advancement of funds to customers, the RC is required to maintain a deposit with the Postal Service equal to at least one (1) day&#39;s average funds advanced. The provider shall transfer to the Postal Service funds equal to the net amount advanced for any given day on or before the morning of the next business day. The Postal Service shall not be liable for any payment made by the RC on behalf of a customer that is not reimbursed by the customer, since the RC is solely responsible for the collection of advances made by the RC.</p>
+<p><strong>Support Status:</strong> supported_by_proposed_text</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li>Proposed 39 CFR 501.15(c)</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> n4</p>
+<p><strong>Label:</strong> USPS exposure remains controlled</p>
+<p><strong>Node Type:</strong> outcome</p>
+<p><strong>Chain Role:</strong> consequence</p>
+<p><strong>Text:</strong> The proposal implies the deposit and settlement schedule are an adequate operational and financial safeguard; the available notice does not demonstrate this.</p>
+<p><strong>Support Status:</strong> not_demonstrated</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li>Available notice text</li>
+</ul>
+</li>
+</ul>
+<p><strong>Edges</strong></p>
+<ul>
+<li><p><strong>From:</strong> n1</p>
+<p><strong>To:</strong> n2</p>
+<p><strong>Relationship:</strong> motivates</p>
+<p><strong>Basis:</strong> agency description of operational realities</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> n2</p>
+<p><strong>To:</strong> n3</p>
+<p><strong>Relationship:</strong> addressed_by</p>
+<p><strong>Basis:</strong> proposed 39 CFR 501.15(c)</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> n3</p>
+<p><strong>To:</strong> n4</p>
+<p><strong>Relationship:</strong> expected_to_produce</p>
+<p><strong>Basis:</strong> no exposure analysis provided in available notice</p>
+<p><strong>Strength:</strong> weak</p>
+</li>
+</ul>
+<p><strong>Missing Links</strong></p>
+<ul>
+<li>Data establishing frequency, size, duration, and causes of excess advances.</li>
+<li>Definition and calculation of “one (1) day’s average funds advanced,” including period and treatment of peaks.</li>
+<li>Analysis of settlement failures, liquidity, collateral, monitoring, and remedies.</li>
+<li>Comparison with alternatives such as peak-based reserves, caps, collateral, or exceptions.</li>
+</ul>
+<p><strong>Logical Jumps</strong></p>
+<ul>
+<li>The notice moves from the existence of excess advances to the adequacy of an average-based deposit without showing why the chosen average protects against peak exposure.</li>
+<li>The next-business-day deadline is stated without describing monitoring or consequences for late settlement.</li>
+</ul>
+<h4>Step 4 — Analysis Obligations Review</h4>
+<p><strong>Observed Fact:</strong> The proposal states a one-day average deposit floor, next-business-day transfer deadline, and RC responsibility for customer collection.</p>
+<p><strong>Inference:</strong> A reasoned final explanation should establish how the average is calculated and why it provides adequate protection during peak advances, settlement delays, and company distress.</p>
+<p><strong>Obligations</strong></p>
+<ul>
+<li>Define the averaging period, population, calculation inputs, and update frequency.</li>
+<li>Quantify historical and projected peak-to-average exposure and settlement timing.</li>
+<li>Explain controls for late transfers, default, insolvency, and disputed amounts.</li>
+<li>Compare feasible alternatives and explain why the selected deposit floor is adequate.</li>
+<li>Clarify how USPS will monitor compliance and respond to shortfalls.</li>
+</ul>
+<p><strong>Status:</strong> partially_addressed</p>
+<h4>Step 5 — Missing Alternatives Detector</h4>
+<ul>
+<li><p><strong>Alternative:</strong> Require deposit coverage of a defined peak or stress-case exposure, or a separate reserve above the average.</p>
+<p><strong>Why Relevant:</strong> Could protect USPS if daily advances vary substantially around the average.</p>
+<p><strong>Record Status:</strong> not discussed in available notice text</p>
+</li>
+<li><p><strong>Alternative:</strong> Set a maximum uncovered advance or exposure cap with an exception process.</p>
+<p><strong>Why Relevant:</strong> Could permit routine operational flexibility while limiting worst-case exposure.</p>
+<p><strong>Record Status:</strong> not discussed in available notice text</p>
+</li>
+<li><p><strong>Alternative:</strong> Require collateral, guarantee, or other liquidity support tied to the RC’s risk profile.</p>
+<p><strong>Why Relevant:</strong> Could address failure-to-settle risk not resolved by an average balance alone.</p>
+<p><strong>Record Status:</strong> not discussed in available notice text</p>
+</li>
+<li><p><strong>Alternative:</strong> Use a pilot or periodic recalibration based on observed peak flows and settlement performance.</p>
+<p><strong>Why Relevant:</strong> Could test whether the one-day average is protective before it becomes the general standard.</p>
+<p><strong>Record Status:</strong> not discussed in available notice text</p>
+</li>
+</ul>
+<h4>Step 6 — Technical Coherence</h4>
+<p><strong>Strengths</strong></p>
+<ul>
+<li>The proposed text identifies the deposit floor, settlement timing, and responsibility for customer collection.</li>
+<li>The next-business-day transfer requirement provides a clear nominal deadline.</li>
+</ul>
+<p><strong>Limitations</strong></p>
+<ul>
+<li>“One day’s average funds advanced” has no stated measurement window or formula in the available text.</li>
+<li>No data connect the average deposit to peak advances, delayed settlement, or potential losses.</li>
+<li>The proposal does not describe monitoring, reporting, cure periods, or consequences for deficient deposits or late transfers.</li>
+</ul>
+<p><strong>Overall Assessment:</strong> The mechanism is understandable at a high level, but key financial and operational parameters are unspecified.</p>
+<h4>Step 7 — Legal Grounding</h4>
+<p><strong>Observed Fact:</strong> The notice cites authority under 5 U.S.C. 552(a), 39 U.S.C. 101, 401, 403, 404, 410, 2601, 2605, and the Inspector General Act. It proposes amendment to 39 CFR 501.15(c).</p>
+<p><strong>Inference:</strong> The notice provides a general authority citation but does not map particular statutory provisions to the deposit standard or explain how responsibility allocation relates to USPS’s statutory functions. No clear authority defect is apparent from the available text.</p>
+<p><strong>Questions For Comment:</strong> Ask USPS to identify the statutory basis for the revised deposit and settlement framework and explain how it preserves protection of postal funds.</p>
+<h4>Step 8 — Procedural Normalcy</h4>
+<p><strong>Observed Fact:</strong> The document is a proposed rule, identifies the CFR provision, gives a comment deadline and submission instructions, and invites public comment.</p>
+<p><strong>Inference:</strong> The available notice shows ordinary proposal-stage procedures. The record supplied here does not establish whether supporting analyses are available elsewhere in the docket.</p>
+<p><strong>Assessment:</strong> No procedural irregularity is evident from the notice text; substantive support for the selected financial safeguard is thin in the available record.</p>
+<h4>Step 9 — Failure Modes</h4>
+<ul>
+<li>A high average deposit may still be inadequate during unusual peaks or correlated demand spikes.</li>
+<li>A next-business-day transfer may be delayed, disputed, or missed, while the rule supplies no stated cure or escalation path.</li>
+<li>An undefined averaging window may yield inconsistent calculations among resetting companies.</li>
+<li>Reliance on RC collection responsibility may not protect USPS against an RC’s own insolvency or inability to fund settlement.</li>
+</ul>
+<h4>Step 10 — Regulatory Incentives</h4>
+<p><strong>Observed Fact:</strong> The RC bears responsibility for collecting customer advances and must transfer daily net advances by the next business-day morning.</p>
+<p><strong>Inference:</strong> The rule assigns customer default risk to the RC and creates incentives to manage collections, but the deposit calculation and enforcement details determine whether the RC internalizes risks to USPS.</p>
+<p><strong>Assessment:</strong> The allocation is directionally clear; incentives and safeguards cannot be evaluated fully without the calculation method, reporting rules, and consequences for shortfalls.</p>
+<h4>Step 11 — Evidentiary Strength</h4>
+<p><strong>Observed Facts</strong></p>
+<ul>
+<li>The notice says operational circumstances can produce advances exceeding the amount maintained on deposit.</li>
+<li>It does not provide examples, quantities, frequency, loss history, or settlement-performance figures in the supplied notice text.</li>
+</ul>
+<p><strong>Inference:</strong> The operational premise may be accurate, but the record excerpt does not show the magnitude or distribution of the problem or validate the one-day average as a sufficient control.</p>
+<p><strong>Assessment:</strong> Low evidentiary detail in the notice; the docket may contain additional support not listed in the supplied export.</p>
+<h4>Step 12 — Administrative Record Gaps</h4>
+<ul>
+<li>Source and period for the “one day’s average funds advanced” calculation.</li>
+<li>Daily time series showing average and peak advances, existing deposits, and settlement timing.</li>
+<li>Scenarios for late transfer, customer nonpayment, RC distress, or operational disruption.</li>
+<li>Alternatives analysis and reasons for rejecting stronger or more tailored protections.</li>
+<li>Compliance monitoring, reporting, recalculation, cure, and enforcement process.</li>
+</ul>
+<h4>Step 13 — Litigation Vulnerabilities</h4>
+<p><strong>Observed Fact:</strong> The proposal states its operational objective and operative rule text but offers little supporting detail in the notice.</p>
+<p><strong>Inference:</strong> If the final rule relies on a contested assumption that an average deposit sufficiently protects USPS, unexplained methodology or failure to address plausible alternatives could invite reasoned-explanation criticism. This is a conditional procedural concern, not a conclusion that the rule is unlawful.</p>
+<p><strong>Potential Arguments</strong></p>
+<ul>
+<li>The final explanation should define the averaging method and connect it to observed exposure.</li>
+<li>The final record should address peak risk, settlement failure, and alternatives.</li>
+<li>The final text should provide sufficiently clear compliance and enforcement criteria.</li>
+</ul>
+<p><strong>Limits:</strong> The notice may be accompanied by docket materials not present in the supplied export; no conclusion about the full administrative record is possible.</p>
+<h4>Step 13A — Structural Integrity / Nonsense Detector</h4>
+<p><strong>Coherence:</strong> The stated problem, deposit mechanism, transfer timing, and RC collection responsibility form a coherent proposal at a high level.</p>
+<p><strong>Unsupported Leaps</strong></p>
+<ul>
+<li>The sufficiency of a one-day average deposit is asserted without supporting exposure data or a calculation method.</li>
+<li>Operational flexibility is not connected to a defined risk tolerance or failure safeguard.</li>
+</ul>
+<p><strong>Consequence Class:</strong> Financial and operational risk to USPS and resetting companies; no high-stakes individual-rights determination is apparent.</p>
+<p><strong>Assessment:</strong> No internal contradiction identified. The main structural weakness is under-specified risk calibration and implementation.</p>
+<h3>Phase 3 — Comment Generation</h3>
+<h4>Step 14 — Commentable Sentences</h4>
+<ul>
+<li><p><strong>Id:</strong> c1</p>
+<p><strong>Sentence:</strong> Operational realities will create circumstances where it is necessary to advance funds in excess of the amount on deposit.</p>
+<p><strong>Comment Use:</strong> Request anonymized data and examples establishing how often advances exceed deposits, by how much, and for how long.</p>
+</li>
+<li><p><strong>Id:</strong> c2</p>
+<p><strong>Sentence:</strong> The average daily balance rule represents a practical and fair method to address circumstances where excess advances occur.</p>
+<p><strong>Comment Use:</strong> Ask USPS to show why the average balance is adequate relative to peak exposure and plausible settlement failures.</p>
+</li>
+<li><p><strong>Id:</strong> c3</p>
+<p><strong>Sentence:</strong> The RC is required to maintain a deposit with the Postal Service equal to at least one (1) day’s average funds advanced.</p>
+<p><strong>Comment Use:</strong> Request the averaging window, formula, treatment of peaks, and recalculation frequency.</p>
+</li>
+<li><p><strong>Id:</strong> c4</p>
+<p><strong>Sentence:</strong> The provider shall transfer to the Postal Service funds equal to the net amount advanced for any given day on or before the morning of the next business day.</p>
+<p><strong>Comment Use:</strong> Ask how USPS will monitor timely payment and handle weekends, holidays, disputed calculations, and late transfers.</p>
+</li>
+</ul>
+<h4>Step 15 — Procedural Concern Score</h4>
+<p><strong>Score:</strong> 5.9</p>
+<p><strong>Weighted Sum:</strong> 23</p>
+<p><strong>Max Weighted Sum:</strong> 39</p>
+<p><strong>Categories</strong>
+<strong>Data Issues</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 2</p>
+<p><strong>Rationale:</strong> The notice gives no quantitative history of excess advances, peak exposure, or settlement performance.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>n2</li>
+<li>n4</li>
+</ul>
+<p><strong>Methodology Gaps</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The averaging period and calculation method are not specified in the available text.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>n3</li>
+<li>n4</li>
+</ul>
+<p><strong>Missing Alternatives</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 4</p>
+<p><strong>Rationale:</strong> The notice does not compare average-based deposits with peak-based reserves, caps, collateral, or pilots.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>n3</li>
+<li>n4</li>
+</ul>
+<p><strong>Scope Exclusions</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> The notice does not explain whether the standard varies with the RC’s volume or risk profile.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>n3</li>
+</ul>
+<p><strong>Unsupported Conclusions</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 1</p>
+<p><strong>Rationale:</strong> The claim that an average daily balance is practical and fair is not supported with examples or risk analysis in the available text.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>n2</li>
+<li>n4</li>
+</ul>
+<h4>Step 16 — Evidence Requests</h4>
+<ul>
+<li><p><strong>Id:</strong> e1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Request:</strong> Provide anonymized daily data on advances, deposits, peak excesses, and settlement timing across resetting companies.</p>
+<p><strong>Why It Matters:</strong> Shows the scale and distribution of the operational mismatch and tests whether the proposed floor covers realistic exposure.</p>
+<p><strong>Supporting Nodes</strong></p>
+<ul>
+<li>n2</li>
+<li>n4</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> e2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Request:</strong> Define the averaging window, formula, data inputs, recalculation frequency, and treatment of unusual peaks.</p>
+<p><strong>Why It Matters:</strong> Allows consistent implementation and evaluation of the deposit requirement.</p>
+<p><strong>Supporting Nodes</strong></p>
+<ul>
+<li>n3</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> e3</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Request:</strong> Describe late-transfer, default, insolvency, monitoring, cure, and enforcement scenarios.</p>
+<p><strong>Why It Matters:</strong> Tests whether USPS is protected when settlement does not occur as scheduled.</p>
+<p><strong>Supporting Nodes</strong></p>
+<ul>
+<li>n3</li>
+<li>n4</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> e4</p>
+<p><strong>Priority:</strong> medium</p>
+<p><strong>Request:</strong> Compare the proposed standard with peak-based deposits, caps, collateral, guarantees, or a pilot.</p>
+<p><strong>Why It Matters:</strong> Could identify a less burdensome approach that preserves adequate protection.</p>
+<p><strong>Supporting Nodes</strong></p>
+<ul>
+<li>n3</li>
+<li>n4</li>
+</ul>
+</li>
+</ul>
+<h4>Step 17 — High-Leverage Comment Angles</h4>
+<ul>
+<li><p><strong>Id:</strong> a1</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request evidence</p>
+<p><strong>Issue:</strong> The notice does not quantify the excess advances the proposal is designed to address.</p>
+<p><strong>Why It Matters:</strong> Without the size and duration of excess balances, commenters cannot assess whether the deposit floor is calibrated to actual exposure.</p>
+<p><strong>Ask Agency To:</strong> Publish anonymized historical distributions of daily advances, deposits, peak excesses, and settlement timing.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>SUMMARY</li>
+<li>SUPPLEMENTARY INFORMATION</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.data_quality_uncertainty_handling</li>
+<li>pass4.reasoned_explanation_completeness</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a2</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request clarification</p>
+<p><strong>Issue:</strong> The phrase “one day’s average funds advanced” lacks a defined period and calculation method in the proposed text.</p>
+<p><strong>Why It Matters:</strong> Different methods can produce materially different deposits and inconsistent compliance outcomes.</p>
+<p><strong>Ask Agency To:</strong> Define the period, formula, included transactions, update schedule, and treatment of unusual peaks.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Proposed 39 CFR 501.15(c)</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.enforcement_clarity_risk</li>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a3</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> request safeguards</p>
+<p><strong>Issue:</strong> The proposal does not explain protections if next-business-day settlement is late or an RC becomes unable to pay.</p>
+<p><strong>Why It Matters:</strong> An average deposit may not cover peak or prolonged exposure, leaving USPS with unreimbursed advances.</p>
+<p><strong>Ask Agency To:</strong> Describe monitoring, collateral or reserve requirements, cure periods, escalation, and consequences for shortfalls.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Proposed 39 CFR 501.15(c)</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.reasoned_explanation_completeness</li>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> a4</p>
+<p><strong>Priority:</strong> medium</p>
+<p><strong>Posture:</strong> propose alternatives</p>
+<p><strong>Issue:</strong> The notice does not compare average-based deposits with peak reserves, caps, guarantees, or a pilot.</p>
+<p><strong>Why It Matters:</strong> Tailored alternatives may permit normal operational flows while limiting risk during exceptional conditions.</p>
+<p><strong>Ask Agency To:</strong> Compare these approaches and explain why the selected method best balances operational flexibility and protection of USPS funds.</p>
+<p><strong>Supporting Evidence</strong></p>
+<ul>
+<li>Available notice text</li>
+</ul>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.alternatives_analysis_adequacy</li>
+<li>pass4.cost_benefit_transparency</li>
+</ul>
+</li>
+</ul>
+<h4>Step 18 — Decision Brief</h4>
+<ul>
+<li><p><strong>Id:</strong> d1</p>
+<p><strong>Decision:</strong> Ask USPS to document the exposure and explain calibration of the deposit floor.</p>
+<p><strong>Brief:</strong> The proposal identifies a plausible operational mismatch. A useful comment can request anonymized flow data and the calculation showing that one day’s average advances protects USPS despite peak amounts and settlement delays.</p>
+<p><strong>Recommended Posture:</strong> collaborative evidence request</p>
+</li>
+<li><p><strong>Id:</strong> d2</p>
+<p><strong>Decision:</strong> Seek a clear formula and contingency safeguards.</p>
+<p><strong>Brief:</strong> The proposed text gives a settlement deadline but does not define how deposits are computed or what happens after a shortfall. Comments can recommend transparent calculations, monitoring, and remedies for late or incomplete transfers.</p>
+<p><strong>Recommended Posture:</strong> clarification and implementation safeguards</p>
+</li>
+<li><p><strong>Id:</strong> d3</p>
+<p><strong>Decision:</strong> Ask for a comparison with risk-limiting alternatives.</p>
+<p><strong>Brief:</strong> Peak-based reserves, caps, collateral, and pilots could preserve operational flexibility while addressing risk. Ask USPS to compare them using actual exposure data.</p>
+<p><strong>Recommended Posture:</strong> alternatives push</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel reasoning-panel" id="document-USPS-2026-2740-0001--reasoning" data-panel="reasoning" role="tabpanel"><span id="reasoning"></span>
-        <p>No agency reasoning graph is available for this document.</p>
+        <div class="argument-graph-shell" tabindex="0" aria-label="Agency reasoning graph scroll area">
+    <div class="argument-graph-canvas"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 13.1.2 (20250808.2320)
+ -->
+<!-- Title: AgencyReasoningGraph Pages: 1 -->
+<svg width="929pt" height="154pt"
+ viewBox="0.00 0.00 929.00 154.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="USPS-2026-2740-0001--graph-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 150)">
+<title>AgencyReasoningGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-150 924.81,-150 924.81,4 -4,4"/>
+<text xml:space="preserve" text-anchor="middle" x="460.4" y="-124.9" font-family="Arial" font-size="18.00">USPS&#45;2026&#45;2740&#45;0001: Agency Reasoning Graph</text>
+<g id="USPS-2026-2740-0001--graph-clust1" class="cluster">
+<title>cluster_consequence</title>
+<path fill="none" stroke="#999999" d="M744.29,-18C744.29,-18 900.81,-18 900.81,-18 906.81,-18 912.81,-24 912.81,-30 912.81,-30 912.81,-87 912.81,-87 912.81,-93 906.81,-99 900.81,-99 900.81,-99 744.29,-99 744.29,-99 738.29,-99 732.29,-93 732.29,-87 732.29,-87 732.29,-30 732.29,-30 732.29,-24 738.29,-18 744.29,-18"/>
+<text xml:space="preserve" text-anchor="middle" x="822.55" y="-77.9" font-family="Arial" font-size="18.00">consequence</text>
+</g>
+<g id="USPS-2026-2740-0001--graph-clust2" class="cluster">
+<title>cluster_factual_predicate</title>
+<path fill="none" stroke="#999999" d="M232.52,-14C232.52,-14 359.52,-14 359.52,-14 365.52,-14 371.52,-20 371.52,-26 371.52,-26 371.52,-91 371.52,-91 371.52,-97 365.52,-103 359.52,-103 359.52,-103 232.52,-103 232.52,-103 226.52,-103 220.52,-97 220.52,-91 220.52,-91 220.52,-26 220.52,-26 220.52,-20 226.52,-14 232.52,-14"/>
+<text xml:space="preserve" text-anchor="middle" x="296.02" y="-81.9" font-family="Arial" font-size="18.00">factual_predicate</text>
+</g>
+<g id="USPS-2026-2740-0001--graph-clust3" class="cluster">
+<title>cluster_mechanism</title>
+<path fill="none" stroke="#999999" d="M462.02,-8C462.02,-8 611.04,-8 611.04,-8 617.04,-8 623.04,-14 623.04,-20 623.04,-20 623.04,-97 623.04,-97 623.04,-103 617.04,-109 611.04,-109 611.04,-109 462.02,-109 462.02,-109 456.02,-109 450.02,-103 450.02,-97 450.02,-97 450.02,-20 450.02,-20 450.02,-14 456.02,-8 462.02,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="536.53" y="-87.9" font-family="Arial" font-size="18.00">mechanism</text>
+</g>
+<g id="USPS-2026-2740-0001--graph-clust4" class="cluster">
+<title>cluster_premise</title>
+<path fill="none" stroke="#999999" d="M20,-14C20,-14 149.52,-14 149.52,-14 155.52,-14 161.52,-20 161.52,-26 161.52,-26 161.52,-91 161.52,-91 161.52,-97 155.52,-103 149.52,-103 149.52,-103 20,-103 20,-103 14,-103 8,-97 8,-91 8,-91 8,-26 8,-26 8,-20 14,-14 20,-14"/>
+<text xml:space="preserve" text-anchor="middle" x="84.76" y="-81.9" font-family="Arial" font-size="18.00">premise</text>
+</g>
+<!-- n4 -->
+<g id="USPS-2026-2740-0001--graph-node1" class="node">
+<title>n4</title>
+<path fill="#eeeeee" stroke="black" d="M892.81,-62C892.81,-62 752.29,-62 752.29,-62 746.29,-62 740.29,-56 740.29,-50 740.29,-50 740.29,-38 740.29,-38 740.29,-32 746.29,-26 752.29,-26 752.29,-26 892.81,-26 892.81,-26 898.81,-26 904.81,-32 904.81,-38 904.81,-38 904.81,-50 904.81,-50 904.81,-56 898.81,-62 892.81,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="822.55" y="-46.5" font-family="Arial" font-size="10.00">Outcome</text>
+<text xml:space="preserve" text-anchor="middle" x="822.55" y="-34.5" font-family="Arial" font-size="10.00">USPS exposure remains controlled</text>
+</g>
+<!-- n2 -->
+<g id="USPS-2026-2740-0001--graph-node2" class="node">
+<title>n2</title>
+<path fill="#eeeeee" stroke="black" d="M347.03,-65.6C347.03,-65.6 244.01,-65.6 244.01,-65.6 238.01,-65.6 232.01,-59.6 232.01,-53.6 232.01,-53.6 232.01,-34.4 232.01,-34.4 232.01,-28.4 238.01,-22.4 244.01,-22.4 244.01,-22.4 347.03,-22.4 347.03,-22.4 353.03,-22.4 359.03,-28.4 359.03,-34.4 359.03,-34.4 359.03,-53.6 359.03,-53.6 359.03,-59.6 353.03,-65.6 347.03,-65.6"/>
+<text xml:space="preserve" text-anchor="middle" x="295.52" y="-52.5" font-family="Arial" font-size="10.00">Premise</text>
+<text xml:space="preserve" text-anchor="middle" x="295.52" y="-40.5" font-family="Arial" font-size="10.00">Excess advances occur in</text>
+<text xml:space="preserve" text-anchor="middle" x="295.52" y="-28.5" font-family="Arial" font-size="10.00">operations</text>
+</g>
+<!-- n3 -->
+<g id="USPS-2026-2740-0001--graph-node3" class="node">
+<title>n3</title>
+<path fill="#eeeeee" stroke="black" d="M603.04,-71.6C603.04,-71.6 470.02,-71.6 470.02,-71.6 464.02,-71.6 458.02,-65.6 458.02,-59.6 458.02,-59.6 458.02,-28.4 458.02,-28.4 458.02,-22.4 464.02,-16.4 470.02,-16.4 470.02,-16.4 603.04,-16.4 603.04,-16.4 609.04,-16.4 615.04,-22.4 615.04,-28.4 615.04,-28.4 615.04,-59.6 615.04,-59.6 615.04,-65.6 609.04,-71.6 603.04,-71.6"/>
+<text xml:space="preserve" text-anchor="middle" x="536.53" y="-58.5" font-family="Arial" font-size="10.00">Instrument</text>
+<text xml:space="preserve" text-anchor="middle" x="536.53" y="-46.5" font-family="Arial" font-size="10.00">One&#45;day average deposit and</text>
+<text xml:space="preserve" text-anchor="middle" x="536.53" y="-34.5" font-family="Arial" font-size="10.00">next&#45;day transfer address excess</text>
+<text xml:space="preserve" text-anchor="middle" x="536.53" y="-22.5" font-family="Arial" font-size="10.00">advances</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="USPS-2026-2740-0001--graph-edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#555555" d="M359.32,-44C386.88,-44 419.68,-44 449.46,-44"/>
+<polygon fill="#555555" stroke="#555555" points="449.26,-46.45 456.26,-44 449.26,-41.55 449.26,-46.45"/>
+<text xml:space="preserve" text-anchor="middle" x="410.77" y="-45.95" font-family="Arial" font-size="9.00">addressed_by</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="USPS-2026-2740-0001--graph-edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#555555" d="M615.52,-44C651.55,-44 694.53,-44 731.9,-44"/>
+<polygon fill="#555555" stroke="#555555" points="731.76,-46.45 738.76,-44 731.76,-41.55 731.76,-46.45"/>
+<text xml:space="preserve" text-anchor="middle" x="677.66" y="-45.95" font-family="Arial" font-size="9.00">expected_to_produce</text>
+</g>
+<!-- n1 -->
+<g id="USPS-2026-2740-0001--graph-node4" class="node">
+<title>n1</title>
+<path fill="#eeeeee" stroke="black" d="M141.52,-65.6C141.52,-65.6 28,-65.6 28,-65.6 22,-65.6 16,-59.6 16,-53.6 16,-53.6 16,-34.4 16,-34.4 16,-28.4 22,-22.4 28,-22.4 28,-22.4 141.52,-22.4 141.52,-22.4 147.52,-22.4 153.52,-28.4 153.52,-34.4 153.52,-34.4 153.52,-53.6 153.52,-53.6 153.52,-59.6 147.52,-65.6 141.52,-65.6"/>
+<text xml:space="preserve" text-anchor="middle" x="84.76" y="-52.5" font-family="Arial" font-size="10.00">Problem</text>
+<text xml:space="preserve" text-anchor="middle" x="84.76" y="-40.5" font-family="Arial" font-size="10.00">Current deposit rule does not</text>
+<text xml:space="preserve" text-anchor="middle" x="84.76" y="-28.5" font-family="Arial" font-size="10.00">match daily flows</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="USPS-2026-2740-0001--graph-edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#555555" d="M153.83,-44C176.09,-44 200.87,-44 223.35,-44"/>
+<polygon fill="#555555" stroke="#555555" points="223.33,-46.45 230.33,-44 223.33,-41.55 223.33,-46.45"/>
+<text xml:space="preserve" text-anchor="middle" x="191.02" y="-45.95" font-family="Arial" font-size="9.00">motivates</text>
+</g>
+</g>
+</svg>
+</div>
+  </div>
+  <p class="graph-caption">Generated from the canonical report handoff's structured argument tree.</p>
       </div>
 
       <div class="tab-panel" id="document-USPS-2026-2740-0001--comments" data-panel="comments" role="tabpanel"><span id="comments"></span>
@@ -102,7 +870,7 @@
           <div class="mini-heatmap"><div class="mini-heatmap-label">New clusters/day</div><div class="mini-heatmap-empty">no data</div></div>
           <div class="mini-heatmap"><div class="mini-heatmap-label">High-signal/day</div><div class="mini-heatmap-empty">no data</div></div>
         </div>
-        <p><strong>Freshness (ET):</strong> bulk snapshot n/a | API last seen Dec 11, 2026, 1:04 AM ET</p>
+        <p><strong>Freshness (ET):</strong> bulk snapshot n/a | API last seen Dec 13, 2026, 3:34 PM ET</p>
         <p><strong>Sampling basis:</strong> Representative sample
       | <strong>Representative:</strong> 0 selected (0 prior, 0 new)
       | <strong>Cap:</strong> 5K/period
