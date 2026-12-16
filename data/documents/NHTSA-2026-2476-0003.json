@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-15T07:01:42.079194+00:00",
+  "comment_action_checked_at": "2026-12-16T08:07:37.274132+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -457,7 +457,7 @@
   "comments_fetched": 10,
   "comments_text_hydrated": 10,
   "comments_cached_records": 21,
-  "comments_unique_clusters": 16,
+  "comments_unique_clusters": 20,
   "comments_clustered_duplicates": 1,
   "comments_truncated": true,
   "comments_source": "api",
@@ -494,29 +494,29 @@
   },
   "comments_novel_comment_rate": 0.9523809523809523,
   "comments_sentiment_positive_pct": 0.0,
-  "comments_sentiment_negative_pct": 0.39704415975826446,
-  "comments_sentiment_neutral_pct": 0.6029558402417355,
-  "comments_sentiment_net": -0.39704415975826446,
-  "comments_sentiment_sample_size": 17,
+  "comments_sentiment_negative_pct": 0.3198918871234506,
+  "comments_sentiment_neutral_pct": 0.6801081128765494,
+  "comments_sentiment_net": -0.3198918871234506,
+  "comments_sentiment_sample_size": 21,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 17,
+  "comments_analysis_sample_size": 21,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 17,
-  "comments_representative_prior_selected": 15,
-  "comments_representative_newly_selected": 2,
+  "comments_representative_selected": 21,
+  "comments_representative_prior_selected": 21,
+  "comments_representative_newly_selected": 0,
   "comments_representative_must_keep": 2,
-  "comments_representative_run_budget": 2,
+  "comments_representative_run_budget": 0,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
     "must_keep": 2,
     "salience_rank": 1,
-    "weighted_fill": 14
+    "weighted_fill": 18
   },
-  "comments_representative_selected_by_counts_total": 17,
+  "comments_representative_selected_by_counts_total": 21,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
@@ -526,7 +526,7 @@
   "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 9,
+      "cluster_id": 13,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0012",
@@ -577,7 +577,7 @@
       "presentation_score": 0.7736382380292585
     },
     {
-      "cluster_id": 16,
+      "cluster_id": 20,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0004",
@@ -613,7 +613,7 @@
       "presentation_score": 0.7914213562373096
     },
     {
-      "cluster_id": 15,
+      "cluster_id": 19,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0005",
@@ -649,7 +649,7 @@
       "presentation_score": 0.7914213562373096
     },
     {
-      "cluster_id": 14,
+      "cluster_id": 18,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0007",
@@ -685,7 +685,7 @@
       "presentation_score": 0.809068415060839
     },
     {
-      "cluster_id": 13,
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0008",
@@ -721,7 +721,7 @@
       "presentation_score": 0.8590684150608391
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 8,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0017",
@@ -757,7 +757,7 @@
       "presentation_score": 0.8914213562373096
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 6,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0019",
@@ -793,7 +793,7 @@
       "presentation_score": 0.8914213562373096
     },
     {
-      "cluster_id": 11,
+      "cluster_id": 15,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0010",
@@ -829,7 +829,7 @@
       "presentation_score": 0.681617434668682
     },
     {
-      "cluster_id": 7,
+      "cluster_id": 11,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0014",
@@ -865,7 +865,7 @@
       "presentation_score": 0.7669115523157408
     },
     {
-      "cluster_id": 6,
+      "cluster_id": 10,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0015",
@@ -901,7 +901,79 @@
       "presentation_score": 0.758088022903976
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 2,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NHTSA-2026-2476-0023",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 332,
+      "representative_excerpt": "We need these rules in effect sooner and we need to protect cyclists and pedestrians too. Please don't push this back from 2029 to 2031. Think about how many lives will be lost over those two years. Think about how many additional lives will be saved if AEB can also detect cyclists and pedestrians - our most vulnerable road users.",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NHTSA-2026-2476-0023": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Avery Follett",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6247546895706427
+    },
+    {
+      "cluster_id": 9,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NHTSA-2026-2476-0016",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 327,
+      "representative_excerpt": "Too many cyclists are being hit by vehicles and the statistics are not headed in the right direction. Drivers are distracted by their phones or impatient leading to interactions with cyclists. Please retain the 2029 deadline and prioritize cyclist detection. Cyclist detection is needed to compensate for poor driver attention.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NHTSA-2026-2476-0016": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "36832",
+          "city": "Auburn",
+          "stateProvinceRegion": "AL",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Wallace Bigler",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.49142135623730954
+    },
+    {
+      "cluster_id": 7,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0018",
@@ -937,7 +1009,7 @@
       "presentation_score": 0.49142135623730954
     },
     {
-      "cluster_id": 2,
+      "cluster_id": 4,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0021",
@@ -961,6 +1033,42 @@
           "country": "United States",
           "attachmentCount": 0,
           "title": "Comment from Jerry Papania",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.49142135623730954
+    },
+    {
+      "cluster_id": 3,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NHTSA-2026-2476-0022",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 214,
+      "representative_excerpt": "Please keep the 2029 deadline and prioritize cyclist detection. Waiting longer is just going to have more people, someone\u2019s loved one, killed. More money is needed for safe cycling lanes as well. Do better for all!",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NHTSA-2026-2476-0022": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Anonymous",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1009,7 +1117,7 @@
       "presentation_score": 0.49142135623730954
     },
     {
-      "cluster_id": 8,
+      "cluster_id": 12,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0013",
@@ -1045,7 +1153,7 @@
       "presentation_score": 0.4267154738843683
     },
     {
-      "cluster_id": 10,
+      "cluster_id": 14,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0011",
@@ -1081,7 +1189,7 @@
       "presentation_score": 0.4149507680020154
     },
     {
-      "cluster_id": 12,
+      "cluster_id": 16,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NHTSA-2026-2476-0009",
@@ -1115,22 +1223,58 @@
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
       "presentation_score": 0.4090684150608389
+    },
+    {
+      "cluster_id": 5,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NHTSA-2026-2476-0020",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 77,
+      "representative_excerpt": "I ask the NHTSA to retain the 2029 deadline and prioritize cyclist detection.",
+      "representative_signal_score": -1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NHTSA-2026-2476-0020": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "81230",
+          "city": "Gunnison",
+          "stateProvinceRegion": "CO",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Theresa Hanacek",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3580880229039761
     }
   ],
   "comments_clusters_path": "data/comments/NHTSA-2026-2476.csv",
   "government_submissions_count": 0,
   "government_submissions": [],
   "comments_display_strategy": "balanced_v1",
-  "comments_first_page_count": 16,
+  "comments_first_page_count": 20,
   "comments_first_page_coverage_share": 1.0,
-  "comments_first_page_coverage_count": 17,
-  "comments_clusters_total_available": 16,
-  "comments_clusters_displayed": 16,
+  "comments_first_page_coverage_count": 21,
+  "comments_clusters_total_available": 20,
+  "comments_clusters_displayed": 20,
   "comments_first_page_high_signal_clusters": 6,
   "comments_first_page_novelty_clusters": 3,
   "comments_first_page_stance_counts": {
     "negative": 6,
-    "neutral": 10
+    "neutral": 14
   },
   "comments_first_page_unique_days": 7,
   "summary_available": false,
