@@ -9,9 +9,9 @@
   "comment_action_url": "https://www.regulations.gov/commenton/NPS-2026-0265-0001",
   "comment_action_label": "Comment",
   "comment_action_supported": true,
-  "comment_action_status_code": 403,
-  "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-16T08:07:36.181844+00:00",
+  "comment_action_status_code": null,
+  "comment_action_error": null,
+  "comment_action_checked_at": null,
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -34,10 +34,10 @@
   "comment_end_date": "2026-12-17T04:59:59Z",
   "pass_1_score": 7,
   "pass_2_score": 4,
-  "pass_3_score": 36.2,
+  "pass_3_score": 35.0625,
   "pass_1_scaled": 0.6144897670005335,
   "pass_2_scaled": 0.7976434177648377,
-  "pass_3_scaled": 0.9976025109856235,
+  "pass_3_scaled": 0.9971020451067766,
   "ranking_multiplier": 1.0,
   "combined_score": 1.0,
   "score_total": 11,
@@ -80,7 +80,7 @@
     "reasoned_explanation_completeness"
   ],
   "pass_4_primary_concern": "Castle Mountains operative language does not reliably implement the authorization and safety restrictions described in the preamble.",
-  "combined_score_pre_pass5": 0.871907223044439,
+  "combined_score_pre_pass5": 0.8716483101499293,
   "pass_5_alpha": 0.25,
   "pass_5_applicable": true,
   "pass_5_rubric_version": "pass5_structural_integrity_v1",
@@ -440,40 +440,41 @@
   "referenced_comments": [],
   "referenced_comments_count": 0,
   "referenced_comments_mentions": 0,
-  "comments_total": 1014,
-  "comments_velocity_total": 996,
-  "comments_public_total_estimate": 996,
-  "comments_fetched": 30,
-  "comments_text_hydrated": 30,
-  "comments_cached_records": 165,
-  "comments_unique_clusters": 72,
-  "comments_clustered_duplicates": 88,
+  "comments_total": 1042,
+  "comments_velocity_total": 1026,
+  "comments_public_total_estimate": 1026,
+  "comments_fetched": 28,
+  "comments_text_hydrated": 29,
+  "comments_cached_records": 193,
+  "comments_unique_clusters": 81,
+  "comments_clustered_duplicates": 107,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
-  "comments_citizen_count": 160,
+  "comments_citizen_count": 186,
   "comments_commenter_type_counts": {
-    "citizen": 160,
-    "organization_other": 5
+    "citizen": 186,
+    "organization_other": 7
   },
   "comments_submission_role_counts": {
-    "individual": 162,
-    "organization": 3
+    "individual": 189,
+    "organization": 4
   },
   "comments_submission_channel_counts": {
-    "public_portal": 162,
+    "public_portal": 190,
     "other_channel_recorded": 3
   },
-  "comments_public_count": 162,
+  "comments_public_count": 190,
   "comments_recorded_count": 3,
   "comments_agency_material_count": 0,
   "comments_unknown_channel_count": 0,
   "comments_new_cluster_count_by_day": {
-    "2026-12-14": 2,
+    "2026-12-15": 11,
+    "2026-12-14": 1,
     "2026-12-11": 5,
     "2026-12-10": 1,
     "2026-12-08": 1,
-    "2026-12-07": 10,
+    "2026-12-07": 9,
     "2026-12-04": 3,
     "2026-12-03": 3,
     "2026-12-02": 1,
@@ -487,6 +488,7 @@
     "2026-11-17": 5
   },
   "comments_high_signal_cluster_count_by_day": {
+    "2026-12-15": 4,
     "2026-12-07": 1,
     "2026-12-04": 1,
     "2026-12-03": 1,
@@ -495,47 +497,47 @@
     "2026-11-23": 1,
     "2026-11-19": 1
   },
-  "comments_novel_comment_rate": 0.4666666666666667,
-  "comments_sentiment_positive_pct": 0.03300634871516532,
-  "comments_sentiment_negative_pct": 0.5711670929170938,
-  "comments_sentiment_neutral_pct": 0.39582655836774094,
-  "comments_sentiment_net": -0.5381607442019285,
-  "comments_sentiment_sample_size": 157,
+  "comments_novel_comment_rate": 0.44559585492227977,
+  "comments_sentiment_positive_pct": 0.029313880698937048,
+  "comments_sentiment_negative_pct": 0.5851207799641069,
+  "comments_sentiment_neutral_pct": 0.38556533933695597,
+  "comments_sentiment_net": -0.5558068992651699,
+  "comments_sentiment_sample_size": 185,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 160,
+  "comments_analysis_sample_size": 188,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 160,
+  "comments_representative_selected": 188,
   "comments_representative_prior_selected": 160,
-  "comments_representative_newly_selected": 0,
-  "comments_representative_must_keep": 10,
+  "comments_representative_newly_selected": 28,
+  "comments_representative_must_keep": 12,
   "comments_representative_run_budget": 30,
   "comments_representative_overflow": false,
   "comments_representative_missing_from_archive": 0,
   "comments_representative_prior_missing": 0,
   "comments_representative_selected_by_counts": {
-    "must_keep": 10,
+    "must_keep": 12,
     "salience_rank": 1,
-    "weighted_fill": 149
+    "weighted_fill": 175
   },
-  "comments_representative_selected_by_counts_total": 160,
+  "comments_representative_selected_by_counts_total": 188,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
   "comments_bulk_last_posted_date": null,
-  "comments_api_last_seen_at": "2026-12-15T06:29:22.275387+00:00",
-  "comments_checked_at": "2026-12-15T06:29:23.143938+00:00",
+  "comments_api_last_seen_at": "2026-12-17T06:42:43.123769+00:00",
+  "comments_checked_at": "2026-12-17T06:42:44.156320+00:00",
   "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 1,
-      "count": 83,
+      "cluster_id": 6,
+      "count": 101,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0953",
-      "representative_posted_date": "2026-12-14T05:00:00Z",
-      "representative_length": 891,
-      "representative_excerpt": "For more than 110 years, the Organic Act has required that wildlife and natural resources in our parks remain unimpaired for future generations. The president cannot simply decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Catherine Olson 1795 Chalet Ct Atwater, CA 95301...",
+      "representative_comment_id": "NPS-2026-0265-1038",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 896,
+      "representative_excerpt": "For more than 110 years, the Organic Act has required that wildlife and natural resources in our parks remain unimpaired for future generations. The president cannot simply decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Vicky Hinds 39 Robins Nest Dr Hickory Creek, TX...",
       "representative_signal_score": 2,
       "representative_stance": "negative",
       "representative_submission_channel": "public_portal",
@@ -622,10 +624,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.516423005362186
+      "presentation_score": 0.5140543717969384
     },
     {
-      "cluster_id": 34,
+      "cluster_id": 43,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0047",
@@ -673,10 +675,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6156428647219998
+      "presentation_score": 0.6114179941602068
     },
     {
-      "cluster_id": 45,
+      "cluster_id": 54,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0035",
@@ -724,16 +726,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5208280499071849
+      "presentation_score": 0.5171322798744925
     },
     {
-      "cluster_id": 30,
+      "cluster_id": 9,
       "count": 2,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0052",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 4942,
-      "representative_excerpt": "Increased human presence, noise, and habitat disturbance can disrupt migration, breeding, and other natural behaviors. These concerns are particularly significant at Castle Mountains, which provides an important wildlife corridor connecting the New York and Piute Mountains and supports desert bighorn sheep and other species of concern. In an arid ecosystem...",
+      "representative_comment_id": "NPS-2026-0265-1027",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "The rule's watering-place buffer explicitly acknowledges that hunter presence \u201cspooks animals away, forcing them to avoid drinking,\u201d confirming behavioral disturbance as a real harm. The document identifies the herd but does...",
       "representative_signal_score": 3,
       "representative_stance": "negative",
       "representative_submission_channel": "public_portal",
@@ -742,22 +744,22 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0052": {
+        "NPS-2026-0265-1027": {
           "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment on FR Doc # 2026-23228",
+          "title": "Comment from Lynda Heideman",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         },
-        "NPS-2026-0265-0051": {
+        "NPS-2026-0265-0052": {
           "organization": "",
           "postedDate": "2026-11-30T05:00:00Z",
           "zip": "",
@@ -775,10 +777,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5467539758331108
+      "presentation_score": 0.595703708445921
     },
     {
-      "cluster_id": 9,
+      "cluster_id": 19,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0074",
@@ -826,10 +828,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.5426799017590368
+      "presentation_score": 0.5371322798744925
     },
     {
-      "cluster_id": 55,
+      "cluster_id": 64,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0024",
@@ -877,10 +879,61 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34971693879607385
+      "presentation_score": 0.3464179941602068
     },
     {
-      "cluster_id": 54,
+      "cluster_id": 8,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-1031",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 1185,
+      "representative_excerpt": "Decisions like this that affect visitor safety and experience, wildlife, and the natural processes on National Park and Monument land should be decided by Congress in the open, not by a presidential declaration. Please protect the integrity of our national parks and withdraw this proposal. Nancy Paricio 16775 County Road 362 Buena Vista, CO 81211...",
+      "representative_signal_score": 1,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-1031": {
+          "organization": "",
+          "postedDate": "2026-12-15T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Nancy Paricio",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "NPS-2026-0265-0070": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Frances Rogers",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4357037084459211
+    },
+    {
+      "cluster_id": 63,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0025",
@@ -928,10 +981,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.26971693879607384
+      "presentation_score": 0.2664179941602068
     },
     {
-      "cluster_id": 37,
+      "cluster_id": 7,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-1034",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 2065,
+      "representative_excerpt": "Second, I urge NPS to prepare an environmental assessment rather than rely on a categorical exclusion. The proposal lists desert tortoise, golden eagle, Swainson's hawk, Townsend's big-eared bat, and California leaf-nosed bat among the wildlife of special concern at Castle Mountains, and it describes \"numerous sensitive archeological sites\" at Craters of...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-1034": {
+          "organization": "",
+          "postedDate": "2026-12-15T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Crystal DiMiceli",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7699007438041998
+    },
+    {
+      "cluster_id": 46,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0043",
@@ -964,10 +1053,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7089898890349751
+      "presentation_score": 0.7056150295184855
     },
     {
-      "cluster_id": 8,
+      "cluster_id": 18,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0075",
@@ -1000,10 +1089,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6660269260720122
+      "presentation_score": 0.6613293152327713
     },
     {
-      "cluster_id": 19,
+      "cluster_id": 28,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0064",
@@ -1036,33 +1125,33 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6549158149609011
+      "presentation_score": 0.6506150295184856
     },
     {
-      "cluster_id": 23,
+      "cluster_id": 10,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0060",
-      "representative_posted_date": "2026-12-03T05:00:00Z",
-      "representative_length": 1325,
-      "representative_excerpt": "As I\u2019m sure you do know, hunting is permitted in over 200,000 acres of the expanded Preserve part of the Park. The original part of the Monument is decades old and is a haven for wildlife and visitors alike. If you have been there, you know that the landscape is fragile; moonlike actually. At the moment, there is plenty of Public Land that is open to all...",
+      "representative_comment_id": "NPS-2026-0265-1026",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 1650,
+      "representative_excerpt": "I would encourage the NPS to establish a documented process, in cooperation with state wildlife agencies, for periodically evaluating harvest information, wildlife population trends and relevant habitat conditions. Where state management units encompass substantially larger areas than the monuments, the evaluation should consider whether regional data...",
       "representative_signal_score": 3,
-      "representative_stance": "negative",
+      "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0060": {
+        "NPS-2026-0265-1026": {
           "organization": "",
-          "postedDate": "2026-12-03T05:00:00Z",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Diane Kahm",
+          "title": "Comment from John Mack",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1072,10 +1161,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5712121112571973
+      "presentation_score": 0.6099007438041998
     },
     {
-      "cluster_id": 64,
+      "cluster_id": 5,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-1039",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 2657,
+      "representative_excerpt": "The National Park Service proposes to open Castle Mountains National Monument (20,920 acres) and Original Craters of the Moon National Monument (roughly 54,000 acres) to hunting for the first time, cutting the standard 60-day comment period to 30 days with no completed environmental review. The strongest defect is that the NEPA section contains no...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-1039": {
+          "organization": "",
+          "postedDate": "2026-12-15T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Christopher Gagnon",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6099007438041998
+    },
+    {
+      "cluster_id": 73,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0014",
@@ -1108,10 +1233,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.5693602594053455
+      "presentation_score": 0.567043600947057
+    },
+    {
+      "cluster_id": 32,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0060",
+      "representative_posted_date": "2026-12-03T05:00:00Z",
+      "representative_length": 1325,
+      "representative_excerpt": "As I\u2019m sure you do know, hunting is permitted in over 200,000 acres of the expanded Preserve part of the Park. The original part of the Monument is decades old and is a haven for wildlife and visitors alike. If you have been there, you know that the landscape is fragile; moonlike actually. At the moment, there is plenty of Public Land that is open to all...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0060": {
+          "organization": "",
+          "postedDate": "2026-12-03T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Diane Kahm",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.567043600947057
     },
     {
       "cluster_id": 39,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0051",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 4985,
+      "representative_excerpt": "Increased human presence, noise, and habitat disturbance can disrupt migration, breeding, and other natural behaviors. These concerns are particularly significant at Castle Mountains, which provides an important wildlife corridor connecting the New York and Piute Mountains and supports desert bighorn sheep and other species of concern. In an arid ecosystem...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0051": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-23228",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5563293152327713
+    },
+    {
+      "cluster_id": 48,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0041",
@@ -1144,17 +1341,53 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5489898890349751
+      "presentation_score": 0.5456150295184855
+    },
+    {
+      "cluster_id": 3,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-1041",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 1074,
+      "representative_excerpt": "The Conservation Alliance, a coalition of businesses. A bi-partisan group of Members of Congress including Reps. Zinke (R-Montana), Simpson (R-Idaho), Vasquez (D-New Mexico) and Dingell (D-Michigan) Environment America and many other environmental organizations across the country https://environmentamerica.org/articles/why-we-shouldnt-sell-our-national...",
+      "representative_signal_score": 0,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-1041": {
+          "organization": "WhoPoo App",
+          "postedDate": "2026-12-15T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from WhoPoo App",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.4199007438041998
     },
     {
       "cluster_id": 2,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0921",
-      "representative_posted_date": "2026-12-14T05:00:00Z",
-      "representative_length": 866,
-      "representative_excerpt": "For more than 110 years, the Organic Act has required that wildlife and natural resources in our parks remain unimpaired for future generations. The president cannot simply decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Thank you....",
-      "representative_signal_score": 2,
+      "representative_comment_id": "NPS-2026-0265-1042",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 344,
+      "representative_excerpt": "The National Parks Conservation Association (NPCA), the Coalition to Protect America\u2019s National Parks (the Coalition), and the Idaho Conservation League (ICL) submit the attached comments in opposition to the National Park Service\u2019s proposed rule to allow hunting in Castle Mountains National Monument and Craters of the Moon National Monument.",
+      "representative_signal_score": 0,
       "representative_stance": "negative",
       "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
@@ -1162,172 +1395,28 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0921": {
-          "organization": "",
-          "postedDate": "2026-12-14T05:00:00Z",
+        "NPS-2026-0265-1042": {
+          "organization": "National Parks Conservation Association",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Daniel Belachew",
+          "title": "Comment from National Parks Conservation Association",
           "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5319528519979381
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.4199007438041998
     },
     {
-      "cluster_id": 6,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0240",
-      "representative_posted_date": "2026-12-10T05:00:00Z",
-      "representative_length": 670,
-      "representative_excerpt": "kg01nn7d kg01nn7d , I strongly urge you to stop the effort to open Craters of the Moon and Castle Mountains national monuments to hunting. The president cannot just decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Changes such as allowing hunting at Castle Mountains and...",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0240": {
-          "organization": "",
-          "postedDate": "2026-12-10T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Gwynna Fuller",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5171380371831233
-    },
-    {
-      "cluster_id": 7,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0076",
-      "representative_posted_date": "2026-12-08T05:00:00Z",
-      "representative_length": 3185,
-      "representative_excerpt": "12/1/2026 Regarding Proposed Rule to Allow Hunting in Craters of the Moon, Castle Mountains National Monuments - 1024-AF13 Hello, my name is Annabelle Swain. I am currently a student at Green River College in Washington state, studying Natural Resources Management. Firstly, I would like to state that in my opinion, it is a reasonably good idea to open more...",
-      "representative_signal_score": 2,
-      "representative_stance": "positive",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0076": {
-          "organization": "",
-          "postedDate": "2026-12-08T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Annabelle Swain",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5097306297757158
-    },
-    {
-      "cluster_id": 18,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0065",
-      "representative_posted_date": "2026-12-04T05:00:00Z",
-      "representative_length": 3268,
-      "representative_excerpt": "\u2022 Timing and Lack of Democratic Mandate: Advancing a precedent-reversing rule during a lame-duck period\u2014...",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0065": {
-          "organization": "",
-          "postedDate": "2026-12-04T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Yvonne Monroe",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.4949158149609011
-    },
-    {
-      "cluster_id": 25,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0058",
-      "representative_posted_date": "2026-12-01T05:00:00Z",
-      "representative_length": 3403,
-      "representative_excerpt": "Section 7.98(a) names a unit that does not exist. Codified, p. 73492: \"hunting shall be allowed in Castle Mountains National Preserve.\" The section is headed \"Sec. 7.98 Castle Mountains National Monument.\" CAMO is a national monument (Proclamation 9394, 20,920 acres). Mojave National Preserve is the separate NPS unit that surrounds it on three sides....",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0058": {
-          "organization": "",
-          "postedDate": "2026-12-01T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Warden Agent",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.48380470384978996
-    },
-    {
-      "cluster_id": 70,
+      "cluster_id": 79,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0008",
@@ -1360,10 +1449,190 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.4093602594053455
+      "presentation_score": 0.4070436009470569
     },
     {
-      "cluster_id": 31,
+      "cluster_id": 12,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0921",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 866,
+      "representative_excerpt": "For more than 110 years, the Organic Act has required that wildlife and natural resources in our parks remain unimpaired for future generations. The president cannot simply decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Thank you....",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0921": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Daniel Belachew",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5263293152327713
+    },
+    {
+      "cluster_id": 16,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0240",
+      "representative_posted_date": "2026-12-10T05:00:00Z",
+      "representative_length": 670,
+      "representative_excerpt": "kg01nn7d kg01nn7d , I strongly urge you to stop the effort to open Craters of the Moon and Castle Mountains national monuments to hunting. The president cannot just decide to allow hunting, grazing, data centers, or other consumptive or extractive activities in our national parks by Executive Order. Changes such as allowing hunting at Castle Mountains and...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0240": {
+          "organization": "",
+          "postedDate": "2026-12-10T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Gwynna Fuller",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5120436009470569
+    },
+    {
+      "cluster_id": 17,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0076",
+      "representative_posted_date": "2026-12-08T05:00:00Z",
+      "representative_length": 3185,
+      "representative_excerpt": "12/1/2026 Regarding Proposed Rule to Allow Hunting in Craters of the Moon, Castle Mountains National Monuments - 1024-AF13 Hello, my name is Annabelle Swain. I am currently a student at Green River College in Washington state, studying Natural Resources Management. Firstly, I would like to state that in my opinion, it is a reasonably good idea to open more...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0076": {
+          "organization": "",
+          "postedDate": "2026-12-08T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Annabelle Swain",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5049007438041998
+    },
+    {
+      "cluster_id": 27,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0065",
+      "representative_posted_date": "2026-12-04T05:00:00Z",
+      "representative_length": 3268,
+      "representative_excerpt": "\u2022 Timing and Lack of Democratic Mandate: Advancing a precedent-reversing rule during a lame-duck period\u2014...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0065": {
+          "organization": "",
+          "postedDate": "2026-12-04T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Yvonne Monroe",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4906150295184855
+    },
+    {
+      "cluster_id": 34,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0058",
+      "representative_posted_date": "2026-12-01T05:00:00Z",
+      "representative_length": 3403,
+      "representative_excerpt": "Section 7.98(a) names a unit that does not exist. Codified, p. 73492: \"hunting shall be allowed in Castle Mountains National Preserve.\" The section is headed \"Sec. 7.98 Castle Mountains National Monument.\" CAMO is a national monument (Proclamation 9394, 20,920 acres). Mojave National Preserve is the separate NPS unit that surrounds it on three sides....",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0058": {
+          "organization": "",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Warden Agent",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4799007438041998
+    },
+    {
+      "cluster_id": 40,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0050",
@@ -1396,46 +1665,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.48010100014608625
+      "presentation_score": 0.4763293152327712
     },
     {
-      "cluster_id": 65,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0013",
-      "representative_posted_date": "2026-11-19T05:00:00Z",
-      "representative_length": 69,
-      "representative_excerpt": "NPS-2026-0265) from the Coalition to Protect America's National Parks",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0013": {
-          "organization": "Coalition to Protect America's National Parks",
-          "postedDate": "2026-11-19T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Coalition to Protect America's National Parks",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.32936025940534547
-    },
-    {
-      "cluster_id": 51,
+      "cluster_id": 60,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0029",
@@ -1468,16 +1701,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4541750742201603
+      "presentation_score": 0.4513293152327712
     },
     {
-      "cluster_id": 4,
+      "cluster_id": 1,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0730",
-      "representative_posted_date": "2026-12-11T05:00:00Z",
-      "representative_length": 535,
-      "representative_excerpt": "The Organic Act is 110 years old and absolutely unambiguous. Opening these monuments to hunting is illegal and a betrayal of what our parks and monuments are for. The president cannot simply decide to allow consumptive or extractive activities in our national parks by Executive Order. Matthew Rerecich 10105 Hibiscus Cv Austin, TX 78739-1475...",
+      "representative_comment_id": "NPS-2026-0265-1043",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 733,
+      "representative_excerpt": "I recommend under no circumstance we allow hunting in parks, wildlife comservation areas, wildlife refuges for the following but not limited to resaons: 1. The trump and republican administrations are corrupt and incompetent, therefore this action is likely to damage the environment, wildlife, and other recreation users. 2. It is likely illegal for states...",
       "representative_signal_score": 1,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -1486,15 +1719,15 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0730": {
+        "NPS-2026-0265-1043": {
           "organization": "",
-          "postedDate": "2026-12-11T05:00:00Z",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Matthew Rerecich",
+          "title": "Comment from Joe Ragmon",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1504,10 +1737,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.440841740886827
+      "presentation_score": 0.44990074380419975
     },
     {
-      "cluster_id": 57,
+      "cluster_id": 66,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0021",
@@ -1540,10 +1773,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4393602594053455
+      "presentation_score": 0.4370436009470569
     },
     {
-      "cluster_id": 16,
+      "cluster_id": 14,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0730",
+      "representative_posted_date": "2026-12-11T05:00:00Z",
+      "representative_length": 535,
+      "representative_excerpt": "The Organic Act is 110 years old and absolutely unambiguous. Opening these monuments to hunting is illegal and a betrayal of what our parks and monuments are for. The president cannot simply decide to allow consumptive or extractive activities in our national parks by Executive Order. Matthew Rerecich 10105 Hibiscus Cv Austin, TX 78739-1475...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0730": {
+          "organization": "",
+          "postedDate": "2026-12-11T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Matthew Rerecich",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4356150295184855
+    },
+    {
+      "cluster_id": 25,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0067",
@@ -1576,10 +1845,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.42602692607201215
+      "presentation_score": 0.42132931523277123
     },
     {
-      "cluster_id": 11,
+      "cluster_id": 21,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0072",
@@ -1612,10 +1881,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.42602692607201215
+      "presentation_score": 0.42132931523277123
     },
     {
-      "cluster_id": 33,
+      "cluster_id": 42,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0048",
@@ -1648,16 +1917,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.40010100014608624
+      "presentation_score": 0.3963293152327712
     },
     {
-      "cluster_id": 5,
+      "cluster_id": 11,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0709",
-      "representative_posted_date": "2026-12-11T05:00:00Z",
-      "representative_length": 209,
-      "representative_excerpt": "Please do not open Castle Rock and Craters of the Moon to hunting. There are two million acres adjacent that are open to hunters, but these monuments protect special ecosystems that would be harmed by hunting.",
+      "representative_comment_id": "NPS-2026-0265-1016",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 260,
+      "representative_excerpt": "Please don't allow hunting in this national monuments. It is an incompatable activity with the preservation of natural resources in these areas. There is already ample area around the monuments to hunt. Hunting should remain illegal in both of these monuments.",
       "representative_signal_score": 0,
       "representative_stance": "neutral",
       "representative_submission_channel": "public_portal",
@@ -1666,15 +1935,15 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0709": {
+        "NPS-2026-0265-1016": {
           "organization": "",
-          "postedDate": "2026-12-11T05:00:00Z",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Cynthia Mitchell",
+          "title": "Comment from Kevin Krasnow",
           "withdrawn": false,
           "submissionRole": "individual",
           "submissionRoleConfidence": "low",
@@ -1684,16 +1953,16 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.36084174088682697
+      "presentation_score": 0.3699007438041998
     },
     {
-      "cluster_id": 3,
+      "cluster_id": 4,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0805",
-      "representative_posted_date": "2026-12-11T05:00:00Z",
-      "representative_length": 876,
-      "representative_excerpt": "As an individual who enjoys hiking and national parks, I do not agree that hunting should be allowed in these areas because it presents a safety risk for people visiting the park. I, for one, will be significantly less likely to visit a park with my family if there are hunters in the area. Additionally, this would impact the ecosystems in the area and put...",
+      "representative_comment_id": "NPS-2026-0265-1040",
+      "representative_posted_date": "2026-12-15T05:00:00Z",
+      "representative_length": 248,
+      "representative_excerpt": "I oppose opening these national monuments to hunting. This proposal is an example of the Trump administration\u2019s endless and shameful attacks on our public lands. There is no demonstrated need for this hunting. Monument wildlife should be protected.",
       "representative_signal_score": 0,
       "representative_stance": "negative",
       "representative_submission_channel": "public_portal",
@@ -1702,9 +1971,9 @@
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "NPS-2026-0265-0805": {
+        "NPS-2026-0265-1040": {
           "organization": "",
-          "postedDate": "2026-12-11T05:00:00Z",
+          "postedDate": "2026-12-15T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
@@ -1720,10 +1989,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.36084174088682697
+      "presentation_score": 0.3699007438041998
     },
     {
-      "cluster_id": 68,
+      "cluster_id": 77,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0010",
@@ -1756,10 +2025,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3593602594053455
+      "presentation_score": 0.3570436009470569
     },
     {
-      "cluster_id": 67,
+      "cluster_id": 76,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0011",
@@ -1792,10 +2061,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3593602594053455
+      "presentation_score": 0.3570436009470569
     },
     {
-      "cluster_id": 61,
+      "cluster_id": 70,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0017",
@@ -1828,10 +2097,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3593602594053455
+      "presentation_score": 0.3570436009470569
     },
     {
-      "cluster_id": 59,
+      "cluster_id": 68,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0019",
@@ -1864,10 +2133,82 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3593602594053455
+      "presentation_score": 0.3570436009470569
     },
     {
-      "cluster_id": 72,
+      "cluster_id": 15,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0709",
+      "representative_posted_date": "2026-12-11T05:00:00Z",
+      "representative_length": 209,
+      "representative_excerpt": "Please do not open Castle Rock and Craters of the Moon to hunting. There are two million acres adjacent that are open to hunters, but these monuments protect special ecosystems that would be harmed by hunting.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0709": {
+          "organization": "",
+          "postedDate": "2026-12-11T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Cynthia Mitchell",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3556150295184855
+    },
+    {
+      "cluster_id": 13,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0805",
+      "representative_posted_date": "2026-12-11T05:00:00Z",
+      "representative_length": 876,
+      "representative_excerpt": "As an individual who enjoys hiking and national parks, I do not agree that hunting should be allowed in these areas because it presents a safety risk for people visiting the park. I, for one, will be significantly less likely to visit a park with my family if there are hunters in the area. Additionally, this would impact the ecosystems in the area and put...",
+      "representative_signal_score": 0,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0805": {
+          "organization": "",
+          "postedDate": "2026-12-11T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment on FR Doc # 2026-23228",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3556150295184855
+    },
+    {
+      "cluster_id": 81,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0002",
@@ -1900,10 +2241,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3519528519979381
+      "presentation_score": 0.3499007438041998
     },
     {
-      "cluster_id": 17,
+      "cluster_id": 26,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0066",
@@ -1936,10 +2277,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
+      "presentation_score": 0.3413293152327712
     },
     {
-      "cluster_id": 15,
+      "cluster_id": 24,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0068",
@@ -1972,10 +2313,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
+      "presentation_score": 0.3413293152327712
     },
     {
-      "cluster_id": 14,
+      "cluster_id": 23,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0069",
@@ -2008,46 +2349,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
+      "presentation_score": 0.3413293152327712
     },
     {
-      "cluster_id": 13,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "NPS-2026-0265-0070",
-      "representative_posted_date": "2026-12-07T05:00:00Z",
-      "representative_length": 1188,
-      "representative_excerpt": "I strongly oppose the proposed regulation to expand hunting opportunities within Castle Mountains National Monument and Craters of the Moon National Monument. I believe national parks and monuments should serve as protected spaces where individuals and families can experience nature, observe wildlife in its natural habitat, and appreciate the environment...",
-      "representative_signal_score": 0,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "NPS-2026-0265-0070": {
-          "organization": "",
-          "postedDate": "2026-12-07T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Frances Rogers",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
-    },
-    {
-      "cluster_id": 12,
+      "cluster_id": 22,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0071",
@@ -2080,10 +2385,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
+      "presentation_score": 0.3413293152327712
     },
     {
-      "cluster_id": 10,
+      "cluster_id": 20,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0073",
@@ -2116,10 +2421,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.34602692607201213
+      "presentation_score": 0.3413293152327712
     },
     {
-      "cluster_id": 20,
+      "cluster_id": 29,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0063",
@@ -2152,10 +2457,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.33491581496090106
+      "presentation_score": 0.3306150295184855
     },
     {
-      "cluster_id": 22,
+      "cluster_id": 31,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0061",
@@ -2188,10 +2493,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3312121112571973
+      "presentation_score": 0.3270436009470569
     },
     {
-      "cluster_id": 21,
+      "cluster_id": 30,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0062",
@@ -2224,10 +2529,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3312121112571973
+      "presentation_score": 0.3270436009470569
     },
     {
-      "cluster_id": 24,
+      "cluster_id": 74,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "NPS-2026-0265-0013",
+      "representative_posted_date": "2026-11-19T05:00:00Z",
+      "representative_length": 69,
+      "representative_excerpt": "NPS-2026-0265) from the Coalition to Protect America's National Parks",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "NPS-2026-0265-0013": {
+          "organization": "Coalition to Protect America's National Parks",
+          "postedDate": "2026-11-19T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Coalition to Protect America's National Parks",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.32704360094705687
+    },
+    {
+      "cluster_id": 33,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0059",
@@ -2260,10 +2601,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.32750840755349364
+      "presentation_score": 0.3234721723756283
     },
     {
-      "cluster_id": 27,
+      "cluster_id": 36,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0056",
@@ -2296,10 +2637,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.32380470384978993
+      "presentation_score": 0.31990074380419975
     },
     {
-      "cluster_id": 26,
+      "cluster_id": 35,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0057",
@@ -2332,10 +2673,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.32380470384978993
+      "presentation_score": 0.31990074380419975
     },
     {
-      "cluster_id": 29,
+      "cluster_id": 38,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0053",
@@ -2368,10 +2709,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3201010001460862
+      "presentation_score": 0.3163293152327712
     },
     {
-      "cluster_id": 28,
+      "cluster_id": 37,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0054",
@@ -2404,10 +2745,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3201010001460862
+      "presentation_score": 0.3163293152327712
     },
     {
-      "cluster_id": 38,
+      "cluster_id": 47,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0042",
@@ -2440,10 +2781,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3089898890349751
+      "presentation_score": 0.30561502951848546
     },
     {
-      "cluster_id": 36,
+      "cluster_id": 45,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0045",
@@ -2476,10 +2817,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3089898890349751
+      "presentation_score": 0.30561502951848546
     },
     {
-      "cluster_id": 35,
+      "cluster_id": 44,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0046",
@@ -2512,10 +2853,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3089898890349751
+      "presentation_score": 0.30561502951848546
     },
     {
-      "cluster_id": 40,
+      "cluster_id": 49,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0040",
@@ -2548,10 +2889,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29787877792386397
+      "presentation_score": 0.2949007438041998
     },
     {
-      "cluster_id": 52,
+      "cluster_id": 61,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0027",
@@ -2584,10 +2925,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 50,
+      "cluster_id": 59,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0030",
@@ -2620,10 +2961,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 49,
+      "cluster_id": 58,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0031",
@@ -2656,10 +2997,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 48,
+      "cluster_id": 57,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0032",
@@ -2692,10 +3033,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 47,
+      "cluster_id": 56,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0033",
@@ -2728,10 +3069,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 46,
+      "cluster_id": 55,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0034",
@@ -2764,10 +3105,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 44,
+      "cluster_id": 53,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0036",
@@ -2800,10 +3141,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 43,
+      "cluster_id": 52,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0037",
@@ -2836,10 +3177,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 42,
+      "cluster_id": 51,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0038",
@@ -2872,10 +3213,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 41,
+      "cluster_id": 50,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0039",
@@ -2908,10 +3249,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.29417507422016026
+      "presentation_score": 0.29132931523277117
     },
     {
-      "cluster_id": 53,
+      "cluster_id": 62,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0026",
@@ -2944,10 +3285,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2830639631090492
+      "presentation_score": 0.2806150295184855
     },
     {
-      "cluster_id": 69,
+      "cluster_id": 78,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0009",
@@ -2980,10 +3321,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 66,
+      "cluster_id": 75,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0012",
@@ -3016,10 +3357,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 63,
+      "cluster_id": 72,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0015",
@@ -3052,10 +3393,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 62,
+      "cluster_id": 71,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0016",
@@ -3088,10 +3429,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 60,
+      "cluster_id": 69,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0018",
@@ -3124,10 +3465,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 58,
+      "cluster_id": 67,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0020",
@@ -3160,10 +3501,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 56,
+      "cluster_id": 65,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0023",
@@ -3196,10 +3537,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2793602594053455
+      "presentation_score": 0.2770436009470569
     },
     {
-      "cluster_id": 71,
+      "cluster_id": 80,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0005",
@@ -3232,10 +3573,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.27195285199793806
+      "presentation_score": 0.26990074380419976
     },
     {
-      "cluster_id": 32,
+      "cluster_id": 41,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "NPS-2026-0265-0049",
@@ -3268,7 +3609,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2401010001460862
+      "presentation_score": 0.2363293152327712
     }
   ],
   "comments_clusters_path": "data/comments/NPS-2026-0265.csv",
@@ -3276,18 +3617,18 @@
   "government_submissions": [],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.70625,
-  "comments_first_page_coverage_count": 113,
-  "comments_clusters_total_available": 72,
-  "comments_clusters_displayed": 72,
-  "comments_first_page_high_signal_clusters": 9,
-  "comments_first_page_novelty_clusters": 4,
+  "comments_first_page_coverage_share": 0.7021276595744681,
+  "comments_first_page_coverage_count": 132,
+  "comments_clusters_total_available": 81,
+  "comments_clusters_displayed": 81,
+  "comments_first_page_high_signal_clusters": 13,
+  "comments_first_page_novelty_clusters": 5,
   "comments_first_page_stance_counts": {
-    "negative": 18,
-    "neutral": 5,
+    "negative": 19,
+    "neutral": 4,
     "positive": 2
   },
-  "comments_first_page_unique_days": 13,
+  "comments_first_page_unique_days": 12,
   "summary_available": true,
   "raw_summary_available": true,
   "argument_graph_available": true,
