@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-17T06:59:10.620131+00:00",
+  "comment_action_checked_at": "2026-12-18T08:33:25.471228+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -39,50 +39,382 @@
   "pass_2_scaled": 0.5501593812969283,
   "pass_3_scaled": 0.9999999659573666,
   "ranking_multiplier": 1.0,
-  "combined_score": 0.8429498199130753,
+  "combined_score": 1.0,
   "score_total": 13,
   "pass_2_rule_type": "ECONOMIC",
   "pass_2_rule_class": "HIGH_RISK_RULEMAKING",
   "pass_2_routine_admin_score": 3,
   "pass_2_material_change_score": 8,
   "pass_2_risk_band": "likely_routine_rule",
-  "pass_4_raw": 0,
-  "pass_4_scaled": 0.0,
-  "pass_4_axes": {},
-  "pass_4_domain_means": {},
-  "pass_4_signals": [],
-  "pass_4_primary_concern": null,
-  "combined_score_pre_pass5": null,
-  "pass_5_alpha": null,
-  "pass_5_applicable": null,
-  "pass_5_rubric_version": null,
-  "pass_5_label": null,
-  "pass_5_assessment": null,
-  "pass_5_assessment_tier": null,
-  "pass_5_scaled": null,
-  "pass_5_worst_flaw_severity": null,
-  "pass_5_worst_flaw_key": null,
-  "pass_5_worst_flaw_name": null,
-  "pass_5_material_flaw_count": null,
-  "pass_5_worst_family_key": null,
-  "pass_5_worst_family_name": null,
-  "pass_5_worst_family_severity": null,
-  "pass_5_material_family_count": null,
-  "pass_5_base_defect_score": null,
-  "pass_5_scrutiny_pressure": null,
-  "pass_5_risk_pressure": null,
-  "pass_5_context_pressure": null,
-  "pass_5_scrutiny_multiplier": null,
-  "pass_5_risk_multiplier": null,
-  "pass_5_high_stakes_domain": null,
-  "pass_5_high_stakes_domain_reason": null,
-  "pass_5_red_flag": null,
-  "pass_5_red_flag_gates": [],
-  "pass_5_concise_why": null,
-  "pass_5_most_important_consequence": null,
-  "pass_5_defect_families": [],
-  "pass_5_flaws": [],
-  "pass_5_failure_modes": {},
+  "pass_4_raw": 2,
+  "pass_4_scaled": 0.24166666666666667,
+  "pass_4_axes": {
+    "statutory_authority_fit": 0,
+    "procedural_compliance_risk": 0,
+    "retroactivity_fair_notice_risk": 0,
+    "federalism_preemption_risk": 0,
+    "reasoned_explanation_completeness": 1,
+    "alternatives_analysis_adequacy": 1,
+    "cost_benefit_transparency": 1,
+    "data_quality_uncertainty_handling": 0,
+    "arbitrary_line_drawing_risk": 0,
+    "distributional_omission_risk": 1,
+    "environmental_justice_analysis_risk": 0,
+    "small_entity_impact_rfa_risk": 0,
+    "implementation_feasibility_risk": 1,
+    "enforcement_clarity_risk": 0,
+    "monitoring_and_feedback_design_quality": 2
+  },
+  "pass_4_domain_means": {
+    "L": 0.0,
+    "A": 0.6,
+    "H": 0.3333333333333333,
+    "E": 1.0
+  },
+  "pass_4_signals": [
+    "alternatives_analysis_adequacy",
+    "cost_benefit_transparency",
+    "distributional_omission_risk",
+    "implementation_feasibility_risk",
+    "monitoring_and_feedback_design_quality",
+    "reasoned_explanation_completeness"
+  ],
+  "pass_4_primary_concern": "Independent verification of essential provider networks would shift until after plans begin operation, creating a preventable access-risk window.",
+  "combined_score_pre_pass5": 0.8735067508849241,
+  "pass_5_alpha": 0.25,
+  "pass_5_applicable": true,
+  "pass_5_rubric_version": "pass5_structural_integrity_v1",
+  "pass_5_label": "\ud83d\udea9 Nuts \u00b7 Enforcement and Control Architecture",
+  "pass_5_assessment": "\ud83d\udea9 Nuts \u00b7 Enforcement and Control Architecture",
+  "pass_5_assessment_tier": "\ud83d\udea9 Nuts",
+  "pass_5_scaled": 1.0,
+  "pass_5_worst_flaw_severity": 2,
+  "pass_5_worst_flaw_key": "constraint_sequencing_capture",
+  "pass_5_worst_flaw_name": "Constraint Sequencing Capture",
+  "pass_5_material_flaw_count": 1,
+  "pass_5_worst_family_key": "enforcement_and_control_architecture",
+  "pass_5_worst_family_name": "Enforcement and Control Architecture",
+  "pass_5_worst_family_severity": 2,
+  "pass_5_material_family_count": 1,
+  "pass_5_base_defect_score": 0.624012,
+  "pass_5_scrutiny_pressure": 0.15,
+  "pass_5_risk_pressure": 0.0,
+  "pass_5_context_pressure": 0.15,
+  "pass_5_scrutiny_multiplier": 1.15,
+  "pass_5_risk_multiplier": 1.0,
+  "pass_5_high_stakes_domain": true,
+  "pass_5_high_stakes_domain_reason": "Medicare enrollment, coverage and access to clinically necessary care.",
+  "pass_5_red_flag": true,
+  "pass_5_red_flag_gates": [
+    "Accountability Capture"
+  ],
+  "pass_5_concise_why": "Network verification moves beyond enrollment and emergency enrollment approval initially depends on a single channel.",
+  "pass_5_most_important_consequence": "Beneficiaries could encounter access problems before network deficiencies are independently detected or miss a legitimate disaster enrollment opportunity.",
+  "pass_5_defect_families": [
+    {
+      "family_key": "authority_and_constitutional_fit",
+      "family_name": "Authority and Constitutional Fit",
+      "flaw_keys": [
+        "authority_substitution",
+        "statutory_inversion",
+        "accountability_inversion",
+        "self_policing_substitution"
+      ],
+      "member_count": 4,
+      "worst_severity": 0,
+      "mean_severity": 0.0,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.0
+    },
+    {
+      "family_key": "evidence_and_rationale_integrity",
+      "family_name": "Evidence and Rationale Integrity",
+      "flaw_keys": [
+        "evidence_to_intrusion_mismatch",
+        "remedy_rationale_mismatch",
+        "threat_ambiguity",
+        "impact_denial"
+      ],
+      "member_count": 4,
+      "worst_severity": 1,
+      "mean_severity": 0.25,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.156
+    },
+    {
+      "family_key": "implementation_reality",
+      "family_name": "Implementation Reality",
+      "flaw_keys": [
+        "implementation_fantasy",
+        "magic_interface_dependency",
+        "structural_coherence"
+      ],
+      "member_count": 3,
+      "worst_severity": 1,
+      "mean_severity": 0.667,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.188
+    },
+    {
+      "family_key": "safeguards_and_accountability",
+      "family_name": "Safeguards and Accountability",
+      "flaw_keys": [
+        "safeguard_absence",
+        "externality_dumping",
+        "accountability_substrate_degradation"
+      ],
+      "member_count": 3,
+      "worst_severity": 0,
+      "mean_severity": 0.0,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.0
+    },
+    {
+      "family_key": "burden_and_consequence_handling",
+      "family_name": "Burden and Consequence Handling",
+      "flaw_keys": [
+        "harm_before_review",
+        "consequence_class_ambiguity"
+      ],
+      "member_count": 2,
+      "worst_severity": 1,
+      "mean_severity": 0.5,
+      "material_flaw_count": 0,
+      "material_share": 0.0,
+      "family_score": 0.175
+    },
+    {
+      "family_key": "enforcement_and_control_architecture",
+      "family_name": "Enforcement and Control Architecture",
+      "flaw_keys": [
+        "constraint_sequencing_capture",
+        "procedural_gateway_control",
+        "ambiguity_enabled_gatekeeping",
+        "targetability_abuse_surface",
+        "suspicion_machine"
+      ],
+      "member_count": 5,
+      "worst_severity": 2,
+      "mean_severity": 0.4,
+      "material_flaw_count": 1,
+      "material_share": 0.2,
+      "family_score": 0.335
+    }
+  ],
+  "pass_5_flaws": [
+    {
+      "flaw_key": "authority_substitution",
+      "flaw_name": "Authority Substitution",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "statutory_inversion",
+      "flaw_name": "Statutory Inversion",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "accountability_inversion",
+      "flaw_name": "Accountability Inversion",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "self_policing_substitution",
+      "flaw_name": "Self-Policing Substitution",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "constraint_sequencing_capture",
+      "flaw_name": "Constraint Sequencing Capture",
+      "defect_type": "Type I",
+      "severity": 2,
+      "explanation": "CMS review follows operational launch, so enrollees may rely on attestations before independent verification.",
+      "evidence": [
+        {
+          "section": "MA network adequacy, proposed \u00a7 422.116(a)(2)",
+          "quote_or_absence": "review the provider network of an MA organization with a new or expanded service area in the first year"
+        }
+      ],
+      "comment_leverage": "Risk-based pre-launch verification."
+    },
+    {
+      "flaw_key": "evidence_to_intrusion_mismatch",
+      "flaw_name": "Evidence-to-Intrusion Mismatch",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "remedy_rationale_mismatch",
+      "flaw_name": "Remedy-Rationale Mismatch",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "Centralized disaster eligibility review addresses reported misuse, but a telephone-only initial channel may undermine access for eligible victims.",
+      "evidence": [],
+      "comment_leverage": "Provide redundant accessible approval and deadline protection."
+    },
+    {
+      "flaw_key": "implementation_fantasy",
+      "flaw_name": "Implementation Fantasy",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "magic_interface_dependency",
+      "flaw_name": "Magic Interface Dependency",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "Annual testing is concrete but does not establish continuous functioning.",
+      "evidence": [],
+      "comment_leverage": "Contingency routing and recovery tests."
+    },
+    {
+      "flaw_key": "threat_ambiguity",
+      "flaw_name": "Threat Ambiguity",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "impact_denial",
+      "flaw_name": "Impact Denial",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "targetability_abuse_surface",
+      "flaw_name": "Targetability / Abuse Surface",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "safeguard_absence",
+      "flaw_name": "Safeguard Absence",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "externality_dumping",
+      "flaw_name": "Externality Dumping",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "suspicion_machine",
+      "flaw_name": "Suspicion Machine",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "accountability_substrate_degradation",
+      "flaw_name": "Accountability Substrate Degradation",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "harm_before_review",
+      "flaw_name": "Harm Before Review",
+      "defect_type": "Type I",
+      "severity": 1,
+      "explanation": "Notice after termination can reach a beneficiary after an imminent appointment; continuity coverage mitigates this.",
+      "evidence": [],
+      "comment_leverage": "Urgent care notification and handoff."
+    },
+    {
+      "flaw_key": "procedural_gateway_control",
+      "flaw_name": "Procedural Gateway Control",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "The initial telephone approval channel creates practical access friction; the available record does not establish a mechanism for bypassing ordinary administrative review or notice-and-comment.",
+      "evidence": [],
+      "comment_leverage": "Compare alternate channels while preserving eligibility review."
+    },
+    {
+      "flaw_key": "consequence_class_ambiguity",
+      "flaw_name": "Consequence-Class Ambiguity",
+      "defect_type": "Type II",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "ambiguity_enabled_gatekeeping",
+      "flaw_name": "Ambiguity-Enabled Gatekeeping",
+      "defect_type": "Type I",
+      "severity": 0,
+      "explanation": "No distinct material defect of this type established by the available record; existing obligations, explicit design rationales and oversight remain relevant.",
+      "evidence": [],
+      "comment_leverage": "None independently identified."
+    },
+    {
+      "flaw_key": "structural_coherence",
+      "flaw_name": "Structural Coherence",
+      "defect_type": "Type II",
+      "severity": 1,
+      "explanation": "The complex state-based experiment requires robust spillover and attrition analysis; the basic rationale is explicit.",
+      "evidence": [],
+      "comment_leverage": "Pre-specify evaluation and monitoring."
+    }
+  ],
+  "pass_5_failure_modes": {
+    "incompetence_administrative_incoherence": false,
+    "instrumental_disruption": false,
+    "ambiguity_as_mechanism": false,
+    "conversion_surface": {
+      "present": false,
+      "source_surface": "",
+      "converted_surface": "",
+      "authority_used": "",
+      "new_control_point": "",
+      "affected_constraint": "",
+      "harm_before_review_pathway": ""
+    }
+  },
   "pass_2_flags": [
     "deregulatory_carveout_signal",
     "high_scope_exclusion_language"
@@ -263,8 +595,8 @@
   "comments_analysis_sample_size": 30,
   "comments_analysis_cap_per_period": 5000,
   "comments_representative_selected": 30,
-  "comments_representative_prior_selected": 0,
-  "comments_representative_newly_selected": 30,
+  "comments_representative_prior_selected": 30,
+  "comments_representative_newly_selected": 0,
   "comments_representative_must_keep": 0,
   "comments_representative_run_budget": 30,
   "comments_representative_overflow": false,
@@ -286,7 +618,7 @@
     {
       "cluster_id": 3,
       "count": 11,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "CMS-2026-3533-2901",
       "representative_posted_date": "2026-12-16T05:00:00Z",
       "representative_length": 1887,
@@ -382,7 +714,7 @@
     {
       "cluster_id": 1,
       "count": 9,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "CMS-2026-3533-2910",
       "representative_posted_date": "2026-12-16T05:00:00Z",
       "representative_length": 2246,
@@ -478,7 +810,7 @@
     {
       "cluster_id": 4,
       "count": 8,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "CMS-2026-3533-2895",
       "representative_posted_date": "2026-12-16T05:00:00Z",
       "representative_length": 2307,
@@ -574,7 +906,7 @@
     {
       "cluster_id": 5,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "CMS-2026-3533-2213",
       "representative_posted_date": "2026-12-16T05:00:00Z",
       "representative_length": 2310,
@@ -610,7 +942,7 @@
     {
       "cluster_id": 2,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "CMS-2026-3533-2909",
       "representative_posted_date": "2026-12-16T05:00:00Z",
       "representative_length": 2636,
@@ -659,10 +991,10 @@
     "negative": 5
   },
   "comments_first_page_unique_days": 1,
-  "summary_available": false,
-  "raw_summary_available": false,
-  "argument_graph_available": false,
-  "argument_graph_path": "",
+  "summary_available": true,
+  "raw_summary_available": true,
+  "argument_graph_available": true,
+  "argument_graph_path": "/data/argument_graphs/CMS-2026-3533-0005_argument_graph.svg",
   "archived_summary_only": false,
   "archive_source": null,
   "route_id": "CMS-2026-3533"

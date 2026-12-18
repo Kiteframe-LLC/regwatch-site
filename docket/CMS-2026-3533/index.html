@@ -26,9 +26,9 @@
     <section class="tabs">
       <div class="tab-list" role="tablist" aria-label="Document sections">
         <button type="button" class="tab-btn is-active" aria-controls="document-CMS-2026-3533-0005--overview" data-tab="overview" role="tab" aria-selected="true">Overview</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-CMS-2026-3533-0005--summary" data-tab="summary" role="tab" aria-selected="false" disabled>Summary</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-CMS-2026-3533-0005--analysis" data-tab="analysis" role="tab" aria-selected="false" disabled>Full Analysis</button>
-        <button type="button" class="tab-btn is-disabled" aria-controls="document-CMS-2026-3533-0005--reasoning" data-tab="reasoning" role="tab" aria-selected="false" disabled>Reasoning Graph</button>
+        <button type="button" class="tab-btn " aria-controls="document-CMS-2026-3533-0005--summary" data-tab="summary" role="tab" aria-selected="false" >Summary</button>
+        <button type="button" class="tab-btn " aria-controls="document-CMS-2026-3533-0005--analysis" data-tab="analysis" role="tab" aria-selected="false" >Full Analysis</button>
+        <button type="button" class="tab-btn " aria-controls="document-CMS-2026-3533-0005--reasoning" data-tab="reasoning" role="tab" aria-selected="false" >Reasoning Graph</button>
         <button type="button" class="tab-btn " aria-controls="document-CMS-2026-3533-0005--comments" data-tab="comments" role="tab" aria-selected="false" >Comments</button>
         <button type="button" class="tab-btn" aria-controls="document-CMS-2026-3533-0005--attachments" data-tab="attachments" role="tab" aria-selected="false">Attachments</button>
       </div>
@@ -42,20 +42,56 @@
         <p><strong>Type:</strong> Proposed Rule | <strong>Comment End:</strong> 2027-01-20T04:59:59Z</p>
         <p><strong>Scores:</strong> pass_1=11 (scaled 80%),
            pass_2=2 (scaled 55%),
-           combined=85%</p>
-        <p><strong>Pass 4:</strong> raw=0 (scaled 0%)</p>
-
-
-
+           combined=100%</p>
+        <p><strong>Pass 4:</strong> raw=2 (scaled 24%)</p>
+               <p><strong>Pass 4 Domain Means:</strong> A=0.60 | E=1.00 | H=0.33 | L=0.00</p>
+               <p><strong>Pass 4 Primary Concern:</strong> Independent verification of essential provider networks would shift until after plans begin operation, creating a preventable access-risk window.</p>
+        <h3>Structural Integrity</h3>
+    <p><strong>Pass 5 Structural Integrity:</strong> 🚩 Nuts · Enforcement and Control Architecture (scaled 100%)</p>
+    <p><strong>Why:</strong> Network verification moves beyond enrollment and emergency enrollment approval initially depends on a single channel.</p>
+    <p><strong>Worst defect:</strong> Constraint Sequencing Capture
+       2</p>
+    <p><strong>Material flaw count:</strong> 1</p>
+    <p><strong>High-stakes domain:</strong> yes - Medicare enrollment, coverage and access to clinically necessary care.</p>
+    <p><strong>Red-flag gate:</strong> Accountability Capture</p>
+    <p><strong>Most important consequence:</strong> Beneficiaries could encounter access problems before network deficiencies are independently detected or miss a legitimate disaster enrollment opportunity.</p>
+    <h4>Failure Mode Classification</h4>
+    <ul>
+    <li>incompetence / administrative incoherence: absent</li>
+    <li>instrumental disruption: absent</li>
+    <li>conversion surface: absent</li>
+    <li>ambiguity as mechanism: absent</li>
+  </ul>
+    <h4>Material Flaws</h4>
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Flaw</th>
+          <th>Severity</th>
+          <th>Explanation</th>
+          <th>Evidence</th>
+          <th>Comment leverage</th>
+        </tr>
+      </thead>
+      <tbody><tr>
+      <td>Constraint Sequencing Capture</td>
+      <td>2</td>
+      <td>CMS review follows operational launch, so enrollees may rely on attestations before independent verification.</td>
+      <td>MA network adequacy, proposed § 422.116(a)(2): review the provider network of an MA organization with a new or expanded service area in the first year</td>
+      <td>Risk-based pre-launch verification.</td>
+    </tr></tbody>
+    </table>
+  </div>
 
         <p><strong>Structural Risk:</strong> Likely Routine (Structural)</p>
         <p><strong>Pass 2 Type:</strong> ECONOMIC</p>
         <h3>Structural Flags</h3>
         <ul><li>Deregulatory carve-out signal</li><li>Frequent scope exclusion language</li></ul>
         <h3>Pass 4 Axes</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy: 1/3</li><li>arbitrary_line_drawing_risk: 0/3</li><li>cost_benefit_transparency: 1/3</li><li>data_quality_uncertainty_handling: 0/3</li><li>distributional_omission_risk: 1/3</li><li>enforcement_clarity_risk: 0/3</li><li>environmental_justice_analysis_risk: 0/3</li><li>federalism_preemption_risk: 0/3</li><li>implementation_feasibility_risk: 1/3</li><li>monitoring_and_feedback_design_quality: 2/3</li><li>procedural_compliance_risk: 0/3</li><li>reasoned_explanation_completeness: 1/3</li><li>retroactivity_fair_notice_risk: 0/3</li><li>small_entity_impact_rfa_risk: 0/3</li><li>statutory_authority_fit: 0/3</li></ul>
                <h3>Pass 4 Signals</h3>
-               <p>None</p>
+               <ul><li>alternatives_analysis_adequacy</li><li>cost_benefit_transparency</li><li>distributional_omission_risk</li><li>implementation_feasibility_risk</li><li>monitoring_and_feedback_design_quality</li><li>reasoned_explanation_completeness</li></ul>
         <h3>Rule Text Sources</h3>
         <ul><li><a href="https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23960.html" target="_blank" rel="noopener noreferrer">https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23960.html</a></li></ul>
         <h3>Referenced Documents</h3>
@@ -83,15 +119,765 @@
       </div>
 
       <div class="tab-panel markdown-body" id="document-CMS-2026-3533-0005--summary" data-panel="summary" role="tabpanel"><span id="summary"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Public Summary: CMS-2026-3533-0005</h3>
+<h4>What This Document Does</h4>
+<p>CMS proposes broad CY 2028 changes to Medicare Advantage (MA), Part D, Medicare cost plans and PACE, along with a mandatory ten-year MA Innovation Center experiment. Many marketing and communications changes would apply starting October 1, 2027. The ADVaNCE MA model is proposed for 2029–2038, with pre-implementation beginning June 2027.</p>
+<p><strong>Observed Fact:</strong> In addition to revised healthy-food supplemental benefit criteria, the proposal centralizes disaster enrollment approval, changes emergency and ambulance cost-sharing limits, alters provider termination notices and protections, revises enrollment capacity rules, requires contractual use and annual testing of the non-drug prior authorization API, and strengthens maximum fair price (MFP) administration. It would require Part B selected-drug encounter submission within 30 days and use of NDC-11 identifiers, and base out-of-network cost-sharing on no more than the MFP. Quality ratings, broker compensation and oversight, special needs plans, and network adequacy would change. PACE and other Part D technical policies are also addressed. CMS separately solicits input on possible seamless opt-out conversion from commercial or Marketplace coverage.</p>
+<p><strong>Inference:</strong> The changes could improve care coordination, reduce paperwork and gaming, and lower program spending. Their effects vary with local provider availability, plan behavior, accessibility and readiness. The opt-out enrollment concept is an open question, with potential choice and continuity implications.</p>
+<h4>Why It Matters</h4>
+<p>Core structural concern: Network verification moves beyond enrollment and emergency enrollment approval initially depends on a single channel.</p>
+<h5>Computed Scoring Summary</h5>
+<ul>
+<li><p>Pass 4 raw/scaled: 2 / 0.242</p>
+</li>
+<li><p>Pass 4 primary concern: Independent verification of essential provider networks would shift until after plans begin operation, creating a preventable access-risk window.</p>
+</li>
+<li><p>Pass 5 assessment/scaled: 🚩 Nuts · Enforcement and Control Architecture / 1.000</p>
+</li>
+<li><p>Pass 5 base defect score: 0.624</p>
+</li>
+<li><p>Pass 5 context pressure: 0.150</p>
+</li>
+<li><p>Pass 5 scrutiny/risk multipliers: 1.150 / 1.000</p>
+</li>
+<li><p>Pass 5 worst family: Enforcement and Control Architecture (enforcement_and_control_architecture)</p>
+</li>
+<li><p>Core structural concern: Network verification moves beyond enrollment and emergency enrollment approval initially depends on a single channel.</p>
+</li>
+<li><p>Procedural concern score: 3.600/10</p>
+</li>
+<li><p>Analysis score multiplier: 1.295</p>
+</li>
+<li><p><strong>Network verification — high value.</strong> Section 422.116 would retain day-one standards while moving independent assessment into the operating year. Targeted verification of scarce or high-risk providers could preserve entry flexibility and substantiate prompt-access compliance under section 1852(d). Ask for launch-day access evidence and remediation timelines before finalizing. <strong>Comment posture:</strong> alternatives push.</p>
+</li>
+<li><p><strong>Disaster enrollment — high value.</strong> CMS cites reports of eligibility misuse; central approval addresses those reports. Telephone-only access during emergencies may delay legitimate elections. Evidence of call completion, accommodation and deadline protection could support a redundant approval mechanism under the existing SEP rules. <strong>Comment posture:</strong> alternatives push.</p>
+</li>
+<li><p><strong>Provider termination — moderate value.</strong> CMS proposes five-business-day mailing and 90-day continuity coverage. Section 1852 access goals are better served if urgent treatment remains available when a provider departs. Compare notice receipt and care disruption under early and post-termination notice. <strong>Comment posture:</strong> collaborative clarification.</p>
+</li>
+</ul>
+<h4>Who Is Affected</h4>
+<p>Medicare beneficiaries, MA plans, Part D sponsors, PACE organizations, providers, brokers, manufacturers and State Medicaid agencies.</p>
+<h4>Issues Worth Commenting On (0-6)</h4>
+<ul>
+<li><strong>Verify essential networks before beneficiaries enroll.</strong> The proposed switch to first-year review can simplify entry but permits enrollment before independent verification of actual access. Rural and specialty shortages may affect care before correction. <strong>Question:</strong> Will CMS compare risk-based pre-launch checks against first-year-only review and report access outcomes?</li>
+<li><strong>Keep emergency enrollment approval accessible.</strong> Central oversight may curb misuse, but phone-only approval during disasters can disadvantage displaced people, those with disabilities and people without reliable service. <strong>Question:</strong> Will CMS provide accessible alternative channels, deadline preservation and timely escalation while retaining eligibility checks?</li>
+<li><strong>Make payment and quality changes measurable.</strong> CMS projects a $106.96 billion ten-year net payment impact from Star Ratings updates. The separate mandatory ADVaNCE test changes local ratings and bonus incentives; shifts can affect plan offerings and evaluation. <strong>Question:</strong> Will CMS publish payment sensitivity by plan type and locality, evaluation spillover methods, and early quality/access triggers?</li>
+<li><strong>Protect time-sensitive treatment during network changes.</strong> A written notice mailed after termination can arrive after an appointment. The proposed 90-day in-network cost-sharing protection helps, but provider availability still matters. <strong>Question:</strong> Will CMS preserve early notice where possible and require urgent handoffs when a provider cannot continue?</li>
+<li><strong>Make electronic authorization resilient.</strong> Mandatory FHIR use and annual tests can improve communication, but small practices face integration costs and outages can delay treatment. <strong>Question:</strong> What backup, correction and escalation process will keep urgent authorization moving when an interface fails?</li>
+</ul>
+<h4>Evidence Quotes</h4>
+<ul>
+<li><p><strong>Section:</strong> Provider termination, p. 76352</p>
+<p><strong>Quote:</strong> mails the notice within 5 business days of the termination date</p>
+</li>
+<li><p><strong>Section:</strong> Disaster/Emergency SEP, I.B.2</p>
+<p><strong>Quote:</strong> Initially, this SEP will be restricted to use through 1-800-MEDICARE only</p>
+</li>
+<li><p><strong>Section:</strong> X.C, Star Ratings impacts, p. 76542</p>
+<p><strong>Quote:</strong> 10-year net impact estimate of −$106.96 billion</p>
+</li>
+<li><p><strong>Section:</strong> Disaster/Emergency SEP, I.B.2</p>
+<p><strong>Quote:</strong> Initially, this SEP will be restricted to use through 1-800-MEDICARE only</p>
+</li>
+<li><p><strong>Section:</strong> Prior authorization API, proposed § 422.202(c)</p>
+<p><strong>Quote:</strong> bi-directionally functional, useable, and accessible</p>
+</li>
+<li><p><strong>Section:</strong> MA network adequacy, proposed § 422.116(a)(2)</p>
+<p><strong>Quote:</strong> review the provider network of an MA organization with a new or expanded service area in the first year</p>
+</li>
+<li><p><strong>Section:</strong> MA network adequacy, proposed § 422.116(a)(2)</p>
+<p><strong>Quote:</strong> review the provider network of an MA organization with a new or expanded service area in the first year</p>
+</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel markdown-body" id="document-CMS-2026-3533-0005--analysis" data-panel="analysis" role="tabpanel"><span id="analysis"></span>
-        <p>Not available for this document.</p><div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
+        <h3>Administrative Rulemaking Structural Review</h3>
+<p><strong>Document ID:</strong> <code>CMS-2026-3533-0005</code></p>
+<p><strong>Document type:</strong> <code>NPRM</code></p>
+<h4>Computed Scoring Summary</h4>
+<ul>
+<li>Pass 4 raw/scaled: 2 / 0.242</li>
+<li>Pass 4 primary concern: Independent verification of essential provider networks would shift until after plans begin operation, creating a preventable access-risk window.</li>
+<li>Pass 5 assessment/scaled: 🚩 Nuts · Enforcement and Control Architecture / 1.000</li>
+<li>Pass 5 base defect score: 0.624</li>
+<li>Pass 5 context pressure: 0.150</li>
+<li>Pass 5 scrutiny/risk multipliers: 1.150 / 1.000</li>
+<li>Pass 5 worst family: Enforcement and Control Architecture (enforcement_and_control_architecture)</li>
+<li>Core structural concern: Network verification moves beyond enrollment and emergency enrollment approval initially depends on a single channel.</li>
+<li>Procedural concern score: 3.600/10</li>
+<li>Analysis score multiplier: 1.295</li>
+</ul>
+<h3>Phase 1 — Docket Integrity Check</h3>
+<p><strong>Substantive document:</strong> Confirmed NPRM CMS-4214-P2, RIN 0938-AV88, beginning at printed page 76314. The November 25 notice proposes regulatory language and contains impact and information-collection analyses. The October CMS-4214-P and subsequent correction are separate related notices. The November 20 prepublication version corresponds to P2. No override is necessary.</p>
+<p><strong>Docket:</strong> CMS-2026-3533. Electronic comments are directed to that docket with file code CMS-4214-P2. The notice states 5 p.m. Eastern January 19, 2027; the metadata encodes 11:59:59 p.m. Eastern on that same date. Use the earlier stated notice deadline.</p>
+<p><strong>Analytical spine:</strong> Partial but substantial. Sections IX and X provide PRA and RIA, with model analysis in VIII and detailed policy and amendatory language. Some displayed numerical tables are not preserved in the flattened extract; their cell-level validation is Unknown.</p>
+<p><strong>Supporting materials:</strong> All four related items were ingested: CMS-2026-3533-0002 (October substantive P), -0003 (correction), -0001 (October prepublication version), and -0004 (November P2 prepublication version). The extracts are partial; they confirm the distinction between P and P2. No required or missing-required documents are identified in diagnostics. No further attachment is necessary for the focused findings, which rely on the published P2 proposal itself. Underlying cited research and model data have not been independently verified. No export refresh was needed.</p>
+<h3>Phase 2 — Claim-Centered Analysis</h3>
+<h4>Step 0 — Extract Agency Reasoning Claims</h4>
+<ul>
+<li><p><strong>Id:</strong> C1</p>
+<p><strong>Category:</strong> METHOD</p>
+<p><strong>Location:</strong> MA network adequacy, proposed § 422.116(a)(2)</p>
+<p><strong>Quoted Sentence:</strong> CMS would also review the provider network of an MA organization with a new or expanded service area in the first year that the MA organization is operating in a new or expanded service area.</p>
+<p><strong>Procedural Relevance:</strong> Later independent review could reduce entry barriers but creates a period of reliance on applicant attestation.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+<li><p><strong>Id:</strong> C2</p>
+<p><strong>Category:</strong> CONCLUSION</p>
+<p><strong>Location:</strong> Disaster/Emergency SEP, I.B.2</p>
+<p><strong>Quoted Sentence:</strong> This change would not limit an individual&#39;s ability to access the SEP if they are eligible but would ensure that the SEP is not being used inappropriately.</p>
+<p><strong>Procedural Relevance:</strong> Prior CMS approval depends on accessible and timely communications during disasters.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+<li><p><strong>Id:</strong> C3</p>
+<p><strong>Category:</strong> CONCLUSION</p>
+<p><strong>Location:</strong> Provider termination, p. 76352</p>
+<p><strong>Quoted Sentence:</strong> CMS expects that if an organization mails the notice within 5 business days of the termination date, it will arrive in a reasonable amount of time for enrollees to make any applicable changes or take action based on the contents of the notice.</p>
+<p><strong>Procedural Relevance:</strong> Post-termination notification shifts the timing of beneficiary awareness despite a new continuity protection.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+<li><p><strong>Id:</strong> C4</p>
+<p><strong>Category:</strong> METHOD</p>
+<p><strong>Location:</strong> Prior authorization API, proposed § 422.202(c)</p>
+<p><strong>Quoted Sentence:</strong> The purpose of this testing is to ensure that the Prior Authorization API features are bi-directionally functional, useable, and accessible for both the MA organization and the contracted provider.</p>
+<p><strong>Procedural Relevance:</strong> Annual testing may not capture failures between tests or the costs of onboarding small providers.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+<li><p><strong>Id:</strong> C5</p>
+<p><strong>Category:</strong> METHOD</p>
+<p><strong>Location:</strong> VIII.A.3, ADVaNCE MA model, p. 76448</p>
+<p><strong>Quoted Sentence:</strong> As such, we believe that requiring MA organizations with eligible plans in Mandatory States to participate would reduce the potential for self-selection bias, improve the representativeness of participating MA organizations across geographic areas, and support sufficient participation to generate meaningful results.</p>
+<p><strong>Procedural Relevance:</strong> Mandatory participation improves evaluation design but does not guarantee that correlated changes or spillovers can be attributed.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+<li><p><strong>Id:</strong> C6</p>
+<p><strong>Category:</strong> DATA</p>
+<p><strong>Location:</strong> X.C, Star Ratings impacts, p. 76542</p>
+<p><strong>Quoted Sentence:</strong> For the Star Ratings updates, the net impact is estimated to be between −$11.50 billion in 2031 and −$18.88 billion in 2037, resulting in a 10-year net impact estimate of −$106.96 billion, which equates to 1.17 percent of the Medicare payments to private health plans for the years 2028 through 2037.</p>
+<p><strong>Procedural Relevance:</strong> Large projected payment changes may affect benefits, bids, markets and quality incentives differently across plans.</p>
+<p><strong>Support Type:</strong> preamble explanation</p>
+<p><strong>Stage Assessment:</strong> Proposal-stage inference to test; agency solicits input on implementation or evaluation.</p>
+</li>
+</ul>
+<h4>Step 1 — Claim Stress Test</h4>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Assumption / negation test</th>
+<th>Counterfactual and implication</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C1</td>
+<td>Attestation plus later review preserves access while improving entry. If false, entry savings come at clinical cost.</td>
+<td>A plan launches with a missing oncology provider. A technically compliant promise cannot substitute for actual appointments. Verify high-risk specialties before launch.</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Phone approval reliably reaches all eligible disaster victims. If false, eligibility and effective access diverge.</td>
+<td>A displaced person has intermittent cellular service, disability or language barriers. A missed deadline can defeat the remedy. Preserve application timestamps and alternative channels.</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>Written notification after termination arrives in time and coverage remains actionable. If false, patients may reschedule care unnecessarily.</td>
+<td>A patient has an infusion immediately after termination or the provider refuses to continue treatment. Require prompt triage and early notice where practicable.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Annual bilateral test reflects real production readiness. If false, required electronic submission can delay care.</td>
+<td>A rural clinic changes software or a payer API is unavailable. Provide documented backup channels and incident tracking.</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>State-group assignment and mandatory participation yield enough comparable observations. If false, payment changes may be difficult to attribute.</td>
+<td>Multi-state carriers change products outside intervention states or exits alter composition. Publish spillover and attrition methods.</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>Historical rating and bid relationships predict response to fewer measures and incentive changes. If false, fiscal projections or benefit incidence shift.</td>
+<td>Marginal plans lose bonus payments and adjust supplemental benefits or exit. Test alternate behavioral responses.</td>
+</tr>
+</tbody></table>
+<h4>Step 2 — Essence of the Rule</h4>
+<p>CMS proposes broad CY 2028 changes to Medicare Advantage (MA), Part D, Medicare cost plans and PACE, along with a mandatory ten-year MA Innovation Center experiment. Many marketing and communications changes would apply starting October 1, 2027. The ADVaNCE MA model is proposed for 2029–2038, with pre-implementation beginning June 2027.</p>
+<p><strong>Observed Fact:</strong> In addition to revised healthy-food supplemental benefit criteria, the proposal centralizes disaster enrollment approval, changes emergency and ambulance cost-sharing limits, alters provider termination notices and protections, revises enrollment capacity rules, requires contractual use and annual testing of the non-drug prior authorization API, and strengthens maximum fair price (MFP) administration. It would require Part B selected-drug encounter submission within 30 days and use of NDC-11 identifiers, and base out-of-network cost-sharing on no more than the MFP. Quality ratings, broker compensation and oversight, special needs plans, and network adequacy would change. PACE and other Part D technical policies are also addressed. CMS separately solicits input on possible seamless opt-out conversion from commercial or Marketplace coverage.</p>
+<p><strong>Inference:</strong> The changes could improve care coordination, reduce paperwork and gaming, and lower program spending. Their effects vary with local provider availability, plan behavior, accessibility and readiness. The opt-out enrollment concept is an open question, with potential choice and continuity implications.</p>
+<h4>Step 3 — Agency Argument Tree</h4>
+<p><strong>Summary:</strong> Evidence of operational strain and quality incentives supports redesign; actual access at launch, emergency enrollment and heterogeneous financial effects condition the expected benefits.</p>
+<p><strong>Nodes</strong></p>
+<ul>
+<li><p><strong>Id:</strong> N1</p>
+<p><strong>Label:</strong> Medicare quality and affordability</p>
+<p><strong>Node Type:</strong> objective</p>
+<p><strong>Chain Role:</strong> objective</p>
+<p><strong>Text:</strong> CMS seeks to strengthen protection, efficiency and competition.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.A; X.A</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N2</p>
+<p><strong>Label:</strong> Access, misuse and administrative friction</p>
+<p><strong>Node Type:</strong> problem</p>
+<p><strong>Chain Role:</strong> problem</p>
+<p><strong>Text:</strong> Reports of disaster SEP misuse, premature network contracting burdens and authorization friction motivate changes.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> II, network adequacy discussion; I.B</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N3</p>
+<p><strong>Label:</strong> Program experience</p>
+<p><strong>Node Type:</strong> data</p>
+<p><strong>Chain Role:</strong> data</p>
+<p><strong>Text:</strong> Prior model evaluations, plan requests, regulatory experience and historical rating/payment data inform the proposals.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> VIII.A.3; X.C</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N4</p>
+<p><strong>Label:</strong> Operational and fiscal methods</p>
+<p><strong>Node Type:</strong> method</p>
+<p><strong>Chain Role:</strong> method</p>
+<p><strong>Text:</strong> State stratification, rating changes, annual electronic tests and actuarial projections underpin proposed changes.</p>
+<p><strong>Support Status:</strong> partially supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> VIII.D; X.C; I.B</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N5</p>
+<p><strong>Label:</strong> Design choices</p>
+<p><strong>Node Type:</strong> alternatives</p>
+<p><strong>Chain Role:</strong> alternatives</p>
+<p><strong>Text:</strong> CMS weighs geographic units and voluntary participation, plus alternative cost-sharing caps; implementation refinements are open.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> VIII.D; X, alternatives</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N6</p>
+<p><strong>Label:</strong> New enrollment and network controls</p>
+<p><strong>Node Type:</strong> mechanism</p>
+<p><strong>Chain Role:</strong> mechanism</p>
+<p><strong>Text:</strong> Use CMS prior approval for disaster SEP and shift independent network verification into first operational year.</p>
+<p><strong>Support Status:</strong> supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> I.B.2 and I.B.10</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N7</p>
+<p><strong>Label:</strong> Continuity and oversight</p>
+<p><strong>Node Type:</strong> safeguards</p>
+<p><strong>Chain Role:</strong> safeguards</p>
+<p><strong>Text:</strong> 90-day continuity period, plan accountability, annual API testing and existing corrective actions provide protections.</p>
+<p><strong>Support Status:</strong> partially supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> §§ 422.112, 422.116; VIII</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> N8</p>
+<p><strong>Label:</strong> Expected access and fiscal benefits</p>
+<p><strong>Node Type:</strong> conclusion</p>
+<p><strong>Chain Role:</strong> conclusion</p>
+<p><strong>Text:</strong> CMS anticipates improved access and substantial lower Star Ratings-related payments; impacts depend on responses.</p>
+<p><strong>Support Status:</strong> partially supported</p>
+<p><strong>Evidence</strong></p>
+<ul>
+<li><p><strong>Section:</strong> X.C; I.B</p>
+<p><strong>Source Document Id:</strong> CMS-2026-3533-0005</p>
+</li>
+</ul>
+</li>
+</ul>
+<p><strong>Edges</strong></p>
+<ul>
+<li><p><strong>From:</strong> N1</p>
+<p><strong>To:</strong> N2</p>
+<p><strong>Relationship:</strong> motivates</p>
+<p><strong>Basis:</strong> Protection and efficiency goals drive intervention.</p>
+<p><strong>Strength:</strong> strong</p>
+</li>
+<li><p><strong>From:</strong> N2</p>
+<p><strong>To:</strong> N3</p>
+<p><strong>Relationship:</strong> supported_by</p>
+<p><strong>Basis:</strong> Agency reports relevant historical evidence.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N3</p>
+<p><strong>To:</strong> N4</p>
+<p><strong>Relationship:</strong> informs</p>
+<p><strong>Basis:</strong> Past experience informs design and projections.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N4</p>
+<p><strong>To:</strong> N5</p>
+<p><strong>Relationship:</strong> informs</p>
+<p><strong>Basis:</strong> Method informs choice of mechanisms.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N5</p>
+<p><strong>To:</strong> N6</p>
+<p><strong>Relationship:</strong> selects</p>
+<p><strong>Basis:</strong> CMS chooses later network review and centralized enrollment.</p>
+<p><strong>Strength:</strong> strong</p>
+</li>
+<li><p><strong>From:</strong> N6</p>
+<p><strong>To:</strong> N7</p>
+<p><strong>Relationship:</strong> requires</p>
+<p><strong>Basis:</strong> Access depends on practical safeguards.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N4</p>
+<p><strong>To:</strong> N8</p>
+<p><strong>Relationship:</strong> projects</p>
+<p><strong>Basis:</strong> Payment projections reflect assumptions.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+<li><p><strong>From:</strong> N7</p>
+<p><strong>To:</strong> N8</p>
+<p><strong>Relationship:</strong> conditions</p>
+<p><strong>Basis:</strong> Access outcomes depend on safeguards functioning.</p>
+<p><strong>Strength:</strong> moderate</p>
+</li>
+</ul>
+<p><strong>Missing Links</strong></p>
+<ul>
+<li>Verified network access before launch under attestation pathway.</li>
+<li>Disaster-call completion, correction and deadline preservation evidence.</li>
+<li>Distribution of payment and quality changes across plans and beneficiaries.</li>
+</ul>
+<p><strong>Logical Jumps</strong></p>
+<ul>
+<li>A promise to meet standards does not establish actual provider access at enrollment.</li>
+<li>Eligibility for an exception does not establish practical access to the approval channel.</li>
+</ul>
+<h4>Step 4 — Analysis Obligations Review</h4>
+<table>
+<thead>
+<tr>
+<th>Obligation</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Data</td>
+<td>Partially satisfied. CMS cites actual administrative and model experience; numerical incidence of access failures under revised controls remains uncertain.</td>
+</tr>
+<tr>
+<td>Transparent methods</td>
+<td>Partially satisfied. State stratification and fiscal assumptions are explained; table cells are unavailable in the export and underlying model inputs are Unknown.</td>
+</tr>
+<tr>
+<td>Alternatives</td>
+<td>Substantial. Voluntary models, geographic units and ambulance/emergency cost-sharing options are considered; targeted pre-launch review and redundant disaster access merit explicit comparison.</td>
+</tr>
+<tr>
+<td>Thresholds</td>
+<td>Partial. 60% dual-eligible threshold and January 2027 measurement date give certainty, but plans near cutoff warrant sensitivity and continuity assessment.</td>
+</tr>
+<tr>
+<td>Impacts</td>
+<td>Partial. RIA and PRA analyses exist; particular attention is warranted for rural, small-provider and high-need beneficiary access.</td>
+</tr>
+<tr>
+<td>Supporting analysis</td>
+<td>Substantial preamble spine. The available record includes related notices and partial prepublication text. Underlying datasets are Unknown.</td>
+</tr>
+</tbody></table>
+<h4>Step 5 — Missing Alternatives Detector</h4>
+<p><strong>Network access:</strong> Compare universal first-year review with targeted pre-enrollment verification of high-risk specialties or markets, combined with post-launch audits. CMS reports legitimate entry and bid-timing difficulties and misuse of letters of intent. A focused checkpoint could reduce contracting burdens while testing essential access.</p>
+<p><strong>Disaster enrollment:</strong> Compare telephone-only initial approval with accessible assisted enrollment and a redundant electronic or offline mechanism. Preserve centralized eligibility review and fraud monitoring across channels.</p>
+<p><strong>Provider termination:</strong> Retain early notice when termination is reasonably certain and treatment is time-sensitive, followed by confirmation at termination. CMS explicitly asks about notice and continuity timelines; evidence on provider willingness and urgent-case handoffs would guide selection.</p>
+<p><strong>Prior authorization:</strong> Compare universal contractual use with a documented contingency route when systems fail. CMS expressly asks about small and rural provider readiness. A time-limited remediation plan could preserve incentives for interoperability while protecting clinical access.</p>
+<p><strong>Model:</strong> Mandatory participation has a stated selection-bias rationale. Consider pre-specified staged safety triggers and transparent comparison measures while retaining state-level assignment. The agency identifies several geographic alternatives and solicits evaluation feedback.</p>
+<h4>Step 6 — Technical Coherence</h4>
+<p>The FHIR-based API requirement builds on existing interoperability infrastructure. Annual bidirectional testing is a useful measurable requirement, and the plan remains responsible for delegated contracting. Actual transaction success, data mapping, accessibility, vendor integration and outage recovery between tests are distinct concerns. CMS explicitly asks about rural and small-provider infrastructure. A test record should distinguish submission acceptance from clinical approval and track timeliness and recovery.</p>
+<p>The model proposes a stratified selection process using principal components analysis of state profiles and random selection within groups. Mandatory participation reduces self-selection; comparison validity still depends on spillovers, composition, data quality and concurrent national Star Ratings changes. Shadow risk adjustment permits measurement without directly setting payment. Evaluation specifications and sensitivity results are appropriate evidence requests.</p>
+<p>The MFP encounter timing and NDC-11 requirement could shorten refund delays estimated at 14–26 months under risk-adjustment deadlines. Corrected/late encounter handling and refund reconciliation matter because a 30-day transmission target alone does not guarantee payment.</p>
+<h4>Step 7 — Legal Grounding</h4>
+<p>CMS identifies Social Security Act §§ 1852(d), 1856(b) and 1857(e) as authority for access standards and new MA contract terms, including API and continuity obligations. Section 1115A provides the stated testing authority for ADVaNCE MA; CMS applies model termination under § 512.165 and existing contract remedies and appeal rights under part 422. The proposal discusses statutory constraints on broker compensation and responds to a prior court decision. No independent determination of statutory authority or judicial outcome is made here.</p>
+<p>A question for the final explanation is how application attestation plus later review implements the statutory requirement for prompt access from the start of coverage. Mandatory model size, geographic scope, waivers and evaluation should remain tied to testing objectives and statutory quality/spending criteria. The record provides a plausible basis; ultimate legal sufficiency is Unknown.</p>
+<h4>Step 8 — Procedural Normalcy</h4>
+<p><strong>Observed Fact:</strong> The published NPRM gives an explicit 5 p.m. Eastern January 19, 2027 deadline, identifies file code CMS-4214-P2, supplies amendatory language, includes PRA and RIA analysis, and invites implementation-specific input. The docket metadata encodes a later same-day cutoff; readers should use the explicit earlier notice time. The October proposal and November correction relate to CMS-4214-P, while the selected text is CMS-4214-P2.</p>
+<p><strong>Inference:</strong> These features indicate a conventional proposal-stage process. Explicit invitations for feedback are opportunities for refinement. Table-cell availability in this extract and underlying calculation files remain Unknown. No established procedural violation follows from those limitations.</p>
+<h4>Step 9 — Failure Modes</h4>
+<ul>
+<li>Network launch attestation is inaccurate or becomes obsolete before enrollment; patients face a shortage before CMS review. Existing network standards and corrective authority help but detection timing matters.</li>
+<li>A disaster victim cannot reach the centralized telephone channel; legitimate enrollment is delayed despite eligibility. Agents may still assist, and future channels are contemplated.</li>
+<li>A patient learns of a provider termination after an imminent appointment; continuity payment protection does not ensure availability of a willing clinician.</li>
+<li>Electronic authorization fails between annual tests, leading to delayed or duplicate submissions. Documented backup and escalation would reduce risk.</li>
+<li>Reduced ratings incentives or model participation cause heterogeneous benefit changes or selective market exits, complicating evaluation and beneficiary comparisons. Measure these outcomes and implement corrective triggers.</li>
+</ul>
+<h4>Step 10 — Regulatory Incentives</h4>
+<p>Later network review may reduce expensive early contracting and improve entry; it may also weaken the immediate incentive to demonstrate adequate signed networks. Centralized SEP approval discourages improper broker/plan enrollment but adds friction for legitimate applicants. Market-based compensation with outlier review may align broker incentives, while reporting actual base and supplemental compensation helps reveal steering; examine substitution into less visible arrangements. Fewer quality measures can focus improvement effort while reducing incentives for removed measures. Diamond Ratings and localized bonus competition can reward improvement but may alter market offerings; monitor access, exits and quality dimensions. The proposed 60% dual-eligible threshold creates a discontinuity in coordination obligations, so test enrollment mix and transitions near the boundary.</p>
+<h4>Step 11 — Evidentiary Strength</h4>
+<p><strong>Strongest:</strong> The proposed requirements and timing are explicit, including application attestation, phone-based SEP approval, annual tests and 90-day continuity. These directly support the design questions. Historical VBID participation growth (144 plans in 2020 to 1,400 in 2024) and evaluation limits support the mandatory-model rationale.</p>
+<p><strong>Moderate:</strong> Reports of enrollment misuse and applicant contracting difficulty support intervention but do not alone quantify tradeoffs. CMS reports substantial Star Ratings payment projections and provides RIA methods; response uncertainty warrants sensitivity.</p>
+<p><strong>Unknown:</strong> External survey and administrative datasets, numerical table cells omitted from the extraction, actual disaster call completion, provider capacity and causal effects after implementation. No claim of proven harm or improper motive is made.</p>
+<h4>Step 12 — Administrative Record Gaps</h4>
+<p>Request reproducible network review and contracting data by geography and specialty, including pre-launch denials and observed first-year access; disaster SEP approval volumes, completion times, denials and accessibility; provider termination notice receipt, continued appointment availability and clinical urgency; API transaction success and clinical delay distributions, with small-provider onboarding costs; ratings fiscal assumptions and plan-level distribution; ADVaNCE state-selection reproducibility, spillover assumptions, quality and access triggers. The notice does include RIA, PRA, alternatives and model evaluation discussion. Unreviewed cited studies and inaccessible numerical cells are Unknown rather than confirmed absent. Record requests should focus on materials needed to test concrete agency claims.</p>
+<h4>Step 13 — Litigation Vulnerabilities</h4>
+<p>Potential reasoned-explanation issues are narrow: the connection between first-year network review and verified day-one access, and between centralized disaster approval and actual eligibility access. The agency supplies operational rationales and preserves standards; a challenge would depend on the final rationale, record and implementation. Post-termination notice includes a substantial new continuity protection and explicit solicitation. The significant projected ratings transfers warrant disclosure of assumptions and distribution, not a presumption that savings are impermissible. Model authority and waiver boundaries deserve specific explanation given the mandatory ten-year design. No established statutory or procedural defect is identified.</p>
+<h4>Step 13A — Structural Integrity / Nonsense Detector</h4>
+<p><strong>Observed Fact:</strong> CMS proposes replacing application-stage network demonstration with an attestation while reviewing networks during the first operational year. Eligibility standards are retained; corrective authority remains. <strong>Inference:</strong> Verification after launch creates a period when access failures can occur before independent assessment. This is a material sequencing concern, not evidence of intentional disruption.</p>
+<p>The Disaster SEP would initially require telephone-based approval. The agency describes reports of misuse and proposes oversight, but the channel introduces an access gateway during precisely the period when communications may be disrupted. Actual exclusion rates are Unknown. Notice timing and API changes have express safeguards and legitimate rationales; targeted implementation questions remain. Model provisions specify evaluation and termination authorities, with no evidence of an inherently incoherent or malicious mechanism.</p>
+<h3>Phase 3 — Comment Generation</h3>
+<h4>Step 14 — Commentable Sentences</h4>
+<ul>
+<li><p><strong>Claim:</strong> C1</p>
+<p><strong>Sentence:</strong> CMS would also review the provider network of an MA organization with a new or expanded service area in the first year that the MA organization is operating in a new or expanded service area.</p>
+<p><strong>Location:</strong> MA network adequacy, proposed § 422.116(a)(2)</p>
+<p><strong>Targeted Question:</strong> Will CMS verify high-risk networks before beneficiary enrollment and publish early access measures?</p>
+</li>
+<li><p><strong>Claim:</strong> C2</p>
+<p><strong>Sentence:</strong> This change would not limit an individual&#39;s ability to access the SEP if they are eligible but would ensure that the SEP is not being used inappropriately.</p>
+<p><strong>Location:</strong> Disaster/Emergency SEP, I.B.2</p>
+<p><strong>Targeted Question:</strong> What service levels, alternate routes and deadline protection will apply when calls cannot be completed?</p>
+</li>
+<li><p><strong>Claim:</strong> C3</p>
+<p><strong>Sentence:</strong> CMS expects that if an organization mails the notice within 5 business days of the termination date, it will arrive in a reasonable amount of time for enrollees to make any applicable changes or take action based on the contents of the notice.</p>
+<p><strong>Location:</strong> Provider termination, p. 76352</p>
+<p><strong>Targeted Question:</strong> Will CMS retain early direct notice for scheduled high-risk care and measure actual receipt?</p>
+</li>
+<li><p><strong>Claim:</strong> C4</p>
+<p><strong>Sentence:</strong> The purpose of this testing is to ensure that the Prior Authorization API features are bi-directionally functional, useable, and accessible for both the MA organization and the contracted provider.</p>
+<p><strong>Location:</strong> Prior authorization API, proposed § 422.202(c)</p>
+<p><strong>Targeted Question:</strong> What downtime, failed submission and urgent-care procedures will be enforceable?</p>
+</li>
+<li><p><strong>Claim:</strong> C5</p>
+<p><strong>Sentence:</strong> As such, we believe that requiring MA organizations with eligible plans in Mandatory States to participate would reduce the potential for self-selection bias, improve the representativeness of participating MA organizations across geographic areas, and support sufficient participation to generate meaningful results.</p>
+<p><strong>Location:</strong> VIII.A.3, ADVaNCE MA model, p. 76448</p>
+<p><strong>Targeted Question:</strong> Will CMS publish the assignment, analysis plan, subgroup measures and early intervention thresholds?</p>
+</li>
+<li><p><strong>Claim:</strong> C6</p>
+<p><strong>Sentence:</strong> For the Star Ratings updates, the net impact is estimated to be between −$11.50 billion in 2031 and −$18.88 billion in 2037, resulting in a 10-year net impact estimate of −$106.96 billion, which equates to 1.17 percent of the Medicare payments to private health plans for the years 2028 through 2037.</p>
+<p><strong>Location:</strong> X.C, Star Ratings impacts, p. 76542</p>
+<p><strong>Targeted Question:</strong> Will CMS disclose sensitivity and distributions by geography, plan type and beneficiary risk?</p>
+</li>
+</ul>
+<h4>Step 15 — Procedural Concern Score</h4>
+<p><strong>Score:</strong> 3.6</p>
+<p><strong>Weighted Sum:</strong> 14</p>
+<p><strong>Max Weighted Sum:</strong> 39</p>
+<p><strong>Categories</strong>
+<strong>Data Issues</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 2</p>
+<p><strong>Rationale:</strong> Need incidence and outcome evidence for practical access.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N3</li>
+</ul>
+<p><strong>Methodology Gaps</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> Model spillover and payment response sensitivity remain uncertain.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N4</li>
+<li>N8</li>
+</ul>
+<p><strong>Missing Alternatives</strong>
+<strong>Severity:</strong> 2</p>
+<p><strong>Weight:</strong> 4</p>
+<p><strong>Rationale:</strong> Targeted pre-launch verification and redundant enrollment channels are plausible refinements of major choices.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N5</li>
+<li>N6</li>
+</ul>
+<p><strong>Scope Exclusions</strong>
+<strong>Severity:</strong> 0</p>
+<p><strong>Weight:</strong> 3</p>
+<p><strong>Rationale:</strong> No demonstrated unexplained exclusion; coordination threshold is explicit.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N6</li>
+</ul>
+<p><strong>Unsupported Conclusions</strong>
+<strong>Severity:</strong> 1</p>
+<p><strong>Weight:</strong> 1</p>
+<p><strong>Rationale:</strong> Practical access assumptions need supporting evidence.</p>
+<p><strong>Linked Nodes</strong></p>
+<ul>
+<li>N7</li>
+<li>N8</li>
+</ul>
+<h4>Step 16 — Evidence Requests</h4>
+<ul>
+<li><p><strong>Id:</strong> network</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Verify essential networks before beneficiaries enroll.</p>
+<p><strong>Ask Agency To:</strong> Will CMS compare risk-based pre-launch checks against first-year-only review and report access outcomes?</p>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass5.constraint_sequencing_capture</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> disaster</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Keep emergency enrollment approval accessible.</p>
+<p><strong>Ask Agency To:</strong> Will CMS provide accessible alternative channels, deadline preservation and timely escalation while retaining eligibility checks?</p>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass5.remedy_rationale_mismatch</li>
+<li>pass4.distributional_omission_risk</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> ratings</p>
+<p><strong>Priority:</strong> high</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Make payment and quality changes measurable.</p>
+<p><strong>Ask Agency To:</strong> Will CMS publish payment sensitivity by plan type and locality, evaluation spillover methods, and early quality/access triggers?</p>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.cost_benefit_transparency</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> notice</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Protect time-sensitive treatment during network changes.</p>
+<p><strong>Ask Agency To:</strong> Will CMS preserve early notice where possible and require urgent handoffs when a provider cannot continue?</p>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.reasoned_explanation_completeness</li>
+</ul>
+</li>
+<li><p><strong>Id:</strong> api</p>
+<p><strong>Priority:</strong> moderate</p>
+<p><strong>Posture:</strong> evidence request</p>
+<p><strong>Issue:</strong> Make electronic authorization resilient.</p>
+<p><strong>Ask Agency To:</strong> What backup, correction and escalation process will keep urgent authorization moving when an interface fails?</p>
+<p><strong>Score Drivers</strong></p>
+<ul>
+<li>pass4.implementation_feasibility_risk</li>
+</ul>
+</li>
+</ul>
+<h4>Step 17 — High-Leverage Comment Angles</h4>
+<ul>
+<li><strong>Verify essential networks before beneficiaries enroll.</strong> The proposed switch to first-year review can simplify entry but permits enrollment before independent verification of actual access. Rural and specialty shortages may affect care before correction. <strong>Question:</strong> Will CMS compare risk-based pre-launch checks against first-year-only review and report access outcomes?</li>
+<li><strong>Keep emergency enrollment approval accessible.</strong> Central oversight may curb misuse, but phone-only approval during disasters can disadvantage displaced people, those with disabilities and people without reliable service. <strong>Question:</strong> Will CMS provide accessible alternative channels, deadline preservation and timely escalation while retaining eligibility checks?</li>
+<li><strong>Make payment and quality changes measurable.</strong> CMS projects a $106.96 billion ten-year net payment impact from Star Ratings updates. The separate mandatory ADVaNCE test changes local ratings and bonus incentives; shifts can affect plan offerings and evaluation. <strong>Question:</strong> Will CMS publish payment sensitivity by plan type and locality, evaluation spillover methods, and early quality/access triggers?</li>
+<li><strong>Protect time-sensitive treatment during network changes.</strong> A written notice mailed after termination can arrive after an appointment. The proposed 90-day in-network cost-sharing protection helps, but provider availability still matters. <strong>Question:</strong> Will CMS preserve early notice where possible and require urgent handoffs when a provider cannot continue?</li>
+<li><strong>Make electronic authorization resilient.</strong> Mandatory FHIR use and annual tests can improve communication, but small practices face integration costs and outages can delay treatment. <strong>Question:</strong> What backup, correction and escalation process will keep urgent authorization moving when an interface fails?</li>
+</ul>
+<h4>Step 18 — Decision Brief</h4>
+<ul>
+<li><strong>Network verification — high value.</strong> Section 422.116 would retain day-one standards while moving independent assessment into the operating year. Targeted verification of scarce or high-risk providers could preserve entry flexibility and substantiate prompt-access compliance under section 1852(d). Ask for launch-day access evidence and remediation timelines before finalizing. <strong>Comment posture:</strong> alternatives push.</li>
+<li><strong>Disaster enrollment — high value.</strong> CMS cites reports of eligibility misuse; central approval addresses those reports. Telephone-only access during emergencies may delay legitimate elections. Evidence of call completion, accommodation and deadline protection could support a redundant approval mechanism under the existing SEP rules. <strong>Comment posture:</strong> alternatives push.</li>
+<li><strong>Provider termination — moderate value.</strong> CMS proposes five-business-day mailing and 90-day continuity coverage. Section 1852 access goals are better served if urgent treatment remains available when a provider departs. Compare notice receipt and care disruption under early and post-termination notice. <strong>Comment posture:</strong> collaborative clarification.</li>
+</ul>
+<div class="ai-disclaimer"><strong>AI-generated summary:</strong> This material is produced by automated analysis and may be incomplete or wrong. It is informational only, not legal advice. Verify key claims against the source record and use independent judgment before commenting.</div>
       </div>
 
       <div class="tab-panel reasoning-panel" id="document-CMS-2026-3533-0005--reasoning" data-panel="reasoning" role="tabpanel"><span id="reasoning"></span>
-        <p>No agency reasoning graph is available for this document.</p>
+        <div class="argument-graph-shell" tabindex="0" aria-label="Agency reasoning graph scroll area">
+    <div class="argument-graph-canvas"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 13.1.2 (20250808.2320)
+ -->
+<!-- Title: AgencyReasoningGraph Pages: 1 -->
+<svg width="1591pt" height="159pt"
+ viewBox="0.00 0.00 1591.00 159.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="CMS-2026-3533-0005--graph-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 155)">
+<title>AgencyReasoningGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-155 1587.39,-155 1587.39,4 -4,4"/>
+<text xml:space="preserve" text-anchor="middle" x="791.69" y="-129.9" font-family="Arial" font-size="18.00">CMS&#45;2026&#45;3533&#45;0005: Agency Reasoning Graph</text>
+<g id="CMS-2026-3533-0005--graph-clust1" class="cluster">
+<title>cluster_objective</title>
+<path fill="none" stroke="#b6d7a8" d="M20,-13C20,-13 166.02,-13 166.02,-13 172.02,-13 178.02,-19 178.02,-25 178.02,-25 178.02,-82 178.02,-82 178.02,-88 172.02,-94 166.02,-94 166.02,-94 20,-94 20,-94 14,-94 8,-88 8,-82 8,-82 8,-25 8,-25 8,-19 14,-13 20,-13"/>
+<text xml:space="preserve" text-anchor="middle" x="93.01" y="-72.9" font-family="Arial" font-size="18.00">objective</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust2" class="cluster">
+<title>cluster_alternatives</title>
+<path fill="none" stroke="#999999" d="M882.83,-27C882.83,-27 965.58,-27 965.58,-27 971.58,-27 977.58,-33 977.58,-39 977.58,-39 977.58,-96 977.58,-96 977.58,-102 971.58,-108 965.58,-108 965.58,-108 882.83,-108 882.83,-108 876.83,-108 870.83,-102 870.83,-96 870.83,-96 870.83,-39 870.83,-39 870.83,-33 876.83,-27 882.83,-27"/>
+<text xml:space="preserve" text-anchor="middle" x="924.2" y="-86.9" font-family="Arial" font-size="18.00">alternatives</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust3" class="cluster">
+<title>cluster_conclusion</title>
+<path fill="none" stroke="#999999" d="M1439.12,-8C1439.12,-8 1563.39,-8 1563.39,-8 1569.39,-8 1575.39,-14 1575.39,-20 1575.39,-20 1575.39,-85 1575.39,-85 1575.39,-91 1569.39,-97 1563.39,-97 1563.39,-97 1439.12,-97 1439.12,-97 1433.12,-97 1427.12,-91 1427.12,-85 1427.12,-85 1427.12,-20 1427.12,-20 1427.12,-14 1433.12,-8 1439.12,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="1501.25" y="-75.9" font-family="Arial" font-size="18.00">conclusion</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust4" class="cluster">
+<title>cluster_data</title>
+<path fill="none" stroke="#999999" d="M505.79,-13C505.79,-13 596.31,-13 596.31,-13 602.31,-13 608.31,-19 608.31,-25 608.31,-25 608.31,-82 608.31,-82 608.31,-88 602.31,-94 596.31,-94 596.31,-94 505.79,-94 505.79,-94 499.79,-94 493.79,-88 493.79,-82 493.79,-82 493.79,-25 493.79,-25 493.79,-19 499.79,-13 505.79,-13"/>
+<text xml:space="preserve" text-anchor="middle" x="551.05" y="-72.9" font-family="Arial" font-size="18.00">data</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust5" class="cluster">
+<title>cluster_mechanism</title>
+<path fill="none" stroke="#999999" d="M1038.08,-25C1038.08,-25 1166.1,-25 1166.1,-25 1172.1,-25 1178.1,-31 1178.1,-37 1178.1,-37 1178.1,-102 1178.1,-102 1178.1,-108 1172.1,-114 1166.1,-114 1166.1,-114 1038.08,-114 1038.08,-114 1032.08,-114 1026.08,-108 1026.08,-102 1026.08,-102 1026.08,-37 1026.08,-37 1026.08,-31 1032.08,-25 1038.08,-25"/>
+<text xml:space="preserve" text-anchor="middle" x="1102.09" y="-92.9" font-family="Arial" font-size="18.00">mechanism</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust6" class="cluster">
+<title>cluster_method</title>
+<path fill="none" stroke="#999999" d="M670.31,-13C670.31,-13 808.83,-13 808.83,-13 814.83,-13 820.83,-19 820.83,-25 820.83,-25 820.83,-82 820.83,-82 820.83,-88 814.83,-94 808.83,-94 808.83,-94 670.31,-94 670.31,-94 664.31,-94 658.31,-88 658.31,-82 658.31,-82 658.31,-25 658.31,-25 658.31,-19 664.31,-13 670.31,-13"/>
+<text xml:space="preserve" text-anchor="middle" x="739.57" y="-72.9" font-family="Arial" font-size="18.00">method</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust7" class="cluster">
+<title>cluster_problem</title>
+<path fill="none" stroke="#999999" d="M249.02,-9C249.02,-9 405.54,-9 405.54,-9 411.54,-9 417.54,-15 417.54,-21 417.54,-21 417.54,-86 417.54,-86 417.54,-92 411.54,-98 405.54,-98 405.54,-98 249.02,-98 249.02,-98 243.02,-98 237.02,-92 237.02,-86 237.02,-86 237.02,-21 237.02,-21 237.02,-15 243.02,-9 249.02,-9"/>
+<text xml:space="preserve" text-anchor="middle" x="327.28" y="-76.9" font-family="Arial" font-size="18.00">problem</text>
+</g>
+<g id="CMS-2026-3533-0005--graph-clust8" class="cluster">
+<title>cluster_safeguards</title>
+<path fill="none" stroke="#999999" d="M1243.85,-27C1243.85,-27 1353.12,-27 1353.12,-27 1359.12,-27 1365.12,-33 1365.12,-39 1365.12,-39 1365.12,-96 1365.12,-96 1365.12,-102 1359.12,-108 1353.12,-108 1353.12,-108 1243.85,-108 1243.85,-108 1237.85,-108 1231.85,-102 1231.85,-96 1231.85,-96 1231.85,-39 1231.85,-39 1231.85,-33 1237.85,-27 1243.85,-27"/>
+<text xml:space="preserve" text-anchor="middle" x="1298.48" y="-86.9" font-family="Arial" font-size="18.00">safeguards</text>
+</g>
+<!-- N1 -->
+<g id="CMS-2026-3533-0005--graph-node1" class="node">
+<title>N1</title>
+<path fill="#eeeeee" stroke="black" d="M158.02,-57C158.02,-57 28,-57 28,-57 22,-57 16,-51 16,-45 16,-45 16,-33 16,-33 16,-27 22,-21 28,-21 28,-21 158.02,-21 158.02,-21 164.02,-21 170.02,-27 170.02,-33 170.02,-33 170.02,-45 170.02,-45 170.02,-51 164.02,-57 158.02,-57"/>
+<text xml:space="preserve" text-anchor="middle" x="93.01" y="-41.5" font-family="Arial" font-size="10.00">Objective</text>
+<text xml:space="preserve" text-anchor="middle" x="93.01" y="-29.5" font-family="Arial" font-size="10.00">Medicare quality and affordability</text>
+</g>
+<!-- N2 -->
+<g id="CMS-2026-3533-0005--graph-node7" class="node">
+<title>N2</title>
+<path fill="#eeeeee" stroke="black" d="M397.54,-60.6C397.54,-60.6 257.02,-60.6 257.02,-60.6 251.02,-60.6 245.02,-54.6 245.02,-48.6 245.02,-48.6 245.02,-29.4 245.02,-29.4 245.02,-23.4 251.02,-17.4 257.02,-17.4 257.02,-17.4 397.54,-17.4 397.54,-17.4 403.54,-17.4 409.54,-23.4 409.54,-29.4 409.54,-29.4 409.54,-48.6 409.54,-48.6 409.54,-54.6 403.54,-60.6 397.54,-60.6"/>
+<text xml:space="preserve" text-anchor="middle" x="327.28" y="-47.5" font-family="Arial" font-size="10.00">Problem</text>
+<text xml:space="preserve" text-anchor="middle" x="327.28" y="-35.5" font-family="Arial" font-size="10.00">Access, misuse and administrative</text>
+<text xml:space="preserve" text-anchor="middle" x="327.28" y="-23.5" font-family="Arial" font-size="10.00">friction</text>
+</g>
+<!-- N1&#45;&gt;N2 -->
+<g id="CMS-2026-3533-0005--graph-edge1" class="edge">
+<title>N1&#45;&gt;N2</title>
+<path fill="none" stroke="#555555" d="M170.39,-39C191.49,-39 214.59,-39 236.38,-39"/>
+<polygon fill="#555555" stroke="#555555" points="236.15,-41.45 243.15,-39 236.15,-36.55 236.15,-41.45"/>
+<text xml:space="preserve" text-anchor="middle" x="207.52" y="-40.95" font-family="Arial" font-size="9.00">motivates</text>
+</g>
+<!-- N5 -->
+<g id="CMS-2026-3533-0005--graph-node2" class="node">
+<title>N5</title>
+<path fill="#eeeeee" stroke="black" d="M951.21,-71C951.21,-71 896.19,-71 896.19,-71 890.19,-71 884.19,-65 884.19,-59 884.19,-59 884.19,-47 884.19,-47 884.19,-41 890.19,-35 896.19,-35 896.19,-35 951.21,-35 951.21,-35 957.21,-35 963.21,-41 963.21,-47 963.21,-47 963.21,-59 963.21,-59 963.21,-65 957.21,-71 951.21,-71"/>
+<text xml:space="preserve" text-anchor="middle" x="923.7" y="-55.5" font-family="Arial" font-size="10.00">Alternatives</text>
+<text xml:space="preserve" text-anchor="middle" x="923.7" y="-43.5" font-family="Arial" font-size="10.00">Design choices</text>
+</g>
+<!-- N6 -->
+<g id="CMS-2026-3533-0005--graph-node5" class="node">
+<title>N6</title>
+<path fill="#eeeeee" stroke="black" d="M1158.1,-76.6C1158.1,-76.6 1046.08,-76.6 1046.08,-76.6 1040.08,-76.6 1034.08,-70.6 1034.08,-64.6 1034.08,-64.6 1034.08,-45.4 1034.08,-45.4 1034.08,-39.4 1040.08,-33.4 1046.08,-33.4 1046.08,-33.4 1158.1,-33.4 1158.1,-33.4 1164.1,-33.4 1170.1,-39.4 1170.1,-45.4 1170.1,-45.4 1170.1,-64.6 1170.1,-64.6 1170.1,-70.6 1164.1,-76.6 1158.1,-76.6"/>
+<text xml:space="preserve" text-anchor="middle" x="1102.09" y="-63.5" font-family="Arial" font-size="10.00">Mechanism</text>
+<text xml:space="preserve" text-anchor="middle" x="1102.09" y="-51.5" font-family="Arial" font-size="10.00">New enrollment and network</text>
+<text xml:space="preserve" text-anchor="middle" x="1102.09" y="-39.5" font-family="Arial" font-size="10.00">controls</text>
+</g>
+<!-- N5&#45;&gt;N6 -->
+<g id="CMS-2026-3533-0005--graph-edge5" class="edge">
+<title>N5&#45;&gt;N6</title>
+<path fill="none" stroke="#555555" d="M963.41,-53.44C981.59,-53.64 1003.91,-53.9 1025.24,-54.14"/>
+<polygon fill="#555555" stroke="#555555" points="1025.13,-56.59 1032.16,-54.22 1025.19,-51.69 1025.13,-56.59"/>
+<text xml:space="preserve" text-anchor="middle" x="1001.83" y="-55.95" font-family="Arial" font-size="9.00">selects</text>
+</g>
+<!-- N8 -->
+<g id="CMS-2026-3533-0005--graph-node3" class="node">
+<title>N8</title>
+<path fill="#eeeeee" stroke="black" d="M1555.39,-59.6C1555.39,-59.6 1447.12,-59.6 1447.12,-59.6 1441.12,-59.6 1435.12,-53.6 1435.12,-47.6 1435.12,-47.6 1435.12,-28.4 1435.12,-28.4 1435.12,-22.4 1441.12,-16.4 1447.12,-16.4 1447.12,-16.4 1555.39,-16.4 1555.39,-16.4 1561.39,-16.4 1567.39,-22.4 1567.39,-28.4 1567.39,-28.4 1567.39,-47.6 1567.39,-47.6 1567.39,-53.6 1561.39,-59.6 1555.39,-59.6"/>
+<text xml:space="preserve" text-anchor="middle" x="1501.25" y="-46.5" font-family="Arial" font-size="10.00">Conclusion</text>
+<text xml:space="preserve" text-anchor="middle" x="1501.25" y="-34.5" font-family="Arial" font-size="10.00">Expected access and fiscal</text>
+<text xml:space="preserve" text-anchor="middle" x="1501.25" y="-22.5" font-family="Arial" font-size="10.00">benefits</text>
+</g>
+<!-- N3 -->
+<g id="CMS-2026-3533-0005--graph-node4" class="node">
+<title>N3</title>
+<path fill="#eeeeee" stroke="black" d="M588.31,-57C588.31,-57 513.79,-57 513.79,-57 507.79,-57 501.79,-51 501.79,-45 501.79,-45 501.79,-33 501.79,-33 501.79,-27 507.79,-21 513.79,-21 513.79,-21 588.31,-21 588.31,-21 594.31,-21 600.31,-27 600.31,-33 600.31,-33 600.31,-45 600.31,-45 600.31,-51 594.31,-57 588.31,-57"/>
+<text xml:space="preserve" text-anchor="middle" x="551.05" y="-41.5" font-family="Arial" font-size="10.00">Data</text>
+<text xml:space="preserve" text-anchor="middle" x="551.05" y="-29.5" font-family="Arial" font-size="10.00">Program experience</text>
+</g>
+<!-- N4 -->
+<g id="CMS-2026-3533-0005--graph-node6" class="node">
+<title>N4</title>
+<path fill="#d9d2e9" stroke="black" d="M800.83,-57C800.83,-57 678.31,-57 678.31,-57 672.31,-57 666.31,-51 666.31,-45 666.31,-45 666.31,-33 666.31,-33 666.31,-27 672.31,-21 678.31,-21 678.31,-21 800.83,-21 800.83,-21 806.83,-21 812.83,-27 812.83,-33 812.83,-33 812.83,-45 812.83,-45 812.83,-51 806.83,-57 800.83,-57"/>
+<text xml:space="preserve" text-anchor="middle" x="739.57" y="-41.5" font-family="Arial" font-size="10.00">Method</text>
+<text xml:space="preserve" text-anchor="middle" x="739.57" y="-29.5" font-family="Arial" font-size="10.00">Operational and fiscal methods</text>
+</g>
+<!-- N3&#45;&gt;N4 -->
+<g id="CMS-2026-3533-0005--graph-edge3" class="edge">
+<title>N3&#45;&gt;N4</title>
+<path fill="none" stroke="#555555" d="M600.57,-39C618.04,-39 638.26,-39 657.74,-39"/>
+<polygon fill="#555555" stroke="#555555" points="657.52,-41.45 664.52,-39 657.52,-36.55 657.52,-41.45"/>
+<text xml:space="preserve" text-anchor="middle" x="633.31" y="-40.95" font-family="Arial" font-size="9.00">informs</text>
+</g>
+<!-- N7 -->
+<g id="CMS-2026-3533-0005--graph-node8" class="node">
+<title>N7</title>
+<path fill="#eeeeee" stroke="black" d="M1345.12,-71C1345.12,-71 1251.85,-71 1251.85,-71 1245.85,-71 1239.85,-65 1239.85,-59 1239.85,-59 1239.85,-47 1239.85,-47 1239.85,-41 1245.85,-35 1251.85,-35 1251.85,-35 1345.12,-35 1345.12,-35 1351.12,-35 1357.12,-41 1357.12,-47 1357.12,-47 1357.12,-59 1357.12,-59 1357.12,-65 1351.12,-71 1345.12,-71"/>
+<text xml:space="preserve" text-anchor="middle" x="1298.48" y="-55.5" font-family="Arial" font-size="10.00">Safeguards</text>
+<text xml:space="preserve" text-anchor="middle" x="1298.48" y="-43.5" font-family="Arial" font-size="10.00">Continuity and oversight</text>
+</g>
+<!-- N6&#45;&gt;N7 -->
+<g id="CMS-2026-3533-0005--graph-edge6" class="edge">
+<title>N6&#45;&gt;N7</title>
+<path fill="none" stroke="#555555" d="M1170.53,-54.31C1190.2,-54.1 1211.67,-53.88 1231.27,-53.68"/>
+<polygon fill="#555555" stroke="#555555" points="1231.05,-56.13 1238.03,-53.61 1231,-51.23 1231.05,-56.13"/>
+<text xml:space="preserve" text-anchor="middle" x="1204.97" y="-56.07" font-family="Arial" font-size="9.00">requires</text>
+</g>
+<!-- N4&#45;&gt;N5 -->
+<g id="CMS-2026-3533-0005--graph-edge4" class="edge">
+<title>N4&#45;&gt;N5</title>
+<path fill="none" stroke="#555555" d="M813.08,-44.57C834.07,-46.19 856.43,-47.91 875.45,-49.37"/>
+<polygon fill="#555555" stroke="#555555" points="875.26,-51.81 882.43,-49.9 875.64,-46.92 875.26,-51.81"/>
+<text xml:space="preserve" text-anchor="middle" x="845.83" y="-50.02" font-family="Arial" font-size="9.00">informs</text>
+</g>
+<!-- N4&#45;&gt;N8 -->
+<g id="CMS-2026-3533-0005--graph-edge7" class="edge">
+<title>N4&#45;&gt;N8</title>
+<path fill="none" stroke="#555555" d="M807.05,-20.51C841.32,-12.53 883.94,-5 922.7,-5 922.7,-5 922.7,-5 1299.48,-5 1342.03,-5 1388.98,-12.3 1426.77,-20.04"/>
+<polygon fill="#555555" stroke="#555555" points="1425.86,-22.35 1433.21,-21.38 1426.86,-17.55 1425.86,-22.35"/>
+<text xml:space="preserve" text-anchor="middle" x="1102.09" y="-6.95" font-family="Arial" font-size="9.00">projects</text>
+</g>
+<!-- N2&#45;&gt;N3 -->
+<g id="CMS-2026-3533-0005--graph-edge2" class="edge">
+<title>N2&#45;&gt;N3</title>
+<path fill="none" stroke="#555555" d="M409.91,-39C437.54,-39 467.78,-39 493.07,-39"/>
+<polygon fill="#555555" stroke="#555555" points="492.94,-41.45 499.94,-39 492.94,-36.55 492.94,-41.45"/>
+<text xml:space="preserve" text-anchor="middle" x="455.66" y="-40.95" font-family="Arial" font-size="9.00">supported_by</text>
+</g>
+<!-- N7&#45;&gt;N8 -->
+<g id="CMS-2026-3533-0005--graph-edge8" class="edge">
+<title>N7&#45;&gt;N8</title>
+<path fill="none" stroke="#555555" d="M1357.56,-48.66C1379.11,-47.05 1403.86,-45.2 1426.62,-43.5"/>
+<polygon fill="#555555" stroke="#555555" points="1426.6,-45.96 1433.4,-43 1426.24,-41.07 1426.6,-45.96"/>
+<text xml:space="preserve" text-anchor="middle" x="1396.12" y="-49.23" font-family="Arial" font-size="9.00">conditions</text>
+</g>
+</g>
+</svg>
+</div>
+  </div>
+  <p class="graph-caption">Generated from the canonical report handoff's structured argument tree.</p>
       </div>
 
       <div class="tab-panel" id="document-CMS-2026-3533-0005--comments" data-panel="comments" role="tabpanel"><span id="comments"></span>
@@ -124,7 +910,7 @@
         </div>
         <p><strong>Freshness (ET):</strong> bulk snapshot n/a | API last seen Dec 17, 2026, 1:45 AM ET</p>
         <p><strong>Sampling basis:</strong> Representative sample
-      | <strong>Representative:</strong> 30 selected (0 prior, 30 new)
+      | <strong>Representative:</strong> 30 selected (30 prior, 0 new)
       | <strong>Cap:</strong> 5K/period
       | <strong>Sample size:</strong> 30
       | <strong>Must-keep:</strong> 0
@@ -256,7 +1042,7 @@
       </div>
     </section>
 
-    <script type="application/json" class="comment-data">[{"cluster_id":3,"count":11,"page_count":1,"representative_comment_id":"CMS-2026-3533-2901","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":1887,"representative_excerpt":"The rule's automatic enrollment provision would hand the healthiest and cheapest cohort of new beneficiaries — people just turning 65 — directly to insurers like UnitedHealthcare, Aetna, Elevance, and Centene without the marketing costs or broker commissions those companies normally pay to win them, converting Medicare's trust funds into a captive revenue...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"other_channel_recorded","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2165":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2167":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2172":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2189":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2192":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.8006074010954612},{"cluster_id":1,"count":9,"page_count":1,"representative_comment_id":"CMS-2026-3533-2910","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2246,"representative_excerpt":"Medicare Advantage plans are notorious for delaying and denying care that traditional Medicare covers — nearly 99 percent of enrollees are in MA plans that use prior authorization. Insurers received nearly 53 million prior authorization requests in 2024 and denied 4.1 million of them, while traditional Medicare received barely 625,000. Automatic enrollment...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2177":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2180":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2200":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2207":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2219":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6561470938891377},{"cluster_id":4,"count":8,"page_count":1,"representative_comment_id":"CMS-2026-3533-2895","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2307,"representative_excerpt":"It should require informed, affirmative consent.We have tried this before, and it failed. Under \"seamless conversion,\" insurers switched more than 15,000 seniors into Medicare Advantage plans they did not knowingly choose, using notices advocates said were easy to miss in the pile of mail new retirees receive. CMS itself stopped approving new seamless...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2169":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2178":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2183":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2187":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2209":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6510071430795097},{"cluster_id":5,"count":1,"page_count":1,"representative_comment_id":"CMS-2026-3533-2213","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2310,"representative_excerpt":"The rule's automatic enrollment provision would hand the healthiest and cheapest cohort of new beneficiaries — people just turning 65 — directly to insurers like UnitedHealthcare, Aetna, Elevance, and Centene without the marketing costs or broker commissions those companies normally pay to win them, converting Medicare's trust funds into a captive revenue...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"other_channel_recorded","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2213":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.8103022689155527},{"cluster_id":2,"count":1,"page_count":1,"representative_comment_id":"CMS-2026-3533-2909","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2636,"representative_excerpt":"DO NOT ALLOW IT TO PROCEED!We have tried this before, and it failed. Under \"seamless conversion,\" insurers switched more than 15,000 seniors into Medicare Advantage plans they did not knowingly choose, using notices advocates said were easy to miss in the pile of mail new retirees receive. CMS itself stopped approving new seamless conversions in 2016...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2909":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6769689355822193}]</script></article>
+    <script type="application/json" class="comment-data">[{"cluster_id":3,"count":11,"page_count":0,"representative_comment_id":"CMS-2026-3533-2901","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":1887,"representative_excerpt":"The rule's automatic enrollment provision would hand the healthiest and cheapest cohort of new beneficiaries — people just turning 65 — directly to insurers like UnitedHealthcare, Aetna, Elevance, and Centene without the marketing costs or broker commissions those companies normally pay to win them, converting Medicare's trust funds into a captive revenue...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"other_channel_recorded","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2165":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2167":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2172":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2189":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"},"CMS-2026-3533-2192":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.8006074010954612},{"cluster_id":1,"count":9,"page_count":0,"representative_comment_id":"CMS-2026-3533-2910","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2246,"representative_excerpt":"Medicare Advantage plans are notorious for delaying and denying care that traditional Medicare covers — nearly 99 percent of enrollees are in MA plans that use prior authorization. Insurers received nearly 53 million prior authorization requests in 2024 and denied 4.1 million of them, while traditional Medicare received barely 625,000. Automatic enrollment...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2177":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2180":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2200":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2207":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2219":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6561470938891377},{"cluster_id":4,"count":8,"page_count":0,"representative_comment_id":"CMS-2026-3533-2895","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2307,"representative_excerpt":"It should require informed, affirmative consent.We have tried this before, and it failed. Under \"seamless conversion,\" insurers switched more than 15,000 seniors into Medicare Advantage plans they did not knowingly choose, using notices advocates said were easy to miss in the pile of mail new retirees receive. CMS itself stopped approving new seamless...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2169":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2178":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2183":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2187":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"},"CMS-2026-3533-2209":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6510071430795097},{"cluster_id":5,"count":1,"page_count":0,"representative_comment_id":"CMS-2026-3533-2213","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2310,"representative_excerpt":"The rule's automatic enrollment provision would hand the healthiest and cheapest cohort of new beneficiaries — people just turning 65 — directly to insurers like UnitedHealthcare, Aetna, Elevance, and Centene without the marketing costs or broker commissions those companies normally pay to win them, converting Medicare's trust funds into a captive revenue...","representative_signal_score":3,"representative_stance":"negative","representative_submission_channel":"other_channel_recorded","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2213":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"other_channel_recorded","submissionChannelConfidence":"high"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.8103022689155527},{"cluster_id":2,"count":1,"page_count":0,"representative_comment_id":"CMS-2026-3533-2909","representative_posted_date":"2026-12-16T05:00:00Z","representative_length":2636,"representative_excerpt":"DO NOT ALLOW IT TO PROCEED!We have tried this before, and it failed. Under \"seamless conversion,\" insurers switched more than 15,000 seniors into Medicare Advantage plans they did not knowingly choose, using notices advocates said were easy to miss in the pile of mail new retirees receive. CMS itself stopped approving new seamless conversions in 2016...","representative_signal_score":2,"representative_stance":"negative","representative_submission_channel":"public_portal","representative_lexical_stance":"","representative_library_stance":"","representative_sentiment_conflict":false,"representative_sentiment_method":"","submissions":{"CMS-2026-3533-2909":{"organization":"","postedDate":"2026-12-16T05:00:00Z","zip":"","city":"","stateProvinceRegion":"","country":"","attachmentCount":0,"title":"Comment on CMS-2026-3533-0005","withdrawn":false,"submissionRole":"individual","submissionRoleConfidence":"low","submissionChannel":"public_portal","submissionChannelConfidence":"medium"}},"representative_has_attachment":false,"representative_has_non_self_org":false,"presentation_score":0.6769689355822193}]</script></article>
 <article id="document-CMS-2026-3533-0001" data-document-id="CMS-2026-3533-0001">
     <section class="card">
 
