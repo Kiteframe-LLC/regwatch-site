@@ -9,9 +9,9 @@
   "comment_action_url": "https://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0001",
   "comment_action_label": "Comment",
   "comment_action_supported": true,
-  "comment_action_status_code": 403,
-  "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-18T08:33:25.561323+00:00",
+  "comment_action_status_code": null,
+  "comment_action_error": null,
+  "comment_action_checked_at": null,
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -5324,8 +5324,8 @@
   "comments_fetched": 30,
   "comments_text_hydrated": 56,
   "comments_cached_records": 142,
-  "comments_unique_clusters": 125,
-  "comments_clustered_duplicates": 17,
+  "comments_unique_clusters": 122,
+  "comments_clustered_duplicates": 20,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
@@ -5386,19 +5386,19 @@
     "2026-11-03": 1
   },
   "comments_novel_comment_rate": 0.8591549295774648,
-  "comments_sentiment_positive_pct": 0.1014424934013171,
-  "comments_sentiment_negative_pct": 0.4481227754734759,
-  "comments_sentiment_neutral_pct": 0.45043473112520716,
-  "comments_sentiment_net": -0.3466802820721588,
-  "comments_sentiment_sample_size": 111,
+  "comments_sentiment_positive_pct": 0.10019321228080488,
+  "comments_sentiment_negative_pct": 0.44805361687544554,
+  "comments_sentiment_neutral_pct": 0.45175317084374955,
+  "comments_sentiment_net": -0.3478604045946406,
+  "comments_sentiment_sample_size": 114,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
   "comments_analysis_sample_size": 142,
   "comments_analysis_cap_per_period": 5000,
   "comments_representative_selected": 142,
-  "comments_representative_prior_selected": 112,
-  "comments_representative_newly_selected": 30,
+  "comments_representative_prior_selected": 142,
+  "comments_representative_newly_selected": 0,
   "comments_representative_must_keep": 113,
   "comments_representative_run_budget": 30,
   "comments_representative_overflow": false,
@@ -5419,7 +5419,88 @@
   "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 46,
+      "cluster_id": 7,
+      "count": 4,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0389",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 4700,
+      "representative_excerpt": "Reducing emissions monitoring, weakening leak detection and repair requirements, and eliminating mechanisms such as the Super Emitter Program could further limit accountability and reduce protections for communities most directly affected by industrial pollution. We urge the EPA to consider the following: 1. Environmental Justice and Community Health...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0389": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by NAACP Greater Grand Rapids Branch (Unit#3137-B)",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "EPA-HQ-OAR-2025-0163-0373": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by NAACP Cookeville-Putnam County Branch (Unit #56AA)",
+          "withdrawn": false,
+          "submissionRole": "government_unknown",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "agency_material",
+          "submissionChannelConfidence": "medium"
+        },
+        "EPA-HQ-OAR-2025-0163-0305": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by NAACP Oxnard-Ventura County Branch #1053, CA",
+          "withdrawn": false,
+          "submissionRole": "government_unknown",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "agency_material",
+          "submissionChannelConfidence": "medium"
+        },
+        "EPA-HQ-OAR-2025-0163-0289": {
+          "organization": "",
+          "postedDate": "2026-12-10T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Mira Mouasher",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6953337336399029
+    },
+    {
+      "cluster_id": 45,
       "count": 3,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0287",
@@ -5482,10 +5563,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6260511658254062
+      "presentation_score": 0.5992562465822939
     },
     {
-      "cluster_id": 40,
+      "cluster_id": 39,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0294",
@@ -5533,10 +5614,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.8765734085565404
+      "presentation_score": 0.8546954486083047
     },
     {
-      "cluster_id": 101,
+      "cluster_id": 99,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0225",
@@ -5584,10 +5665,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6716754493728669
+      "presentation_score": 0.6497974894246312
     },
     {
-      "cluster_id": 87,
+      "cluster_id": 85,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0241",
@@ -5635,10 +5716,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6818795310055199
+      "presentation_score": 0.6600015710572842
     },
     {
-      "cluster_id": 50,
+      "cluster_id": 49,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0283",
@@ -5686,10 +5767,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7104509595769486
+      "presentation_score": 0.6885729996287129
     },
     {
-      "cluster_id": 42,
+      "cluster_id": 41,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0292",
@@ -5737,330 +5818,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7165734085565404
-    },
-    {
-      "cluster_id": 29,
-      "count": 2,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0305",
-      "representative_posted_date": "2026-12-14T05:00:00Z",
-      "representative_length": 4700,
-      "representative_excerpt": "Reducing emissions monitoring, weakening leak detection and repair requirements, and eliminating mechanisms such as the Super Emitter Program could further limit accountability and reduce protections for communities most directly affected by industrial pollution. We urge the EPA to consider the following: 1. Environmental Justice and Community Health...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "agency_material",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0305": {
-          "organization": "",
-          "postedDate": "2026-12-14T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by NAACP Oxnard-Ventura County Branch #1053, CA",
-          "withdrawn": false,
-          "submissionRole": "government_unknown",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "agency_material",
-          "submissionChannelConfidence": "medium"
-        },
-        "EPA-HQ-OAR-2025-0163-0289": {
-          "organization": "",
-          "postedDate": "2026-12-10T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Mira Mouasher",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7247366738626628
-    },
-    {
-      "cluster_id": 7,
-      "count": 2,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0389",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 4700,
-      "representative_excerpt": "Reducing emissions monitoring, weakening leak detection and repair requirements, and eliminating mechanisms such as the Super Emitter Program could further limit accountability and reduce protections for communities most directly affected by industrial pollution. We urge the EPA to consider the following: 1. Environmental Justice and Community Health...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0389": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by NAACP Greater Grand Rapids Branch (Unit#3137-B)",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        },
-        "EPA-HQ-OAR-2025-0163-0373": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by NAACP Cookeville-Putnam County Branch (Unit #56AA)",
-          "withdrawn": false,
-          "submissionRole": "government_unknown",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "agency_material",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7308591228422546
-    },
-    {
-      "cluster_id": 22,
-      "count": 1,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0356",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Data shows that intermitte nt vent controllers at a typical Michigan Antrim gas facility likely emit about 0.02 tons of methane a year, roughly 0.2 percent of EPA's estimate, while instrument air at a site without grid power would cost hundreds of thousands of dollars per ton reduced. The zero-emission standard should be repealed for existing, modified and...",
-      "representative_signal_score": 5,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0356": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Muskegon Operating Company LLC",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8654700538379252
-    },
-    {
-      "cluster_id": 17,
-      "count": 1,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0365",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "As a scientific research organization dedicated to understanding climate risk and promoting resilience, Woodwell consistently advocates for robust, science-informed, and publicly accessible data for long-lasting sustainability and the benefit of local communities. Introduction Originally established in 2009, the Endangerment Finding holds that six...",
-      "representative_signal_score": 5,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0365": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Woodwell Climate Research Center",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8654700538379252
-    },
-    {
-      "cluster_id": 31,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0303",
-      "representative_posted_date": "2026-12-14T05:00:00Z",
-      "representative_length": 3598,
-      "representative_excerpt": "At Adams Elementary, which has four drill sites within a half-mile, one drill pad sits a mere 0.08 miles (roughly 420 feet) from the school. Oil and gas operations release huge volumes of methane alongside a toxic cocktail of volatile organic compounds (VOCs) and criteria pollutants, including benzene, sulfur dioxide, and nitrogen oxides. These hazardous...",
-      "representative_signal_score": 5,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0303": {
-          "organization": "",
-          "postedDate": "2026-12-14T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Liveable Arlington",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8593476048583334
-    },
-    {
-      "cluster_id": 53,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0280",
-      "representative_posted_date": "2026-12-07T05:00:00Z",
-      "representative_length": 4421,
-      "representative_excerpt": "Recent NBER Research: Using the EPA's baseline Social Cost of Greenhouse Gases framework\u2014which relies on damage functions published prior to 2020\u2014adjusted for post-2020 inflation (+30.4% CPI-U), the central 2.0% discount rate yields $2,608 per metric ton (2025 emissions) and $3,130 per metric ton (2030 emissions), totaling $142.0 billion to $249.9 billion...",
-      "representative_signal_score": 5,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0280": {
-          "organization": "",
-          "postedDate": "2026-12-07T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Ronald E. Myers",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.845061890572619
-    },
-    {
-      "cluster_id": 78,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0252",
-      "representative_posted_date": "2026-11-30T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Combustion solves the problem. Burning natural gas converts CH4 into firm energy plus CO2 and H2O, eliminating ozone formation while releasing CO2 that plants actually use. Leaked gas is wasted product. The IEA Global Methane Tracker 2026 estimates nearly 100 billion cubic meters (bcm) of gas is lost annually to oil-and-gas leaks (plus ~100 bcm to non...",
-      "representative_signal_score": 5,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0252": {
-          "organization": "",
-          "postedDate": "2026-11-30T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Paul Spooner",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.8307761762869048
-    },
-    {
-      "cluster_id": 1,
-      "count": 1,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0409",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 2590,
-      "representative_excerpt": "STATE OF TENNESSEE DEPARTMENT OF ENVIRONMENT AND CONSERVATION DIVISION OF AIR POLLUTION CONTROL Davy Crockett Tower, 7th Floor 500 James Robertson Parkway Nashville, TN 37243 December 16, 2026 Lee Zeldin, Administrator U.S. Zeldin: On October 29, 2026, the U. S. EPA proposed its Additional Reconsideration Standards of Performance for New, Reconstructed...",
-      "representative_signal_score": 4,
-      "representative_stance": "negative",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0409": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Tennessee Department of Environment and Conservation (TDEC)",
-          "withdrawn": false,
-          "submissionRole": "government_unknown",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7854700538379252
+      "presentation_score": 0.6946954486083047
     },
     {
       "cluster_id": 4,
       "count": 2,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0397",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -6106,12 +5869,264 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7308591228422546
+      "presentation_score": 0.7089811628940189
+    },
+    {
+      "cluster_id": 22,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0356",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Data shows that intermitte nt vent controllers at a typical Michigan Antrim gas facility likely emit about 0.02 tons of methane a year, roughly 0.2 percent of EPA's estimate, while instrument air at a site without grid power would cost hundreds of thousands of dollars per ton reduced. The zero-emission standard should be repealed for existing, modified and...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0356": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Muskegon Operating Company LLC",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.85
+    },
+    {
+      "cluster_id": 17,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0365",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "As a scientific research organization dedicated to understanding climate risk and promoting resilience, Woodwell consistently advocates for robust, science-informed, and publicly accessible data for long-lasting sustainability and the benefit of local communities. Introduction Originally established in 2009, the Endangerment Finding holds that six...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0365": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Woodwell Climate Research Center",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.85
+    },
+    {
+      "cluster_id": 30,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0303",
+      "representative_posted_date": "2026-12-14T05:00:00Z",
+      "representative_length": 3598,
+      "representative_excerpt": "At Adams Elementary, which has four drill sites within a half-mile, one drill pad sits a mere 0.08 miles (roughly 420 feet) from the school. Oil and gas operations release huge volumes of methane alongside a toxic cocktail of volatile organic compounds (VOCs) and criteria pollutants, including benzene, sulfur dioxide, and nitrogen oxides. These hazardous...",
+      "representative_signal_score": 5,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0303": {
+          "organization": "",
+          "postedDate": "2026-12-14T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Liveable Arlington",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8438775510204082
+    },
+    {
+      "cluster_id": 52,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0280",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 4421,
+      "representative_excerpt": "Recent NBER Research: Using the EPA's baseline Social Cost of Greenhouse Gases framework\u2014which relies on damage functions published prior to 2020\u2014adjusted for post-2020 inflation (+30.4% CPI-U), the central 2.0% discount rate yields $2,608 per metric ton (2025 emissions) and $3,130 per metric ton (2030 emissions), totaling $142.0 billion to $249.9 billion...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0280": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Ronald E. Myers",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8295918367346939
+    },
+    {
+      "cluster_id": 76,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0252",
+      "representative_posted_date": "2026-11-30T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Combustion solves the problem. Burning natural gas converts CH4 into firm energy plus CO2 and H2O, eliminating ozone formation while releasing CO2 that plants actually use. Leaked gas is wasted product. The IEA Global Methane Tracker 2026 estimates nearly 100 billion cubic meters (bcm) of gas is lost annually to oil-and-gas leaks (plus ~100 bcm to non...",
+      "representative_signal_score": 5,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0252": {
+          "organization": "",
+          "postedDate": "2026-11-30T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Paul Spooner",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.8153061224489796
+    },
+    {
+      "cluster_id": 1,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0409",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 2590,
+      "representative_excerpt": "STATE OF TENNESSEE DEPARTMENT OF ENVIRONMENT AND CONSERVATION DIVISION OF AIR POLLUTION CONTROL Davy Crockett Tower, 7th Floor 500 James Robertson Parkway Nashville, TN 37243 December 16, 2026 Lee Zeldin, Administrator U.S. Zeldin: On October 29, 2026, the U. S. EPA proposed its Additional Reconsideration Standards of Performance for New, Reconstructed...",
+      "representative_signal_score": 4,
+      "representative_stance": "negative",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0409": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Tennessee Department of Environment and Conservation (TDEC)",
+          "withdrawn": false,
+          "submissionRole": "government_unknown",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.77
+    },
+    {
+      "cluster_id": 95,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0230",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 1941,
+      "representative_excerpt": "In 2024 the EPA finalized New Source Performance Standards to reduce methane and smog-forming volatile organic compounds from new, modified and reconstructed sources. Additionally, EPA finalized Emissions Guidelines, which set procedures for states to follow as they develop plans to limit methane from existing sources. On March 12, 2025, the EPA...",
+      "representative_signal_score": 4,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0230": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Cheryl St. John",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.7108163265306123
     },
     {
       "cluster_id": 2,
       "count": 2,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0405",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 1903,
@@ -6157,48 +6172,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7308591228422546
-    },
-    {
-      "cluster_id": 97,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0230",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 1941,
-      "representative_excerpt": "In 2024 the EPA finalized New Source Performance Standards to reduce methane and smog-forming volatile organic compounds from new, modified and reconstructed sources. Additionally, EPA finalized Emissions Guidelines, which set procedures for states to follow as they develop plans to limit methane from existing sources. On March 12, 2025, the EPA...",
-      "representative_signal_score": 4,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0230": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Cheryl St. John",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.7262863803685375
+      "presentation_score": 0.7089811628940189
     },
     {
       "cluster_id": 26,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0350",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 4999,
@@ -6229,12 +6208,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 24,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0354",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 1348,
@@ -6265,12 +6244,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 23,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0355",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 1340,
@@ -6301,12 +6280,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 20,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0361",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 4331,
@@ -6337,12 +6316,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 19,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0363",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -6373,12 +6352,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 18,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0364",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 4677,
@@ -6409,12 +6388,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 15,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0370",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 2373,
@@ -6445,12 +6424,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 14,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0372",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 4452,
@@ -6481,12 +6460,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 10,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0378",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -6517,7 +6496,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.7054700538379252
+      "presentation_score": 0.69
     },
     {
       "cluster_id": 28,
@@ -6553,7 +6532,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6993476048583334
+      "presentation_score": 0.6838775510204081
     },
     {
       "cluster_id": 27,
@@ -6589,10 +6568,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6993476048583334
+      "presentation_score": 0.6838775510204081
     },
     {
-      "cluster_id": 38,
+      "cluster_id": 37,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0296",
@@ -6625,10 +6604,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6932251558787415
+      "presentation_score": 0.6777551020408163
     },
     {
-      "cluster_id": 37,
+      "cluster_id": 36,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0297",
@@ -6661,10 +6640,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6932251558787415
+      "presentation_score": 0.6777551020408163
     },
     {
-      "cluster_id": 36,
+      "cluster_id": 35,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0298",
@@ -6697,10 +6676,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6932251558787415
+      "presentation_score": 0.6777551020408163
     },
     {
-      "cluster_id": 47,
+      "cluster_id": 46,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0286",
@@ -6733,10 +6712,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6871027068991497
+      "presentation_score": 0.6716326530612244
     },
     {
-      "cluster_id": 58,
+      "cluster_id": 57,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0275",
@@ -6769,10 +6748,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6850618905726191
+      "presentation_score": 0.6695918367346938
     },
     {
-      "cluster_id": 55,
+      "cluster_id": 54,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0278",
@@ -6805,10 +6784,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6850618905726191
+      "presentation_score": 0.6695918367346938
     },
     {
-      "cluster_id": 52,
+      "cluster_id": 51,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0281",
@@ -6841,10 +6820,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6850618905726191
+      "presentation_score": 0.6695918367346938
     },
     {
-      "cluster_id": 51,
+      "cluster_id": 50,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0282",
@@ -6877,10 +6856,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6850618905726191
+      "presentation_score": 0.6695918367346938
     },
     {
-      "cluster_id": 61,
+      "cluster_id": 60,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0271",
@@ -6913,10 +6892,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6768986252664966
+      "presentation_score": 0.6614285714285714
     },
     {
-      "cluster_id": 59,
+      "cluster_id": 58,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0273",
@@ -6949,10 +6928,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6768986252664966
+      "presentation_score": 0.6614285714285714
     },
     {
-      "cluster_id": 65,
+      "cluster_id": 64,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0267",
@@ -6985,10 +6964,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6748578089399659
+      "presentation_score": 0.6593877551020408
     },
     {
-      "cluster_id": 64,
+      "cluster_id": 63,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0268",
@@ -7021,10 +7000,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6748578089399659
+      "presentation_score": 0.6593877551020408
     },
     {
-      "cluster_id": 76,
+      "cluster_id": 74,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0254",
@@ -7057,10 +7036,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6728169926134354
+      "presentation_score": 0.6573469387755102
     },
     {
-      "cluster_id": 74,
+      "cluster_id": 72,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0256",
@@ -7093,10 +7072,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6728169926134354
+      "presentation_score": 0.6573469387755102
     },
     {
-      "cluster_id": 71,
+      "cluster_id": 70,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0259",
@@ -7129,10 +7108,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6728169926134354
+      "presentation_score": 0.6573469387755102
     },
     {
-      "cluster_id": 67,
+      "cluster_id": 66,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0265",
@@ -7165,10 +7144,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6728169926134354
+      "presentation_score": 0.6573469387755102
     },
     {
-      "cluster_id": 66,
+      "cluster_id": 65,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0266",
@@ -7201,10 +7180,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6728169926134354
+      "presentation_score": 0.6573469387755102
     },
     {
-      "cluster_id": 83,
+      "cluster_id": 81,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0245",
@@ -7237,10 +7216,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6707761762869048
+      "presentation_score": 0.6553061224489796
     },
     {
-      "cluster_id": 79,
+      "cluster_id": 77,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0250",
@@ -7273,10 +7252,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6707761762869048
+      "presentation_score": 0.6553061224489796
     },
     {
-      "cluster_id": 77,
+      "cluster_id": 75,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0253",
@@ -7309,10 +7288,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6707761762869048
+      "presentation_score": 0.6553061224489796
     },
     {
-      "cluster_id": 91,
+      "cluster_id": 89,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0237",
@@ -7345,10 +7324,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6564904620011904
+      "presentation_score": 0.6410204081632653
     },
     {
-      "cluster_id": 90,
+      "cluster_id": 88,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0238",
@@ -7381,12 +7360,495 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6564904620011904
+      "presentation_score": 0.6410204081632653
+    },
+    {
+      "cluster_id": 94,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0231",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 2959,
+      "representative_excerpt": "We have built technologies that can help lower methane emissions that are proven to be cost effective and widely used throughout the oil and gas industry. For example, leak detection cameras, aerial and monitoring systems support operators in assessing leaks, lowering waste and allowing marketable gas in the pipeline. These standards aimed to decrease the...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0231": {
+          "organization": "",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Jazzel (no surname provided)",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6348979591836734
+    },
+    {
+      "cluster_id": 93,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0232",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 2790,
+      "representative_excerpt": "Scientific evidence shows that methane pollution is 80 times more damaging than COs emissions which are bad enough for the environment. Methane is one of the worst offenders in polluting and accelerating climate change. Second, measuring cost of production in our market economy omits the cost of environmental damage. Instead it is called a \u201cnegative...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0232": {
+          "organization": "",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Ann Phillips",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6348979591836734
+    },
+    {
+      "cluster_id": 92,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0233",
+      "representative_posted_date": "2026-11-20T05:00:00Z",
+      "representative_length": 1750,
+      "representative_excerpt": "The EPA is proposing to go out of its way to allow industry to waste energy, and pollute with zero safeguards or commonsense methods to curb dangerous emissions. Methane and associated pollution from oil and gas operators will cost us billions in extra energy costs and health costs while causing more climate chaos that is already impacting our lives and...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0233": {
+          "organization": "",
+          "postedDate": "2026-11-20T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Ramesh Bhatt",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6348979591836734
+    },
+    {
+      "cluster_id": 117,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0202",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 4976,
+      "representative_excerpt": "EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Dear Administrator Zeldin, My name is Irish Noble and I am writing as a Creation Care Champion with the Evangelical Environmental Network. I join...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0202": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Irish Noble",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 115,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0204",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "The estimated health costs of increased ozone exposure and hazardous air pollutant emissions. 3. The value of natural gas lost through additional venting, leakage, and flaring, with appropriate accounting to avoid double-counting product recovery already included in compliance costs. 4. The sensitivity of the proposal's net economic effects to alternative...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0204": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by James Downward",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 113,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0206",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 4826,
+      "representative_excerpt": "The Rev. Mitchell C. Hescox 24 East Franklin Street New Freedom, PA 717-578-2063 mchescox@gmail.com, 717-578-2063 November 16, 2026 Administrator Lee Zeldin The United States Environmental Protection Agency 1200 Pennsylvania Avenue, N.W. Washington, DC 20460 Ref: Docket ID No. EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0206": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Mitchell Hescox",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 109,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0213",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 3477,
+      "representative_excerpt": "Administrator Lee Zeldin The United States Environmental Protection Agency 1200 Pennsylvania Avenue, N.W. EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Dear Administrator Zeldin, My name is...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0213": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Kayla Franca da Silva",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 108,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0214",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 3878,
+      "representative_excerpt": "References 1. https://nevadanano.com/methane-gas-poisoning-and- exposure/ 2. http://medbox.iiab.me/modules/en- cdc/www.cdc.gov/niosh/ipcsneng/neng0291.html 3. https://www.imagejournals.org/articles/magnetic-resonance- imaging-of-the-brain-in-methane-gas-intoxication-106.html 4. https://link.springer.com/article/10.17269/s41997-024-00860- 2 5. https://...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0214": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Robert Feder",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 107,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0215",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 4945,
+      "representative_excerpt": "Stripper wells are low-volume, generally low-pressure operations that produce modest amounts of oil and natural gas. Yet collectively they support domestic energy production, royalty owners, local employment, and rural communities. NSWA estimates nearly 900,000 stripper wells nationwide and more than 8,000 operators. EPA identifies more than 7,000 firms...",
+      "representative_signal_score": 3,
+      "representative_stance": "positive",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0215": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Marshall Hall",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 105,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0217",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Ajamie, MD 15 Northshore Drive Burlington, VT 05408 (802) 751-5383-cell john.ajamie@gmail.com November 15, 2026 Environmental Protection Agency (EPA) 1200 Pennsylvania Avenue NW Washington, DC 20460. EPA-HQ-OAR-2025-0163 On October 27, 2026, the U.S. Environmental Protection Agency (EPA) proposed revisions to the 2024 Clean Air Act (CAA)...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0217": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by John M. Ajamie",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 100,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0224",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 2988,
+      "representative_excerpt": "Letting sites forgo equipment- based leak checks would make leaks easier to miss and allow more gas to escape. Operators should remain responsible for finding and fixing leaks throughout a site\u2019s working life. My district includes Ann Arbor neighborhoods, South Lyon and parts of Plymouth and Northville townships. These communities are in Washtenaw, Wayne...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0224": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Representative Jason Morgan, 23rd House District, Michigan House of Representatives",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 98,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0226",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 3875,
+      "representative_excerpt": "Specific location in attachment Recommendation to EPA PDF p. 68244, Section III.A, paragraph beginning \u201cUpon reconsideration\u2026\u201d proposing rescission of the Super Emitter Program Preserve a credible, independent method for detecting and reporting large methane releases near Frio County homes. If EPA replaces the program, require comparable detection...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0226": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Reynaldo M. Trevino",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6308163265306123
+    },
+    {
+      "cluster_id": 13,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0374",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 3700,
+      "representative_excerpt": "These wells produce more than half of production- related methane emissions, and the overwhelming majority are owned by large, well-resourced companies, not \u201cmom and pop\u201d operators. Maintaining reasonable inspection standards for these wells significantly reduces methane and harmful co-pollutants. 114 East Maple Ave | 215-757-3768 | www.LanghorneBorough....",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0374": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Borough of Langhorne, Pennsylvania",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
+        "EPA-HQ-OAR-2025-0163-0257": {
+          "organization": "",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Aaron Miller",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.628981162894019
     },
     {
       "cluster_id": 3,
       "count": 2,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0400",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -7432,442 +7894,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6508591228422547
+      "presentation_score": 0.628981162894019
     },
     {
-      "cluster_id": 96,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0231",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 2959,
-      "representative_excerpt": "We have built technologies that can help lower methane emissions that are proven to be cost effective and widely used throughout the oil and gas industry. For example, leak detection cameras, aerial and monitoring systems support operators in assessing leaks, lowering waste and allowing marketable gas in the pipeline. These standards aimed to decrease the...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0231": {
-          "organization": "",
-          "postedDate": "2026-11-20T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Jazzel (no surname provided)",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6503680130215986
-    },
-    {
-      "cluster_id": 95,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0232",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 2790,
-      "representative_excerpt": "Scientific evidence shows that methane pollution is 80 times more damaging than COs emissions which are bad enough for the environment. Methane is one of the worst offenders in polluting and accelerating climate change. Second, measuring cost of production in our market economy omits the cost of environmental damage. Instead it is called a \u201cnegative...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0232": {
-          "organization": "",
-          "postedDate": "2026-11-20T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Ann Phillips",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6503680130215986
-    },
-    {
-      "cluster_id": 94,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0233",
-      "representative_posted_date": "2026-11-20T05:00:00Z",
-      "representative_length": 1750,
-      "representative_excerpt": "The EPA is proposing to go out of its way to allow industry to waste energy, and pollute with zero safeguards or commonsense methods to curb dangerous emissions. Methane and associated pollution from oil and gas operators will cost us billions in extra energy costs and health costs while causing more climate chaos that is already impacting our lives and...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0233": {
-          "organization": "",
-          "postedDate": "2026-11-20T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Ramesh Bhatt",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6503680130215986
-    },
-    {
-      "cluster_id": 119,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0202",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 4976,
-      "representative_excerpt": "EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Dear Administrator Zeldin, My name is Irish Noble and I am writing as a Creation Care Champion with the Evangelical Environmental Network. I join...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0202": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Irish Noble",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 117,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0204",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "The estimated health costs of increased ozone exposure and hazardous air pollutant emissions. 3. The value of natural gas lost through additional venting, leakage, and flaring, with appropriate accounting to avoid double-counting product recovery already included in compliance costs. 4. The sensitivity of the proposal's net economic effects to alternative...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0204": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by James Downward",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 115,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0206",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 4826,
-      "representative_excerpt": "The Rev. Mitchell C. Hescox 24 East Franklin Street New Freedom, PA 717-578-2063 mchescox@gmail.com, 717-578-2063 November 16, 2026 Administrator Lee Zeldin The United States Environmental Protection Agency 1200 Pennsylvania Avenue, N.W. Washington, DC 20460 Ref: Docket ID No. EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0206": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Mitchell Hescox",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 111,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0213",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 3477,
-      "representative_excerpt": "Administrator Lee Zeldin The United States Environmental Protection Agency 1200 Pennsylvania Avenue, N.W. EPA-HQ-OAR-2025-0163 Additional Reconsideration of Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review Dear Administrator Zeldin, My name is...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0213": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Kayla Franca da Silva",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 110,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0214",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 3878,
-      "representative_excerpt": "References 1. https://nevadanano.com/methane-gas-poisoning-and- exposure/ 2. http://medbox.iiab.me/modules/en- cdc/www.cdc.gov/niosh/ipcsneng/neng0291.html 3. https://www.imagejournals.org/articles/magnetic-resonance- imaging-of-the-brain-in-methane-gas-intoxication-106.html 4. https://link.springer.com/article/10.17269/s41997-024-00860- 2 5. https://...",
-      "representative_signal_score": 3,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0214": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Robert Feder",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 109,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0215",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 4945,
-      "representative_excerpt": "Stripper wells are low-volume, generally low-pressure operations that produce modest amounts of oil and natural gas. Yet collectively they support domestic energy production, royalty owners, local employment, and rural communities. NSWA estimates nearly 900,000 stripper wells nationwide and more than 8,000 operators. EPA identifies more than 7,000 firms...",
-      "representative_signal_score": 3,
-      "representative_stance": "positive",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0215": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Marshall Hall",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 107,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0217",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Ajamie, MD 15 Northshore Drive Burlington, VT 05408 (802) 751-5383-cell john.ajamie@gmail.com November 15, 2026 Environmental Protection Agency (EPA) 1200 Pennsylvania Avenue NW Washington, DC 20460. EPA-HQ-OAR-2025-0163 On October 27, 2026, the U.S. Environmental Protection Agency (EPA) proposed revisions to the 2024 Clean Air Act (CAA)...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0217": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by John M. Ajamie",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 102,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0224",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 2988,
-      "representative_excerpt": "Letting sites forgo equipment- based leak checks would make leaks easier to miss and allow more gas to escape. Operators should remain responsible for finding and fixing leaks throughout a site\u2019s working life. My district includes Ann Arbor neighborhoods, South Lyon and parts of Plymouth and Northville townships. These communities are in Washtenaw, Wayne...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0224": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Representative Jason Morgan, 23rd House District, Michigan House of Representatives",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 100,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0226",
-      "representative_posted_date": "2026-11-18T05:00:00Z",
-      "representative_length": 3875,
-      "representative_excerpt": "Specific location in attachment Recommendation to EPA PDF p. 68244, Section III.A, paragraph beginning \u201cUpon reconsideration\u2026\u201d proposing rescission of the Super Emitter Program Preserve a credible, independent method for detecting and reporting large methane releases near Frio County homes. If EPA replaces the program, require comparable detection...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0226": {
-          "organization": "",
-          "postedDate": "2026-11-18T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Reynaldo M. Trevino",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6462863803685375
-    },
-    {
-      "cluster_id": 35,
+      "cluster_id": 34,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0299",
@@ -7915,12 +7945,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6386142248830711
+      "presentation_score": 0.6167362649348354
     },
     {
       "cluster_id": 25,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0351",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 1835,
@@ -7951,12 +7981,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
       "cluster_id": 21,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0357",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 3220,
@@ -7987,12 +8017,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
       "cluster_id": 16,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0366",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -8023,48 +8053,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
-    },
-    {
-      "cluster_id": 13,
-      "count": 1,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0374",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 3700,
-      "representative_excerpt": "These wells produce more than half of production- related methane emissions, and the overwhelming majority are owned by large, well-resourced companies, not \u201cmom and pop\u201d operators. Maintaining reasonable inspection standards for these wells significantly reduces methane and harmful co-pollutants. 114 East Maple Ave | 215-757-3768 | www.LanghorneBorough....",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0374": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Borough of Langhorne, Pennsylvania",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
       "cluster_id": 11,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0377",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 5000,
@@ -8095,12 +8089,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
       "cluster_id": 8,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0383",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 2234,
@@ -8131,12 +8125,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
       "cluster_id": 6,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0392",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 4704,
@@ -8167,10 +8161,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6254700538379252
+      "presentation_score": 0.61
     },
     {
-      "cluster_id": 34,
+      "cluster_id": 33,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0300",
@@ -8203,10 +8197,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6193476048583334
+      "presentation_score": 0.6038775510204082
     },
     {
-      "cluster_id": 122,
+      "cluster_id": 119,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0198",
@@ -8239,10 +8233,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6156741354705783
+      "presentation_score": 0.600204081632653
     },
     {
-      "cluster_id": 45,
+      "cluster_id": 44,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0288",
@@ -8275,10 +8269,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.611184339552211
+      "presentation_score": 0.5957142857142858
     },
     {
-      "cluster_id": 44,
+      "cluster_id": 43,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0290",
@@ -8311,10 +8305,46 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.611184339552211
+      "presentation_score": 0.5957142857142858
     },
     {
-      "cluster_id": 85,
+      "cluster_id": 53,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0279",
+      "representative_posted_date": "2026-12-07T05:00:00Z",
+      "representative_length": 3946,
+      "representative_excerpt": "SWS manages cattle, wildlife and oilfield operations on roughly 35,000 acres of land in rural west-central Texas. Oil production in the county has diminished over time; however, oil production still plays a major role in employment and property tax revenue for the county and school. Today, SWS operates over 100 stripper wells on about 30 leases, averaging...",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0279": {
+          "organization": "",
+          "postedDate": "2026-12-07T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Stasney Well Service, LLC. (SWS)",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.589591836734694
+    },
+    {
+      "cluster_id": 83,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0243",
@@ -8362,46 +8392,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.6059611636585812
+      "presentation_score": 0.5840832037103455
     },
     {
-      "cluster_id": 54,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0279",
-      "representative_posted_date": "2026-12-07T05:00:00Z",
-      "representative_length": 3946,
-      "representative_excerpt": "SWS manages cattle, wildlife and oilfield operations on roughly 35,000 acres of land in rural west-central Texas. Oil production in the county has diminished over time; however, oil production still plays a major role in employment and property tax revenue for the county and school. Today, SWS operates over 100 stripper wells on about 30 leases, averaging...",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0279": {
-          "organization": "",
-          "postedDate": "2026-12-07T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Stasney Well Service, LLC. (SWS)",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.605061890572619
-    },
-    {
-      "cluster_id": 63,
+      "cluster_id": 62,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0269",
@@ -8434,46 +8428,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5948578089399661
+      "presentation_score": 0.5793877551020408
     },
     {
-      "cluster_id": 73,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0257",
-      "representative_posted_date": "2026-12-01T05:00:00Z",
-      "representative_length": 3404,
-      "representative_excerpt": "EPA proposes to allow lower-producing sites to rely on checks by sight, sound, and smell in place of some instrument-based surveys. A worn seal can lose gas without giving a person standing nearby an obvious sign. EPA should keep effective leak surveys and timely repairs at those sites. A consistent federal standard gives operators a clearer basis for...",
-      "representative_signal_score": 2,
-      "representative_stance": "negative",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0257": {
-          "organization": "",
-          "postedDate": "2026-12-01T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Aaron Miller",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5928169926134355
-    },
-    {
-      "cluster_id": 72,
+      "cluster_id": 71,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0258",
@@ -8506,10 +8464,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5928169926134355
+      "presentation_score": 0.5773469387755102
     },
     {
-      "cluster_id": 81,
+      "cluster_id": 79,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0247",
@@ -8542,10 +8500,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5907761762869048
+      "presentation_score": 0.5753061224489796
     },
     {
-      "cluster_id": 80,
+      "cluster_id": 78,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0249",
@@ -8578,10 +8536,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5907761762869048
+      "presentation_score": 0.5753061224489796
     },
     {
-      "cluster_id": 92,
+      "cluster_id": 90,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0236",
@@ -8614,10 +8572,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5764904620011906
+      "presentation_score": 0.5610204081632653
     },
     {
-      "cluster_id": 112,
+      "cluster_id": 110,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0212",
@@ -8650,10 +8608,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 108,
+      "cluster_id": 106,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0216",
@@ -8686,10 +8644,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 106,
+      "cluster_id": 104,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0219",
@@ -8722,10 +8680,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 104,
+      "cluster_id": 102,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0221",
@@ -8758,10 +8716,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 99,
+      "cluster_id": 97,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0228",
@@ -8794,10 +8752,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 98,
+      "cluster_id": 96,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0229",
@@ -8830,10 +8788,61 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5662863803685375
+      "presentation_score": 0.5508163265306123
     },
     {
-      "cluster_id": 39,
+      "cluster_id": 9,
+      "count": 2,
+      "page_count": 0,
+      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0381",
+      "representative_posted_date": "2026-12-17T05:00:00Z",
+      "representative_length": 491,
+      "representative_excerpt": "Hello, On behalf of the TCEQ, please see our comments attached on a Proposed Rule by the Environmental Protection Agency: Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review. If there are any questions concerning our...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "EPA-HQ-OAR-2025-0163-0381": {
+          "organization": "",
+          "postedDate": "2026-12-17T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Texas Commission on Environmental Quality (TCEQ) and Railroad Commission of Texas (RRC)",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        },
+        "EPA-HQ-OAR-2025-0163-0199": {
+          "organization": "",
+          "postedDate": "2026-11-04T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment submitted by Texas Commission on Environmental Quality (TCEQ)",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5489811628940189
+    },
+    {
+      "cluster_id": 38,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0295",
@@ -8881,12 +8890,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.558614224883071
+      "presentation_score": 0.5367362649348353
     },
     {
       "cluster_id": 12,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0375",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 227,
@@ -8917,48 +8926,12 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5454700538379252
-    },
-    {
-      "cluster_id": 9,
-      "count": 1,
-      "page_count": 1,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0381",
-      "representative_posted_date": "2026-12-17T05:00:00Z",
-      "representative_length": 491,
-      "representative_excerpt": "Hello, On behalf of the TCEQ, please see our comments attached on a Proposed Rule by the Environmental Protection Agency: Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review. If there are any questions concerning our...",
-      "representative_signal_score": 1,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0381": {
-          "organization": "",
-          "postedDate": "2026-12-17T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Texas Commission on Environmental Quality (TCEQ) and Railroad Commission of Texas (RRC)",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5454700538379252
+      "presentation_score": 0.53
     },
     {
       "cluster_id": 5,
       "count": 1,
-      "page_count": 1,
+      "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0396",
       "representative_posted_date": "2026-12-17T05:00:00Z",
       "representative_length": 200,
@@ -8989,10 +8962,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5454700538379252
+      "presentation_score": 0.53
     },
     {
-      "cluster_id": 33,
+      "cluster_id": 32,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0301",
@@ -9025,10 +8998,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5393476048583334
+      "presentation_score": 0.5238775510204082
     },
     {
-      "cluster_id": 69,
+      "cluster_id": 68,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0263",
@@ -9076,10 +9049,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5382060616177649
+      "presentation_score": 0.5163281016695291
     },
     {
-      "cluster_id": 43,
+      "cluster_id": 42,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0291",
@@ -9112,10 +9085,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5311843395522109
+      "presentation_score": 0.5157142857142858
     },
     {
-      "cluster_id": 41,
+      "cluster_id": 40,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0293",
@@ -9148,10 +9121,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5311843395522109
+      "presentation_score": 0.5157142857142858
     },
     {
-      "cluster_id": 123,
+      "cluster_id": 120,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0197",
@@ -9184,10 +9157,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5275108701644559
+      "presentation_score": 0.5120408163265306
     },
     {
-      "cluster_id": 48,
+      "cluster_id": 47,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0285",
@@ -9220,10 +9193,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5271027068991497
+      "presentation_score": 0.5116326530612245
     },
     {
-      "cluster_id": 57,
+      "cluster_id": 56,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0276",
@@ -9256,10 +9229,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5250618905726191
+      "presentation_score": 0.5095918367346939
     },
     {
-      "cluster_id": 56,
+      "cluster_id": 55,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0277",
@@ -9292,10 +9265,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5250618905726191
+      "presentation_score": 0.5095918367346939
     },
     {
-      "cluster_id": 86,
+      "cluster_id": 84,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0242",
@@ -9343,10 +9316,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.52187953100552
+      "presentation_score": 0.5000015710572843
     },
     {
-      "cluster_id": 82,
+      "cluster_id": 80,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0246",
@@ -9379,10 +9352,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.5107761762869047
+      "presentation_score": 0.49530612244897965
     },
     {
-      "cluster_id": 88,
+      "cluster_id": 86,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0240",
@@ -9415,10 +9388,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4964904620011905
+      "presentation_score": 0.48102040816326536
     },
     {
-      "cluster_id": 93,
+      "cluster_id": 91,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0234",
@@ -9451,10 +9424,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4903680130215987
+      "presentation_score": 0.4748979591836735
     },
     {
-      "cluster_id": 116,
+      "cluster_id": 114,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0205",
@@ -9487,10 +9460,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.48628638036853744
+      "presentation_score": 0.4708163265306123
     },
     {
-      "cluster_id": 120,
+      "cluster_id": 118,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0201",
@@ -9523,10 +9496,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4822047477154762
+      "presentation_score": 0.46673469387755107
     },
     {
-      "cluster_id": 32,
+      "cluster_id": 31,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0302",
@@ -9559,10 +9532,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45934760485833337
+      "presentation_score": 0.44387755102040816
     },
     {
-      "cluster_id": 30,
+      "cluster_id": 29,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0304",
@@ -9595,46 +9568,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.45934760485833337
+      "presentation_score": 0.44387755102040816
     },
     {
-      "cluster_id": 121,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "EPA-HQ-OAR-2025-0163-0199",
-      "representative_posted_date": "2026-11-04T05:00:00Z",
-      "representative_length": 499,
-      "representative_excerpt": "Hello, On behalf of the TCEQ, please see our request for an extension of the public comment period on a Proposed Rule by the Environmental Protection Agency: Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review. If there are...",
-      "representative_signal_score": 1,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "other_channel_recorded",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "EPA-HQ-OAR-2025-0163-0199": {
-          "organization": "",
-          "postedDate": "2026-11-04T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment submitted by Texas Commission on Environmental Quality (TCEQ)",
-          "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.45771495179710886
-    },
-    {
-      "cluster_id": 125,
+      "cluster_id": 122,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0195",
@@ -9667,10 +9604,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4454700538379252
+      "presentation_score": 0.43000000000000005
     },
     {
-      "cluster_id": 75,
+      "cluster_id": 73,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0255",
@@ -9703,10 +9640,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4328169926134354
+      "presentation_score": 0.4173469387755102
     },
     {
-      "cluster_id": 84,
+      "cluster_id": 82,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0244",
@@ -9739,10 +9676,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4307761762869048
+      "presentation_score": 0.4153061224489796
     },
     {
-      "cluster_id": 89,
+      "cluster_id": 87,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0239",
@@ -9775,10 +9712,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4164904620011905
+      "presentation_score": 0.4010204081632653
     },
     {
-      "cluster_id": 118,
+      "cluster_id": 116,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0203",
@@ -9811,10 +9748,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4062863803685374
+      "presentation_score": 0.3908163265306122
     },
     {
-      "cluster_id": 114,
+      "cluster_id": 112,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0207",
@@ -9847,10 +9784,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4062863803685374
+      "presentation_score": 0.3908163265306122
     },
     {
-      "cluster_id": 105,
+      "cluster_id": 103,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0220",
@@ -9883,10 +9820,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4062863803685374
+      "presentation_score": 0.3908163265306122
     },
     {
-      "cluster_id": 103,
+      "cluster_id": 101,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0222",
@@ -9919,10 +9856,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.4062863803685374
+      "presentation_score": 0.3908163265306122
     },
     {
-      "cluster_id": 49,
+      "cluster_id": 48,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0284",
@@ -9955,10 +9892,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.36506189057261906
+      "presentation_score": 0.3495918367346939
     },
     {
-      "cluster_id": 62,
+      "cluster_id": 61,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0270",
@@ -9991,10 +9928,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3568986252664966
+      "presentation_score": 0.34142857142857147
     },
     {
-      "cluster_id": 60,
+      "cluster_id": 59,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0272",
@@ -10027,10 +9964,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3568986252664966
+      "presentation_score": 0.34142857142857147
     },
     {
-      "cluster_id": 70,
+      "cluster_id": 69,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0261",
@@ -10063,10 +10000,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3528169926134354
+      "presentation_score": 0.33734693877551025
     },
     {
-      "cluster_id": 68,
+      "cluster_id": 67,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0264",
@@ -10099,10 +10036,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3528169926134354
+      "presentation_score": 0.33734693877551025
     },
     {
-      "cluster_id": 113,
+      "cluster_id": 111,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0209",
@@ -10135,10 +10072,10 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.3262863803685374
+      "presentation_score": 0.31081632653061225
     },
     {
-      "cluster_id": 124,
+      "cluster_id": 121,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "EPA-HQ-OAR-2025-0163-0196",
@@ -10171,7 +10108,7 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
-      "presentation_score": 0.2875108701644558
+      "presentation_score": 0.27204081632653065
     }
   ],
   "comments_clusters_path": "data/comments/EPA-HQ-OAR-2025-0163.csv",
@@ -10204,9 +10141,9 @@
       "submission_channel": "agency_material",
       "submission_channel_confidence": "medium",
       "withdrawn": false,
-      "representative_excerpt": "Reducing emissions monitoring, weakening leak detection and repair requirements, and eliminating mechanisms such as the Super Emitter Program could further limit accountability and reduce protections for communities most directly affected by industrial pollution. We urge the EPA to consider the following: 1. Environmental Justice and Community Health...",
+      "representative_excerpt": "",
       "source_cluster_ids": [
-        29
+        7
       ]
     },
     {
@@ -10222,7 +10159,7 @@
       "withdrawn": false,
       "representative_excerpt": "Please find attached the State of Arizona's comments regarding the proposed rule, 'Additional Reconsideration of Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review' (Docket ID No.: EPA-HQ-OAR-2025-0163).",
       "source_cluster_ids": [
-        39
+        38
       ]
     },
     {
@@ -10238,7 +10175,7 @@
       "withdrawn": false,
       "representative_excerpt": "I am urging the EPA to reinstate the Methane Super Emitter Program and to reconsider its decision to decrease regulations regarding methane leaks from end-of-life wells. In September 2026, the EPA argued that \u00a7111 of the Clean Air Act does not authorize it to regulate greenhouse gas emissions, reasoning that these emissions do not significantly contribute...",
       "source_cluster_ids": [
-        55
+        54
       ]
     },
     {
@@ -10254,7 +10191,7 @@
       "withdrawn": false,
       "representative_excerpt": "Comment submitted by the State of Alabama",
       "source_cluster_ids": [
-        62
+        61
       ]
     },
     {
@@ -10270,7 +10207,7 @@
       "withdrawn": false,
       "representative_excerpt": "Comment submitted by Cumberland County, Pennsylvania",
       "source_cluster_ids": [
-        70
+        69
       ]
     },
     {
@@ -10286,7 +10223,7 @@
       "withdrawn": false,
       "representative_excerpt": "This is important because Ohio produces oil and gas and has experienced major methane releases. In 2018, a gas well blowout in Belmont County released methane for weeks. A blowout differs from a routine equipment leak, but it shows why Ohio has a stake in finding large releases promptly. Instead of eliminating the program, EPA should make it more useful....",
       "source_cluster_ids": [
-        80
+        78
       ]
     },
     {
@@ -10302,7 +10239,7 @@
       "withdrawn": false,
       "representative_excerpt": "Justin Douglas Commissioner, Chairman OFFICE OF COUNTY COMMISSIONERS 2 South 2nd St, Harrisburg, PA 17101 jdouglas@dauphincounty.gov P (717) 780-6319 www.dauphincounty.org EPA\u2019s proposal to end the Super Emitter Program raises a different question. What happens after someone spots a major release? Under the 2024 rule, EPA reviews reports from certified...",
       "source_cluster_ids": [
-        91
+        89
       ]
     },
     {
@@ -10318,7 +10255,7 @@
       "withdrawn": false,
       "representative_excerpt": "Consistent inspections and timely repairs stop those releases before they compound...",
       "source_cluster_ids": [
-        92
+        90
       ]
     },
     {
@@ -10334,22 +10271,22 @@
       "withdrawn": false,
       "representative_excerpt": "Technology has given us increasingly effective ways to identify significant methane releases. Eliminating tools that help identify and address major emission events would be a step in the wrong direction. I encourage the EPA to preserve effmonitoring, reporting, and enforcement mechanisms while considering reasonable implementation flexibility for smaller...",
       "source_cluster_ids": [
-        112
+        110
       ]
     }
   ],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.2535211267605634,
-  "comments_first_page_coverage_count": 36,
-  "comments_clusters_total_available": 125,
-  "comments_clusters_displayed": 125,
+  "comments_first_page_coverage_share": 0.2605633802816901,
+  "comments_first_page_coverage_count": 37,
+  "comments_clusters_total_available": 122,
+  "comments_clusters_displayed": 122,
   "comments_first_page_high_signal_clusters": 24,
   "comments_first_page_novelty_clusters": 0,
   "comments_first_page_stance_counts": {
-    "neutral": 10,
+    "neutral": 9,
     "positive": 5,
-    "negative": 10
+    "negative": 11
   },
   "comments_first_page_unique_days": 7,
   "summary_available": false,
