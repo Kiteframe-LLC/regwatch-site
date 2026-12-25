@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-24T08:48:12.061545+00:00",
+  "comment_action_checked_at": "2026-12-25T06:52:28.172439+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -645,8 +645,8 @@
       "comments_sentiment_net": 0.0,
       "comments_sentiment_sample_size": 0,
       "comments_bulk_last_posted_date": null,
-      "comments_api_last_seen_at": "2026-12-24T06:03:35.479760+00:00",
-      "comments_checked_at": "2026-12-24T06:03:35.479787+00:00",
+      "comments_api_last_seen_at": "2026-12-25T06:24:30.688985+00:00",
+      "comments_checked_at": "2026-12-25T06:24:30.689015+00:00",
       "comments_clusters": [],
       "comments_error": null,
       "matched_green": [],
@@ -676,8 +676,8 @@
   "comments_fetched": 22,
   "comments_text_hydrated": 38,
   "comments_cached_records": 56,
-  "comments_unique_clusters": 28,
-  "comments_clustered_duplicates": 14,
+  "comments_unique_clusters": 35,
+  "comments_clustered_duplicates": 17,
   "comments_truncated": true,
   "comments_source": "api",
   "comments_zip_prefix_span": 0,
@@ -723,18 +723,18 @@
     "2026-10-21": 1
   },
   "comments_novel_comment_rate": 0.6964285714285714,
-  "comments_sentiment_positive_pct": 0.06666666666666667,
-  "comments_sentiment_negative_pct": 0.26666666666666666,
-  "comments_sentiment_neutral_pct": 0.6666666666666667,
-  "comments_sentiment_net": -0.2,
-  "comments_sentiment_sample_size": 16,
+  "comments_sentiment_positive_pct": 0.046328549329960146,
+  "comments_sentiment_negative_pct": 0.25874321072063766,
+  "comments_sentiment_neutral_pct": 0.6949282399494022,
+  "comments_sentiment_net": -0.21241466139067752,
+  "comments_sentiment_sample_size": 23,
   "comments_sentiment_method": "lexical",
   "comments_sentiment_analysis_conflict_rate": 0.0,
   "comments_metrics_basis": "representative_sample",
-  "comments_analysis_sample_size": 42,
+  "comments_analysis_sample_size": 52,
   "comments_analysis_cap_per_period": 5000,
-  "comments_representative_selected": 42,
-  "comments_representative_prior_selected": 41,
+  "comments_representative_selected": 52,
+  "comments_representative_prior_selected": 51,
   "comments_representative_newly_selected": 1,
   "comments_representative_must_keep": 39,
   "comments_representative_run_budget": 1,
@@ -744,9 +744,9 @@
   "comments_representative_selected_by_counts": {
     "must_keep": 39,
     "salience_rank": 1,
-    "weighted_fill": 2
+    "weighted_fill": 12
   },
-  "comments_representative_selected_by_counts_total": 42,
+  "comments_representative_selected_by_counts_total": 52,
   "comments_api_backfill_next_page": 1,
   "comments_api_backfill_complete": false,
   "comments_api_backfill_sort": "-postedDate",
@@ -756,7 +756,7 @@
   "comments_error": null,
   "comments_clusters": [
     {
-      "cluster_id": 14,
+      "cluster_id": 16,
       "count": 5,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0032",
@@ -853,7 +853,7 @@
     },
     {
       "cluster_id": 3,
-      "count": 4,
+      "count": 5,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0054",
       "representative_posted_date": "2026-12-01T05:00:00Z",
@@ -912,6 +912,21 @@
           "submissionChannel": "public_portal",
           "submissionChannelConfidence": "medium"
         },
+        "IRS-2026-1420-0035": {
+          "organization": "",
+          "postedDate": "2026-11-27T05:00:00Z",
+          "zip": "",
+          "city": "Merced",
+          "stateProvinceRegion": "CA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Singleton, Steven",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        },
         "IRS-2026-1420-0021": {
           "organization": "American Medical Association",
           "postedDate": "2026-11-27T05:00:00Z",
@@ -930,7 +945,88 @@
       },
       "representative_has_attachment": false,
       "representative_has_non_self_org": true,
-      "presentation_score": 0.7242191718398862
+      "presentation_score": 0.7295276566378118
+    },
+    {
+      "cluster_id": 2,
+      "count": 4,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0056",
+      "representative_posted_date": "2026-12-01T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Sincerely, Lisa M. Zarlenga Chair, Section of Taxation Enclosure cc: Kevin Salinger, Acting Assistant Secretary (Tax Policy), Department of the Treasury and Acting Chief Counsel, Internal Revenue Service Krishna P. Vallabhaneni, Tax Legislative Counsel, Department of the Treasury Frank Bisignano, Chief Executive Officer, Internal Revenue Service William M....",
+      "representative_signal_score": 2,
+      "representative_stance": "negative",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0056": {
+          "organization": "American Bar Association Tax Section",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from American Bar Association Tax Section",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        },
+        "IRS-2026-1420-0051": {
+          "organization": "",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Oregon Health Authority",
+          "withdrawn": false,
+          "submissionRole": "government_affiliated_or_unclear",
+          "submissionRoleConfidence": "medium",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        },
+        "IRS-2026-1420-0044": {
+          "organization": "Healthcare Association of New York State",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Healthcare Association of New York State",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        },
+        "IRS-2026-1420-0012": {
+          "organization": "",
+          "postedDate": "2026-11-24T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Anonymous",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.6442191718398862
     },
     {
       "cluster_id": 9,
@@ -1065,37 +1161,22 @@
       "presentation_score": 0.7252562139594171
     },
     {
-      "cluster_id": 2,
-      "count": 3,
+      "cluster_id": 15,
+      "count": 2,
       "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0056",
+      "representative_comment_id": "IRS-2026-1420-0036",
       "representative_posted_date": "2026-12-01T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Sincerely, Lisa M. Zarlenga Chair, Section of Taxation Enclosure cc: Kevin Salinger, Acting Assistant Secretary (Tax Policy), Department of the Treasury and Acting Chief Counsel, Internal Revenue Service Krishna P. Vallabhaneni, Tax Legislative Counsel, Department of the Treasury Frank Bisignano, Chief Executive Officer, Internal Revenue Service William M....",
+      "representative_length": 3032,
+      "representative_excerpt": "Expecting unemployed, low-income citizens to pay out of pocket to perform unpaid hours just to keep basic health coverage is nothing short of cruel. Ill-Defined \"Job Search\" Verification and State Backlogs: State workforce and Medicaid agencies lack the funding, staff, and automated systems to define and process \"job search\" activities fairly. Past state...",
       "representative_signal_score": 2,
       "representative_stance": "negative",
-      "representative_submission_channel": "other_channel_recorded",
+      "representative_submission_channel": "public_portal",
       "representative_lexical_stance": "",
       "representative_library_stance": "",
       "representative_sentiment_conflict": false,
       "representative_sentiment_method": "",
       "submissions": {
-        "IRS-2026-1420-0056": {
-          "organization": "American Bar Association Tax Section",
-          "postedDate": "2026-12-01T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from American Bar Association Tax Section",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
-        },
-        "IRS-2026-1420-0051": {
+        "IRS-2026-1420-0036": {
           "organization": "",
           "postedDate": "2026-12-01T05:00:00Z",
           "zip": "",
@@ -1103,35 +1184,35 @@
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Oregon Health Authority",
+          "title": "Comment from Pena, Jose A",
           "withdrawn": false,
-          "submissionRole": "government_affiliated_or_unclear",
-          "submissionRoleConfidence": "medium",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
         },
-        "IRS-2026-1420-0044": {
-          "organization": "Healthcare Association of New York State",
-          "postedDate": "2026-12-01T05:00:00Z",
+        "IRS-2026-1420-0019": {
+          "organization": "",
+          "postedDate": "2026-11-27T05:00:00Z",
           "zip": "",
           "city": "",
           "stateProvinceRegion": "",
           "country": "",
           "attachmentCount": 0,
-          "title": "Comment from Healthcare Association of New York State",
+          "title": "Comment from Pena, Jose A",
           "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "other_channel_recorded",
-          "submissionChannelConfidence": "high"
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
         }
       },
       "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.6452562139594171
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6140509130634446
     },
     {
-      "cluster_id": 13,
+      "cluster_id": 14,
       "count": 2,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0037",
@@ -1182,7 +1263,7 @@
       "presentation_score": 0.6640509130634447
     },
     {
-      "cluster_id": 25,
+      "cluster_id": 28,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0011",
@@ -1218,7 +1299,7 @@
       "presentation_score": 0.824549102078715
     },
     {
-      "cluster_id": 21,
+      "cluster_id": 24,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0018",
@@ -1326,7 +1407,7 @@
       "presentation_score": 0.7294427190999916
     },
     {
-      "cluster_id": 23,
+      "cluster_id": 26,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0016",
@@ -1362,7 +1443,43 @@
       "presentation_score": 0.7166767616531831
     },
     {
-      "cluster_id": 15,
+      "cluster_id": 10,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0043",
+      "representative_posted_date": "2026-12-01T05:00:00Z",
+      "representative_length": 2270,
+      "representative_excerpt": "The guidance should address how household income, family size, enrollment dates, Medicaid eligibility determinations, and special enrollment periods affect a taxpayer\u2019s eligibility and credit calculation. Examples should cover common midyear changes, including changes in income, household members, or eligibility for other coverage. Taxpayers also need...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0043": {
+          "organization": "",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "Clarkston",
+          "stateProvinceRegion": "WA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Caverhill, Travis",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6794427190999915
+    },
+    {
+      "cluster_id": 17,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0029",
@@ -1398,7 +1515,43 @@
       "presentation_score": 0.6709320808021192
     },
     {
-      "cluster_id": 12,
+      "cluster_id": 29,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0010",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 1697,
+      "representative_excerpt": "Congress made the policy choices in the One Big Beautiful Bill Act, and the IRS should implement them as written, without adding restrictions or new data collection that the statute does not require. Within that limit, I ask the Treasury and the IRS to protect ordinary families from avoidable harm. First, the repeal of the cap on repaying excess advance...",
+      "representative_signal_score": 3,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0010": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Anonymous",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.6517831446319065
+    },
+    {
+      "cluster_id": 13,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0040",
@@ -1506,7 +1659,79 @@
       "presentation_score": 0.6494427190999916
     },
     {
-      "cluster_id": 20,
+      "cluster_id": 34,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0003",
+      "representative_posted_date": "2026-10-21T04:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "Calculation review: the proposal's shared-policy dollar examples and the approximately $22 million newborn-waiver estimate are arithmetically consistent, including stated rounding. Important modeling and denominator questions remain. Red text identifies confirmed drafting errors; black and blue text identifies analysis, recommendations, and expressly...",
+      "representative_signal_score": 3,
+      "representative_stance": "negative",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0003": {
+          "organization": "",
+          "postedDate": "2026-10-21T04:00:00Z",
+          "zip": "",
+          "city": "Tampa",
+          "stateProvinceRegion": "FL",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Greenwood, Reggie",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5922086765468001
+    },
+    {
+      "cluster_id": 31,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0008",
+      "representative_posted_date": "2026-11-13T05:00:00Z",
+      "representative_length": 3369,
+      "representative_excerpt": "The couple may now owe the entire $12,000, despite having made a reasonable income estimate when coverage began. This creates a disproportionate financial burden for taxpayers who acted responsibly and had no reasonable way to anticipate the additional income. I respectfully request that Treasury and the IRS: 1. **Consider good-faith relief:** Determine...",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0008": {
+          "organization": "",
+          "postedDate": "2026-11-13T05:00:00Z",
+          "zip": "",
+          "city": "Dahlonega",
+          "stateProvinceRegion": "GA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Williams, Scott",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5611448467595661
+    },
+    {
+      "cluster_id": 23,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0022",
@@ -1542,7 +1767,7 @@
       "presentation_score": 0.6409320808021193
     },
     {
-      "cluster_id": 19,
+      "cluster_id": 22,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0023",
@@ -1578,7 +1803,7 @@
       "presentation_score": 0.6409320808021193
     },
     {
-      "cluster_id": 22,
+      "cluster_id": 25,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0017",
@@ -1617,42 +1842,6 @@
       "cluster_id": 27,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0003",
-      "representative_posted_date": "2026-10-21T04:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "Calculation review: the proposal's shared-policy dollar examples and the approximately $22 million newborn-waiver estimate are arithmetically consistent, including stated rounding. Important modeling and denominator questions remain. Red text identifies confirmed drafting errors; black and blue text identifies analysis, recommendations, and expressly...",
-      "representative_signal_score": 3,
-      "representative_stance": "negative",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1420-0003": {
-          "organization": "",
-          "postedDate": "2026-10-21T04:00:00Z",
-          "zip": "",
-          "city": "Tampa",
-          "stateProvinceRegion": "FL",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Greenwood, Reggie",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5922086765468001
-    },
-    {
-      "cluster_id": 24,
-      "count": 1,
-      "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0014",
       "representative_posted_date": "2026-11-24T05:00:00Z",
       "representative_length": 4962,
@@ -1686,7 +1875,151 @@
       "presentation_score": 0.6345491020787151
     },
     {
-      "cluster_id": 26,
+      "cluster_id": 18,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0028",
+      "representative_posted_date": "2026-11-27T05:00:00Z",
+      "representative_length": 174,
+      "representative_excerpt": "Please see the attachment for a formal comment submitted by BeWell, New Mexico's Health Insurance Marketplace. Thank you for the opportunity to comment on this proposed rule.",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "other_channel_recorded",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0028": {
+          "organization": "BeWell, New Mexico's Health Insurance Marketplace",
+          "postedDate": "2026-11-27T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from BeWell, New Mexico's Health Insurance Marketplace",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "other_channel_recorded",
+          "submissionChannelConfidence": "high"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.48093208080211924
+    },
+    {
+      "cluster_id": 12,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0041",
+      "representative_posted_date": "2026-12-01T05:00:00Z",
+      "representative_length": 1235,
+      "representative_excerpt": "Offer flexible, affordable repayment options, including installment plans without added interest, for taxpayers who owe excess advance credits. 2. Provide hardship relief for lower-income enrollees whose repayment would threaten basic living expenses. 3. Waive late-payment penalties for taxpayers who estimated their income in good faith....",
+      "representative_signal_score": 2,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0041": {
+          "organization": "",
+          "postedDate": "2026-12-01T05:00:00Z",
+          "zip": "",
+          "city": "Kearns",
+          "stateProvinceRegion": "UT",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Price, Andrew",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5994427190999916
+    },
+    {
+      "cluster_id": 20,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0026",
+      "representative_posted_date": "2026-11-27T05:00:00Z",
+      "representative_length": 5000,
+      "representative_excerpt": "COVERME .GOV 25 November 2026 Internal Revenue Service CC:PA:01:PR (REG-101576-26), Room 5503 P.O. OHIM operates CoverME.gov, Maine\u2019s State-Based Marketplace (SBM). Currently, approximately 50,000 Mainers are enrolled in individual health insurance coverage through CoveME.gov. An estimated 1 in 5 Mainers obtained health insurance through the marketplace...",
+      "representative_signal_score": 2,
+      "representative_stance": "positive",
+      "representative_submission_channel": "agency_material",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0026": {
+          "organization": "",
+          "postedDate": "2026-11-27T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Maine DHHS Office of the Health Insurance Marketplace",
+          "withdrawn": false,
+          "submissionRole": "government_state",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "agency_material",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.5909320808021192
+    },
+    {
+      "cluster_id": 30,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0009",
+      "representative_posted_date": "2026-11-18T05:00:00Z",
+      "representative_length": 889,
+      "representative_excerpt": "In summary, we recommend that the final regulations: (1) apply the repayment limitation removal, the below-100% FPL change, and the income-based SEP exclusion from their statutory effective dates; (2) require Exchanges to show unverified months on Form 1095-A; (3) confirm that months in a resolved inconsistency period are coverage months; (4) clarify the...",
+      "representative_signal_score": 1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0009": {
+          "organization": "",
+          "postedDate": "2026-11-18T05:00:00Z",
+          "zip": "",
+          "city": "Fairfax",
+          "stateProvinceRegion": "VA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Pednekar, Siddhi",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.4917831446319065
+    },
+    {
+      "cluster_id": 32,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0007",
@@ -1725,150 +2058,6 @@
       "cluster_id": 11,
       "count": 1,
       "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0041",
-      "representative_posted_date": "2026-12-01T05:00:00Z",
-      "representative_length": 1235,
-      "representative_excerpt": "Offer flexible, affordable repayment options, including installment plans without added interest, for taxpayers who owe excess advance credits. 2. Provide hardship relief for lower-income enrollees whose repayment would threaten basic living expenses. 3. Waive late-payment penalties for taxpayers who estimated their income in good faith....",
-      "representative_signal_score": 2,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1420-0041": {
-          "organization": "",
-          "postedDate": "2026-12-01T05:00:00Z",
-          "zip": "",
-          "city": "Kearns",
-          "stateProvinceRegion": "UT",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Price, Andrew",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5994427190999916
-    },
-    {
-      "cluster_id": 17,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0026",
-      "representative_posted_date": "2026-11-27T05:00:00Z",
-      "representative_length": 5000,
-      "representative_excerpt": "COVERME .GOV 25 November 2026 Internal Revenue Service CC:PA:01:PR (REG-101576-26), Room 5503 P.O. OHIM operates CoverME.gov, Maine\u2019s State-Based Marketplace (SBM). Currently, approximately 50,000 Mainers are enrolled in individual health insurance coverage through CoveME.gov. An estimated 1 in 5 Mainers obtained health insurance through the marketplace...",
-      "representative_signal_score": 2,
-      "representative_stance": "positive",
-      "representative_submission_channel": "agency_material",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1420-0026": {
-          "organization": "",
-          "postedDate": "2026-11-27T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Maine DHHS Office of the Health Insurance Marketplace",
-          "withdrawn": false,
-          "submissionRole": "government_state",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "agency_material",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.5909320808021192
-    },
-    {
-      "cluster_id": 28,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0002",
-      "representative_posted_date": "2026-10-15T04:00:00Z",
-      "representative_length": 425,
-      "representative_excerpt": "What is the cost of monthly checks? Wouldn\u2019t these funds be better utilized providing actual medical care to people? This regulation fails to consider individuals who have a health crisis during the year. Their income could easily drop to $0 for a month or two. Taxing them for getting sick is bad public policy. Ike Hawkins Small Business Owner Holden, LA...",
-      "representative_signal_score": 0,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1420-0002": {
-          "organization": "",
-          "postedDate": "2026-10-15T04:00:00Z",
-          "zip": "",
-          "city": "Holden",
-          "stateProvinceRegion": "LA",
-          "country": "United States",
-          "attachmentCount": 0,
-          "title": "Comment from Hawkins, Isaac",
-          "withdrawn": false,
-          "submissionRole": "individual",
-          "submissionRoleConfidence": "low",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": false,
-      "presentation_score": 0.3394427190999916
-    },
-    {
-      "cluster_id": 16,
-      "count": 1,
-      "page_count": 0,
-      "representative_comment_id": "IRS-2026-1420-0027",
-      "representative_posted_date": "2026-11-27T05:00:00Z",
-      "representative_length": 47,
-      "representative_excerpt": "Comment from Blue Cross Blue Shield Association",
-      "representative_signal_score": -1,
-      "representative_stance": "neutral",
-      "representative_submission_channel": "public_portal",
-      "representative_lexical_stance": "",
-      "representative_library_stance": "",
-      "representative_sentiment_conflict": false,
-      "representative_sentiment_method": "",
-      "submissions": {
-        "IRS-2026-1420-0027": {
-          "organization": "Blue Cross Blue Shield Association",
-          "postedDate": "2026-11-27T05:00:00Z",
-          "zip": "",
-          "city": "",
-          "stateProvinceRegion": "",
-          "country": "",
-          "attachmentCount": 0,
-          "title": "Comment from Blue Cross Blue Shield Association",
-          "withdrawn": false,
-          "submissionRole": "organization",
-          "submissionRoleConfidence": "high",
-          "submissionChannel": "public_portal",
-          "submissionChannelConfidence": "medium"
-        }
-      },
-      "representative_has_attachment": false,
-      "representative_has_non_self_org": true,
-      "presentation_score": 0.40093208080211923
-    },
-    {
-      "cluster_id": 10,
-      "count": 1,
-      "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0042",
       "representative_posted_date": "2026-12-01T05:00:00Z",
       "representative_length": 662,
@@ -1902,7 +2091,7 @@
       "presentation_score": 0.43944271909999155
     },
     {
-      "cluster_id": 18,
+      "cluster_id": 21,
       "count": 1,
       "page_count": 0,
       "representative_comment_id": "IRS-2026-1420-0024",
@@ -1936,6 +2125,42 @@
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
       "presentation_score": 0.43093208080211926
+    },
+    {
+      "cluster_id": 19,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0027",
+      "representative_posted_date": "2026-11-27T05:00:00Z",
+      "representative_length": 47,
+      "representative_excerpt": "Comment from Blue Cross Blue Shield Association",
+      "representative_signal_score": -1,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0027": {
+          "organization": "Blue Cross Blue Shield Association",
+          "postedDate": "2026-11-27T05:00:00Z",
+          "zip": "",
+          "city": "",
+          "stateProvinceRegion": "",
+          "country": "",
+          "attachmentCount": 0,
+          "title": "Comment from Blue Cross Blue Shield Association",
+          "withdrawn": false,
+          "submissionRole": "organization",
+          "submissionRoleConfidence": "high",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": true,
+      "presentation_score": 0.40093208080211923
     },
     {
       "cluster_id": 6,
@@ -1972,6 +2197,78 @@
       "representative_has_attachment": false,
       "representative_has_non_self_org": false,
       "presentation_score": 0.3594427190999916
+    },
+    {
+      "cluster_id": 33,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0004",
+      "representative_posted_date": "2026-10-21T04:00:00Z",
+      "representative_length": 524,
+      "representative_excerpt": "the proposed rule's new verification requirements. Under the proposal, beginning with tax years after 2027, a month generally won't count toward the premium tax credit unless the Exchange verifies the enrollee's information. Self-employed people often can't show a steady paycheck, and income can change from year to year. I ask that the final rule let self...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0004": {
+          "organization": "",
+          "postedDate": "2026-10-21T04:00:00Z",
+          "zip": "",
+          "city": "South Lake Tahoe",
+          "stateProvinceRegion": "CA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Gleckman, Jenn",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3522086765468001
+    },
+    {
+      "cluster_id": 35,
+      "count": 1,
+      "page_count": 0,
+      "representative_comment_id": "IRS-2026-1420-0002",
+      "representative_posted_date": "2026-10-15T04:00:00Z",
+      "representative_length": 425,
+      "representative_excerpt": "What is the cost of monthly checks? Wouldn\u2019t these funds be better utilized providing actual medical care to people? This regulation fails to consider individuals who have a health crisis during the year. Their income could easily drop to $0 for a month or two. Taxing them for getting sick is bad public policy. Ike Hawkins Small Business Owner Holden, LA...",
+      "representative_signal_score": 0,
+      "representative_stance": "neutral",
+      "representative_submission_channel": "public_portal",
+      "representative_lexical_stance": "",
+      "representative_library_stance": "",
+      "representative_sentiment_conflict": false,
+      "representative_sentiment_method": "",
+      "submissions": {
+        "IRS-2026-1420-0002": {
+          "organization": "",
+          "postedDate": "2026-10-15T04:00:00Z",
+          "zip": "",
+          "city": "Holden",
+          "stateProvinceRegion": "LA",
+          "country": "United States",
+          "attachmentCount": 0,
+          "title": "Comment from Hawkins, Isaac",
+          "withdrawn": false,
+          "submissionRole": "individual",
+          "submissionRoleConfidence": "low",
+          "submissionChannel": "public_portal",
+          "submissionChannelConfidence": "medium"
+        }
+      },
+      "representative_has_attachment": false,
+      "representative_has_non_self_org": false,
+      "presentation_score": 0.3394427190999916
     }
   ],
   "comments_clusters_path": "data/comments/IRS-2026-1420.csv",
@@ -2038,7 +2335,7 @@
       "withdrawn": false,
       "representative_excerpt": "NY State of Health\u2019s fully integrated eligibility system conducts real-time, automated cross- checking across public insurance programs to prevent duplicate enrollment, and uses wage data from state sources to verify income and employment status. The data-matching process for verifying income to allocate APTC protects consumers and federal taxpayers....",
       "source_cluster_ids": [
-        14
+        16
       ]
     },
     {
@@ -2054,7 +2351,7 @@
       "withdrawn": false,
       "representative_excerpt": "",
       "source_cluster_ids": [
-        14
+        16
       ]
     },
     {
@@ -2070,7 +2367,7 @@
       "withdrawn": false,
       "representative_excerpt": "State of Vermont Agency of Human Services Department of Vermont Health Access [Phone] 802-879-5900 280 State Drive, NOB 1 South Waterbury, VT 05671-1010 dvha.vermont.gov November 25, 2026 Department of Treasury/Internal Revenue Service P.O. Reg. 65494 (October 15, 2026) To the Department of the Treasury and the Internal Revenue Service, The Department of...",
       "source_cluster_ids": [
-        15
+        17
       ]
     },
     {
@@ -2086,7 +2383,7 @@
       "withdrawn": false,
       "representative_excerpt": "COVERME .GOV 25 November 2026 Internal Revenue Service CC:PA:01:PR (REG-101576-26), Room 5503 P.O. OHIM operates CoverME.gov, Maine\u2019s State-Based Marketplace (SBM). Currently, approximately 50,000 Mainers are enrolled in individual health insurance coverage through CoveME.gov. An estimated 1 in 5 Mainers obtained health insurance through the marketplace...",
       "source_cluster_ids": [
-        17
+        20
       ]
     },
     {
@@ -2102,7 +2399,7 @@
       "withdrawn": false,
       "representative_excerpt": "In response to the Department of the Treasury\u2019s Internal Revenue Service notice of proposed rulemaking titled \u201cPremium Tax Credit,\u201d Covered California offers the following letter for submission.",
       "source_cluster_ids": [
-        18
+        21
       ]
     },
     {
@@ -2118,7 +2415,7 @@
       "withdrawn": false,
       "representative_excerpt": "P.O. Box 11873. Harrisburg, PA 17108-1873 CCPA:01:PR (REG-101576-26) Room 5503, Internal Revenue Service P.O. Box 7604 Ben Franklin Station, Washington, DC 20044 November 24, 2026 Submitted via regulations.gov RE- Department of the Treasury, Internal Revenue Service Premium Tax Credit Proposed Rule [REG- 101576-26] Chief Executive Officer Frank Bisignano...",
       "source_cluster_ids": [
-        21
+        24
       ]
     },
     {
@@ -2134,7 +2431,7 @@
       "withdrawn": false,
       "representative_excerpt": "",
       "source_cluster_ids": [
-        14
+        16
       ]
     },
     {
@@ -2150,7 +2447,7 @@
       "withdrawn": false,
       "representative_excerpt": "Outline of Topics 1. Section 36B(c)(5) assigns the verification act to the Exchange and the consequence to the taxpayer. (2 minutes) 2. Implementation risk: IT development and operations framework DC Health Link must develop to implement WFTC. (4 minutes) 3. The requested transition: good-faith compliance for tax year 2028 and ongoing taxpayer reliance...",
       "source_cluster_ids": [
-        26
+        32
       ]
     },
     {
@@ -2166,22 +2463,22 @@
       "withdrawn": false,
       "representative_excerpt": "",
       "source_cluster_ids": [
-        14
+        16
       ]
     }
   ],
   "comments_display_strategy": "balanced_v1",
   "comments_first_page_count": 25,
-  "comments_first_page_coverage_share": 0.9285714285714286,
-  "comments_first_page_coverage_count": 39,
-  "comments_clusters_total_available": 28,
-  "comments_clusters_displayed": 28,
-  "comments_first_page_high_signal_clusters": 11,
+  "comments_first_page_coverage_share": 0.8076923076923077,
+  "comments_first_page_coverage_count": 42,
+  "comments_clusters_total_available": 35,
+  "comments_clusters_displayed": 35,
+  "comments_first_page_high_signal_clusters": 13,
   "comments_first_page_novelty_clusters": 17,
   "comments_first_page_stance_counts": {
     "neutral": 16,
-    "negative": 7,
-    "positive": 2
+    "negative": 8,
+    "positive": 1
   },
   "comments_first_page_unique_days": 7,
   "summary_available": true,
