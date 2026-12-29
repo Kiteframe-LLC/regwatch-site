@@ -11,7 +11,7 @@
   "comment_action_supported": true,
   "comment_action_status_code": 403,
   "comment_action_error": "http_403_nonbrowser_check",
-  "comment_action_checked_at": "2026-12-27T06:51:03.621352+00:00",
+  "comment_action_checked_at": "2026-12-29T14:34:20.337359+00:00",
   "comment_read_url": null,
   "comment_count_supported": true,
   "comment_count_note": null,
@@ -93,7 +93,7 @@
     "https://www.federalregister.gov/documents/full_text/html/2026/12/15/2026-25485.html"
   ],
   "supporting_related_material_count": 1,
-  "supporting_docs_error": null,
+  "supporting_docs_error": "HTTPSConnectionPool(host='api.regulations.gov', port=443): Max retries exceeded with url: /v4/documents?filter%5BdocketId%5D=CPSC-2024-0034&sort=-postedDate&page%5Bsize%5D=250&page%5Bnumber%5D=1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.regulations.gov', port=443): Failed to resolve 'api.regulations.gov' ([Errno -3] Temporary failure in name resolution)\")); used_stale_cache",
   "supporting_related_material": [
     {
       "document_id": "CPSC-2024-0034-0001",
@@ -195,7 +195,7 @@
   "comments_bulk_last_posted_date": null,
   "comments_api_last_seen_at": "2026-12-27T06:03:58.301878+00:00",
   "comments_checked_at": "2026-12-27T06:03:58.374715+00:00",
-  "comments_error": null,
+  "comments_error": "HTTPSConnectionPool(host='api.regulations.gov', port=443): Max retries exceeded with url: /v4/comments?filter%5BcommentOnId%5D=09000064b97ad97f&sort=-postedDate&page%5Bsize%5D=30&page%5Bnumber%5D=1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.regulations.gov', port=443): Failed to resolve 'api.regulations.gov' ([Errno -3] Temporary failure in name resolution)\")); used_stale_cache",
   "comments_clusters": [
     {
       "cluster_id": 4,
